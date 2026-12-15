@@ -9,6 +9,8 @@
     "deploy": "next build && wrangler deploy"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
     "next": "^15",
     "react": "^19",
     "react-dom": "^19"

@@ -1,3 +1,7 @@
+// Schriften werden selbst ausgeliefert (keine Verbindung zu Google Fonts → keine IP-Weitergabe an Google)
+import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource-variable/source-serif-4/opsz.css';
+import '@fontsource-variable/source-serif-4/opsz-italic.css';
 import './globals.css';
 import { SITE } from '../lib/data';
 
@@ -10,11 +14,6 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="de">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
-      </head>
       <body>
         <header className="mast"><div className="w">
           <a className="logo" href="/">Taste it. Make it<span>.</span></a>
