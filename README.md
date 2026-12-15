@@ -21,7 +21,7 @@ npx next build       # statischer Export nach ./out
 - Build-Befehl: `npx next build`
 - Deploy-Befehl: `npx wrangler deploy` (liest `wrangler.jsonc`)
 - Statische Seiten kommen aus `out/`, `/api/place` läuft über `worker/index.js`
-- Laufzeit-Secret im Worker (Settings → Variables and Secrets): `GOOGLE_MAPS_API_KEY`
+- Laufzeit-Secret im Worker (Settings → „Runtime variables and secrets“, Typ Secret, danach Deploy): `GOOGLE_MAPS_API_KEY`
 - Build-Variable: `NODE_VERSION=22`
 
 ## Vor dem Livegang

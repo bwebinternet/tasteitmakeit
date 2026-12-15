@@ -7,24 +7,20 @@ const FIELDS = 'rating,userRatingCount,currentOpeningHours.openNow,shortFormatte
 const TTL = 6 * 60 * 60;
 
 export async function onRequestGet({ request, env, waitUntil }) {
-  const params = new URL(request.url).searchParams;
-  const id = params.get('id') || '';
-  const debug = params.get('debug') === '1'; // Diagnose: Fehlergrund mit Status 200 zurückgeben (ohne Schlüssel)
+  const id = new URL(request.url).searchParams.get('id') || '';
   if (!/^[A-Za-z0-9_-]{10,300}$/.test(id)) return json({ error: 'bad id' }, 400);
-  if (!env.GOOGLE_MAPS_API_KEY) return json({ error: 'not configured: GOOGLE_MAPS_API_KEY fehlt im Worker' }, debug ? 200 : 503);
+  // Schlüssel muss unter Settings → "Runtime variables and secrets" als Secret stehen (nicht bei den Build-Variablen)
+  if (!env.GOOGLE_MAPS_API_KEY) return json({ error: 'not configured' }, 503);
 
   const cache = caches.default;
   const key = new Request(`https://cache.local/place/${id}`);
-  const hit = debug ? null : await cache.match(key);
+  const hit = await cache.match(key);
   if (hit) return hit;
 
   const r = await fetch(`https://places.googleapis.com/v1/places/${id}?languageCode=de`, {
     headers: { 'X-Goog-Api-Key': env.GOOGLE_MAPS_API_KEY, 'X-Goog-FieldMask': FIELDS },
   });
-  if (!r.ok) {
-    const detail = debug ? (await r.text()).slice(0, 600) : undefined;
-    return json({ error: 'upstream ' + r.status, detail }, debug ? 200 : 502);
-  }
+  if (!r.ok) return json({ error: 'upstream ' + r.status }, 502);
   const p = await r.json();
   const res = json({
     rating: p.rating ?? null,
