@@ -10,5 +10,7 @@
     "not_found_handling": "404-page",
     "run_worker_first": ["/api/*"]
   },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Im Dashboard gesetzte Variablen bei jedem Deploy behalten (Schlüssel trotzdem als "Secret" anlegen)
+  "keep_vars": true
 }
