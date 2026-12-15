@@ -28,3 +28,19 @@ npx next build       # statischer Export nach ./out
 - Impressum ergänzen (Registergericht, HRB, USt-IdNr.) – `app/impressum/page.js`
 - Datenschutzerklärung einsetzen – `app/datenschutz/page.js`
 - Google-Schlüssel in der Cloud Console auf „Places API (New)“ beschränken
+
+## Gerichte-Suche (/suche/)
+
+- `pipeline/build_search_index.py` schreibt die Speisekarten-Zeilen nach `public/idx/muenchen/` (manifest + Teildateien).
+- Der Worker gleicht diese Dateien alle 10 Minuten mit der D1-Datenbank `tasteitmakeit` ab (nur geänderte Restaurants).
+  Die Dateien sind von außen nicht abrufbar (`/idx/*` → 404).
+- `/api/search?q=…` sucht per Volltext (FTS5, Trigramme, ohne Umlaut-Unterschiede) und zählt den Suchbegriff anonym.
+- `/api/trending` liefert Begriffe mit mind. 2 Suchen und mind. 3 Restaurants; der nächtliche Ablauf „Inhalte erzeugen“
+  holt sie über `fetch_search_terms.py` und baut daraus Themenseiten.
+- Datenbankschema: `db/schema.sql` (lokal: `npx wrangler d1 execute tasteitmakeit --local --file db/schema.sql`,
+  dann `npx wrangler dev --var DEV_SYNC:1` und `/api/_sync` aufrufen).
+
+## Speisekarten crawlen
+
+GitHub → Actions → „Speisekarten crawlen“: crawlt alle Restaurants aus `pipeline/data/osm.json`, die noch fehlen,
+ergänzt Buchungslinks und place_ids und baut den Suchindex neu.

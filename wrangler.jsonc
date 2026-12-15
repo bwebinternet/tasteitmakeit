@@ -1,5 +1,5 @@
 {
-  // Cloudflare Worker: liefert die statischen Next.js-Seiten aus ./out und beantwortet /api/place
+  // Cloudflare Worker: statische Next.js-Seiten aus ./out, /api/place (Google), /api/search (D1-Volltextsuche)
   "name": "tasteitmakeit",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
@@ -8,9 +8,15 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/idx/*"]
   },
   "observability": { "enabled": true },
+  // Speisekarten-Volltextsuche und anonyme Zählung der Suchbegriffe
+  "d1_databases": [
+    { "binding": "DB", "database_name": "tasteitmakeit", "database_id": "1dff34f7-7a62-4bec-9f55-38ee61b9d206" }
+  ],
+  // Alle 10 Minuten: geänderte Speisekarten aus public/idx in die Datenbank übernehmen
+  "triggers": { "crons": ["*/10 * * * *"] },
   // Im Dashboard gesetzte Variablen bei jedem Deploy behalten (Schlüssel trotzdem als "Secret" anlegen)
   "keep_vars": true
 }

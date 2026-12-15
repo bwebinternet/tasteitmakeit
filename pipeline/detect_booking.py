@@ -47,7 +47,7 @@ def scan(path):
                     found[prov] = c
         time.sleep(0.3)
     r["booking"] = found
-    json.dump(r, open(path, "w"), ensure_ascii=False, indent=1)
+    json.dump(r, open(path, "w"), ensure_ascii=False, separators=(",", ":"))
     return r["name"], found
 
 

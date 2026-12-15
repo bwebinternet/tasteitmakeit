@@ -4,7 +4,8 @@ Schritt 1+2: Restaurants aus OSM laden, Speisekarte auf der Restaurant-Website f
 und als Text speichern (HTML + PDF). Beachtet robots.txt.
 
 Aufruf:
-  python3 crawl_menus.py --osm data/osm.json --out data/menus --cuisine bavarian,regional,german --limit 80
+  python3 crawl_menus.py                      # alle Restaurants aus data/osm.json
+  python3 crawl_menus.py --cuisine bavarian --limit 80 --max-minutes 30
 """
 import argparse, json, os, re, subprocess, tempfile, time, hashlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -14,7 +15,7 @@ from urllib import robotparser
 import requests
 from bs4 import BeautifulSoup
 
-UA = "GerichtFinderBot/0.1 (+kontakt@example.com)"  # vor Livebetrieb echte Kontaktadresse eintragen
+UA = "TasteItMakeItBot/1.0 (+https://tasteitmakeit.com/impressum/)"
 TIMEOUT = 15
 MENU_WORDS = ["speisekarte", "karte", "menu", "menü", "essen", "food", "gerichte",
               "mittag", "lunch", "tageskarte", "wochenkarte", "küche", "kueche", "dinner", "abendkarte"]
@@ -129,7 +130,7 @@ def process(el, outdir):
     except Exception as e:
         rec.update({"status": "error", "error": str(e)[:200]})
     rec["crawled_at"] = time.strftime("%Y-%m-%d")
-    json.dump(rec, open(path, "w"), ensure_ascii=False, indent=1)
+    json.dump(rec, open(path, "w"), ensure_ascii=False, separators=(",", ":"))
     return oid, rec["status"]
 
 
@@ -138,21 +139,38 @@ def main():
     ap.add_argument("--osm", default="data/osm.json")
     ap.add_argument("--out", default="data/menus")
     ap.add_argument("--cuisine", default="")
-    ap.add_argument("--limit", type=int, default=50)
-    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--limit", type=int, default=0, help="0 = alle")
+    ap.add_argument("--workers", type=int, default=16)
+    ap.add_argument("--max-minutes", type=float, default=0, help="danach sauber aufhören (0 = ohne Grenze)")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     els = [e for e in json.load(open(a.osm))["elements"] if e.get("tags", {}).get("name")]
     if a.cuisine:
         want = set(a.cuisine.split(","))
         els = [e for e in els if want & set(e["tags"].get("cuisine", "").split(";"))]
-    els = els[: a.limit]
-    print(f"{len(els)} Restaurants werden gecrawlt …")
+    if a.limit:
+        els = els[: a.limit]
+    todo = [e for e in els if not os.path.exists(os.path.join(a.out, f'{e["type"]}_{e["id"]}.json'))]
+    print(f"{len(els)} Restaurants, davon {len(todo)} noch nicht gecrawlt …", flush=True)
+    deadline = time.time() + a.max_minutes * 60 if a.max_minutes else None
+
+    def job(e):
+        if deadline and time.time() > deadline:
+            return None, "skipped_time"
+        return process(e, a.out)
+
+    stats = {}
     with ThreadPoolExecutor(a.workers) as ex:
-        futs = [ex.submit(process, e, a.out) for e in els]
-        for f in as_completed(futs):
-            oid, st = f.result()
-            print(st, oid)
+        futs = [ex.submit(job, e) for e in todo]
+        for i, f in enumerate(as_completed(futs), 1):
+            try:
+                oid, st = f.result()
+            except Exception as ex_:
+                oid, st = None, "crash"
+            stats[st] = stats.get(st, 0) + 1
+            if i % 50 == 0 or i == len(futs):
+                print(f"{i}/{len(futs)} {stats}", flush=True)
+    print("Fertig:", stats)
 
 
 if __name__ == "__main__":

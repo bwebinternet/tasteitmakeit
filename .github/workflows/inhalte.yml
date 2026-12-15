@@ -1,7 +1,8 @@
 # Erzeugt neue Themenseiten und schreibt sie ins Repository. Cloudflare veröffentlicht danach automatisch.
 #
 # Start von Hand: GitHub → Actions → „Inhalte erzeugen“ → „Run workflow“
-# Automatisch: jeden Montag früh (nur neue Keywords, gedeckelt).
+# Automatisch: jede Nacht (nur neue Keywords, gedeckelt).
+# Keywords kommen aus Google Trends (SerpAPI) und aus der Suche auf der Website (/api/trending).
 #
 # Benötigte Secrets (Settings → Secrets and variables → Actions):
 #   ANTHROPIC_API_KEY   – Rezepte und Texte
@@ -24,7 +25,7 @@ on:
         description: "Höchstens so viele neue Themenseiten pro Lauf"
         default: "5"
   schedule:
-    - cron: "17 3 * * 1" # Montag 3:17 UTC
+    - cron: "17 3 * * *" # täglich 3:17 UTC (4:17 Uhr MEZ)
 
 permissions:
   contents: write
@@ -63,11 +64,13 @@ jobs:
       - name: Speisekarten, Trends und Rezepte
         if: github.event_name == 'schedule' || inputs.neue_keywords
         run: |
-          python3 crawl_menus.py --cuisine bavarian,regional,german --limit 80
+          python3 crawl_menus.py --max-minutes 30
           python3 detect_booking.py
           if [ -n "$GOOGLE_MAPS_API_KEY" ]; then python3 add_place_ids.py; fi
           if [ -n "$SERPAPI_KEY" ]; then python3 trends_keywords.py --seed rezepte --depth 2 --timeframe "today 1-m"; fi
+          python3 fetch_search_terms.py || true
           python3 match_keywords.py
+          python3 build_search_index.py
           python3 build_dish_pages.py --new-only --max-keywords "$MAX_KW" --max-hits 25 --out "data/pages_$(date +%Y%m%d).json"
 
       - name: Themenseiten erzeugen
@@ -84,7 +87,7 @@ jobs:
         run: |
           git config user.name "tasteitmakeit-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/site.json pipeline/data
+          git add -A data/site.json pipeline/data public/idx
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Neue Inhalte $(date +%Y-%m-%d)"
           git push

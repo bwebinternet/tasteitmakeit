@@ -65,3 +65,17 @@ a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}img{display:blo
 /* Platzhalter, solange ein Thema noch keine Fotos hat */
 .noimg{aspect-ratio:4/3;background:var(--tint);border-top:4px solid var(--red);margin-bottom:12px}
 .dishes .noimg{background:var(--bg)}
+/* Suche */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.qs{display:flex;max-width:640px;border:2px solid var(--line)}
+.qs input{flex:1;min-width:0;border:0;background:var(--bg);color:var(--ink);font:inherit;font-size:17px;padding:0 14px;min-height:46px}
+.qs input:focus{outline:none}.qs:focus-within{outline:3px solid var(--red);outline-offset:2px}
+.qs button{border:0;background:var(--red);color:#fff;font-family:"Archivo Variable",Archivo,sans-serif;font-weight:700;font-size:15px;padding:0 18px;cursor:pointer}
+.qs.big input{font-size:20px;min-height:58px}.qs.big button{font-size:17px;padding:0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-family:"Archivo Variable",Archivo,sans-serif;font-size:15px}
+.chips a{border:1px solid var(--hair);padding:6px 12px;text-decoration:none;background:var(--bg)}.chips a:hover{border-color:var(--red);color:var(--red)}
+.topic{display:grid;gap:4px;border:2px solid var(--line);background:var(--bg);padding:18px 20px;margin-bottom:26px;text-decoration:none}
+.topic .kick{margin:0}.topic b{font-family:"Archivo Variable",Archivo,sans-serif;font-stretch:72%;font-weight:800;font-size:clamp(26px,3.4vw,36px);line-height:1.05}
+.topic span:last-child{font-family:"Archivo Variable",Archivo,sans-serif;font-weight:700;font-size:15px;color:var(--red)}
+.res{padding:26px 0;border-bottom:1px solid var(--hair)}.res h3{font-size:clamp(24px,3vw,30px);margin:2px 0 4px}
+.lines{list-style:none;margin:12px 0;padding:0}.lines li{font-size:17px;padding:3px 0}.lines q{font-style:italic}

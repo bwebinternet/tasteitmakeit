@@ -1,0 +1,67 @@
+# Crawlt die Speisekarten aller Restaurants aus pipeline/data/osm.json.
+# Bereits gecrawlte Restaurants werden übersprungen, ein zweiter Lauf macht also dort weiter,
+# wo der erste aufgehört hat. Kosten: keine (Google-place_id-Suche „IDs only“ ist gratis).
+#
+# Start: GitHub → Actions → „Speisekarten crawlen“ → „Run workflow“
+
+name: Speisekarten crawlen
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_minuten:
+        description: "Höchstens so viele Minuten crawlen, danach speichern"
+        default: "150"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inhalte
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    defaults:
+      run:
+        working-directory: pipeline
+    env:
+      GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Pakete installieren
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+
+      - name: Speisekarten crawlen
+        run: python3 crawl_menus.py --max-minutes "${{ inputs.max_minuten || '150' }}"
+
+      - name: Buchungssysteme erkennen
+        run: python3 detect_booking.py
+
+      - name: Google place_id ergänzen
+        run: if [ -n "$GOOGLE_MAPS_API_KEY" ]; then python3 add_place_ids.py | tail -5; fi
+
+      - name: Suchindex bauen
+        run: python3 build_search_index.py
+
+      - name: Ergebnis speichern
+        working-directory: .
+        run: |
+          git config user.name "tasteitmakeit-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A pipeline/data public/idx
+          if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+          git commit -m "Speisekarten $(date +%Y-%m-%d): $(ls pipeline/data/menus | wc -l) Restaurants"
+          git pull --rebase
+          git push

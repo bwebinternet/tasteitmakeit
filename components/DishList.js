@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from 'react';
 
 // Startpunkte, falls der Besucher seinen Standort nicht freigibt
-const SPOTS = [
+export const SPOTS = [
   ['Marienplatz', 48.1374, 11.5755],
   ['Schwabing (Münchner Freiheit)', 48.1622, 11.5865],
   ['Sendling (Harras)', 48.1178, 11.5363],
@@ -12,7 +12,7 @@ const SPOTS = [
 // Reihenfolge der Buchungsanbieter; Partnerlinks kommen später über die Daten (booking.affiliateUrl)
 const BOOKING = ['thefork', 'opentable', 'quandoo', 'resmio', 'aleno', 'formitable', 'google_reserve'];
 
-const km = (a, b, c, d) => {
+export const km = (a, b, c, d) => {
   const t = x => (x * Math.PI) / 180, R = 6371;
   const h = Math.sin(t(c - a) / 2) ** 2 + Math.cos(t(a)) * Math.cos(t(c)) * Math.sin(t(d - b) / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
@@ -29,7 +29,7 @@ function bookingLink(r) {
 }
 
 // Live-Daten von Google über unsere eigene Server-Funktion (/api/place), der Schlüssel bleibt geheim
-function PlaceInfo({ placeId }) {
+export function PlaceInfo({ placeId }) {
   const [p, setP] = useState(null);
   useEffect(() => {
     let alive = true;

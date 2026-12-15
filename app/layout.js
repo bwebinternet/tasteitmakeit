@@ -17,7 +17,7 @@ export default function RootLayout({ children }) {
       <body>
         <header className="mast"><div className="w">
           <a className="logo" href="/">Taste it. Make it<span>.</span></a>
-          <nav><a href="/">Alle Gerichte</a><a href="/de/muenchen/rosenkohl/">Saison: Rosenkohl</a></nav>
+          <nav><a href="/">Alle Gerichte</a><a href="/suche/">Suche</a><a href="/de/muenchen/rosenkohl/">Saison: Rosenkohl</a></nav>
         </div></header>
         {children}
         <footer className="foot"><div className="w">
