@@ -101,7 +101,7 @@ export async function trending(env) {
 }
 
 // --- Abgleich Suchindex-Dateien -> D1 (läuft per Zeitplan, höchstens ein paar Dateien pro Lauf) ---
-const MAX_CHUNKS_PER_RUN = 3;
+const MAX_CHUNKS_PER_RUN = 6;
 const asset = (env, path) => env.ASSETS.fetch(new Request(`https://assets.local${path}`));
 
 export async function sync(env) {
@@ -141,14 +141,18 @@ export async function sync(env) {
   if (remaining === 0) {
     await env.DB.prepare(`INSERT OR REPLACE INTO meta (k, v) VALUES ('synced', ?)`).bind(digest).run();
   }
+  await env.DB.prepare(`INSERT OR REPLACE INTO meta (k, v) VALUES ('pending', ?)`).bind(String(remaining)).run();
   return { imported: chunks.length, remainingChunks: remaining };
 }
 
 // Rückfall, falls der Zeitplan nicht läuft: höchstens alle 10 Minuten ein Abgleich, angestoßen durch eine Suche
 export async function maybeSync(env) {
   const now = Date.now();
-  const last = Number(await env.DB.prepare(`SELECT v FROM meta WHERE k = 'sync_try'`).first('v') || 0);
-  if (now - last < 9 * 60 * 1000) return;
+  const { results } = await env.DB.prepare(`SELECT k, v FROM meta WHERE k IN ('sync_try', 'pending')`).all();
+  const m = Object.fromEntries(results.map(r => [r.k, r.v]));
+  // solange noch Teile fehlen: jede Minute, sonst alle 9 Minuten
+  const gap = Number(m.pending || 0) > 0 ? 60 * 1000 : 9 * 60 * 1000;
+  if (now - Number(m.sync_try || 0) < gap) return;
   await env.DB.prepare(`INSERT OR REPLACE INTO meta (k, v) VALUES ('sync_try', ?)`).bind(String(now)).run();
   console.log('sync', JSON.stringify(await sync(env)));
 }
