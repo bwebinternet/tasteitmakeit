@@ -48,7 +48,7 @@ keine Superlative, keine Emojis. In Texten keine doppelten Anführungszeichen, s
 Antworte nur mit JSON:
 {{"name": "Hauptzutat oder Gericht in einem Wort/zwei Wörtern, z.B. Rosenkohl",
   "kicker": "Rubrik · Saison, z.B. Gemüse · Saison Oktober bis Februar",
-  "title": "Magazin-Schlagzeile, max. 60 Zeichen, nennt München oder Wirtshäuser/Restaurants",
+  "title": "Magazin-Schlagzeile, max. 60 Zeichen (Regeln unten)",
   "seoTitle": "max. 60 Zeichen, mit Suchbegriff",
   "metaDescription": "max. 155 Zeichen",
   "standfirst": "2 Sätze Vorspann",
@@ -57,8 +57,18 @@ Antworte nur mit JSON:
            "ingredients": ["..."], "steps": [["Kurzer Schritt-Titel", "1-2 Sätze"]]}},
   "faq": [["Frage", "Antwort in 2-3 Sätzen"]],
   "heroPrompt": "englische Bildbeschreibung für ein Food-Foto des Grundrezepts",
-  "dishPrompts": ["englische Bildbeschreibung je Gericht, in derselben Reihenfolge wie oben"]}}
-5 bis 6 Schritte, 5 bis 7 FAQ."""
+  "dishPrompts": ["englische Bildbeschreibung je Gericht, in derselben Reihenfolge wie oben"],
+  "nativeAds": [{{"headline": "max. 70 Zeichen", "text": "max. 100 Zeichen"}}]}}
+5 bis 6 Schritte, 5 bis 7 FAQ, genau 5 nativeAds.
+
+Regeln für „title“: Nennt München, Münchner Küchen oder Wirtshäuser, aber nicht nach Schema
+„X in München: …“ und nie „Was (gerade) auf den Karten steht“. Wechsle die Form ab: Aufzählung
+(„Von A bis B: …“), Zahl („Sieben Münchner Teller …“), Gegensatz, Doppelpunkt mit Pointe.
+Die Schlagzeile muss sich klar von diesen bestehenden unterscheiden: {existing}
+
+Regeln für „nativeAds“ (Schlagzeilen für Native-Ad-Kampagnen, z. B. Taboola/Outbrain): neugierig machend,
+konkret, ehrlich, kein Clickbait, das die Seite nicht einlöst, keine Superlative wie „beste“, keine Emojis.
+Fünf verschiedene Winkel: Fehler/Trick, Zahl/Liste, Münchner Bezug, Zeit/Einfachheit, Überraschung."""
 
 
 def slugify(s):
@@ -96,7 +106,7 @@ def restaurant(r):
     }
 
 
-def build_topic(client, kw, page):
+def build_topic(client, kw, page, existing=()):
     dishes = [d for d in page["dishes"] if (d.get("recipe") or {}).get("steps")]
     if not dishes:
         return None, []
@@ -120,7 +130,8 @@ def build_topic(client, kw, page):
     # 2. Texte, Grundrezept, FAQ, Bildbeschreibungen
     meta = ask(client, MODEL_RECIPE, TOPIC_PROMPT.format(
         keyword=kw, variants=", ".join(page.get("variants", [])[:8]),
-        dishes="; ".join(f'{i + 1}. {d["title"]}' for i, d in enumerate(merged))), 16000)
+        dishes="; ".join(f'{i + 1}. {d["title"]}' for i, d in enumerate(merged)),
+        existing=" | ".join(existing) or "–"), 16000)
     slug = slugify(meta.get("name") or kw.replace("rezepte", "").replace("rezept", ""))
     img = f"/img/muenchen/{slug}"
     recipe_keys = ("intro", "prep_minutes", "cook_minutes", "difficulty", "ingredients", "steps", "tips")
@@ -132,6 +143,7 @@ def build_topic(client, kw, page):
         "checkedAt": max((r["seenAt"] for d in merged for r in d["restaurants"] if r.get("seenAt")), default=date.today().isoformat()),
         "hero": {"src": f"{img}/d0.jpg", "alt": meta["base"]["title"], "caption": meta["base"]["title"] + "."},
         "base": meta["base"], "faq": meta["faq"],
+        "nativeAds": [a for a in (meta.get("nativeAds") or []) if isinstance(a, dict) and a.get("headline")][:5],
         "dishes": [{"slug": slugify(d["title"]), "title": d["title"], "image": f"{img}/d{i + 1}.jpg",
                     "restaurants": d["restaurants"], "recipe": {k: d["recipe"].get(k) for k in recipe_keys}}
                    for i, d in enumerate(merged)],
@@ -168,7 +180,7 @@ def main():
             print("übersprungen (gibt es schon):", kw)
             continue
         try:
-            topic, prompts = build_topic(client, kw, page)
+            topic, prompts = build_topic(client, kw, page, [t["title"] for t in site["topics"]])
         except Exception as e:
             print(f"FEHLER bei {kw}: {type(e).__name__}: {str(e)[:200]}")
             continue

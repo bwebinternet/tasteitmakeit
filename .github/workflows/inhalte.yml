@@ -45,6 +45,8 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
       GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+      HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
+      HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
       MAX_KW: ${{ inputs.max_keywords || '5' }}
       MAX_TOPICS: ${{ inputs.max_themen || '5' }}
     steps:
@@ -76,6 +78,12 @@ jobs:
       - name: Themenseiten erzeugen
         run: python3 build_topics.py --max-topics "$MAX_TOPICS"
 
+      - name: Fotos erzeugen (Higgsfield)
+        run: if [ -n "$HF_API_KEY_ID" ]; then python3 make_images.py --max 40; else echo "Kein Higgsfield-Schlüssel – Seiten erscheinen vorerst ohne Fotos."; fi
+
+      - name: Native-Ad-Schlagzeilen exportieren
+        run: python3 export_native_ads.py
+
       - name: Seite testweise bauen
         working-directory: .
         run: |
@@ -87,7 +95,7 @@ jobs:
         run: |
           git config user.name "tasteitmakeit-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data/site.json pipeline/data public/idx
+          git add -A data/site.json pipeline/data public/idx public/img
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Neue Inhalte $(date +%Y-%m-%d)"
           git push
