@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.env*
+.wrangler
+pipeline/data/
+pipeline/.venv/
+__pycache__/

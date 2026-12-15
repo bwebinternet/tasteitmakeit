@@ -1,0 +1,7 @@
+{
+ "_info": "Partnerlink-Vorlagen je Anbieter. {url} = direkter Buchungslink (URL-kodiert). Leer lassen, solange kein Partnerprogramm freigeschaltet ist -> dann wird der normale Link verwendet.",
+ "opentable": {"network": "Partnerize", "template": ""},
+ "thefork":   {"network": "AWIN", "template": ""},
+ "quandoo":   {"network": "", "template": ""},
+ "resmio":    {"network": "", "template": ""}
+}
