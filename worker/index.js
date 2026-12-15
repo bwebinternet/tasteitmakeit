@@ -1,6 +1,6 @@
 // Einstiegspunkt des Workers: /api/* sind Server-Funktionen, alles andere sind statische Seiten.
 import { onRequestGet as place } from '../functions/api/place.js';
-import { search, trending, sync } from './search.js';
+import { search, trending, sync, maybeSync } from './search.js';
 
 export default {
   async fetch(request, env, ctx) {
@@ -15,6 +15,6 @@ export default {
     return env.ASSETS.fetch(request);
   },
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(sync(env).then(r => console.log('sync', JSON.stringify(r))));
+    ctx.waitUntil(maybeSync(env));
   },
 };

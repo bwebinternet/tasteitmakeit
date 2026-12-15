@@ -55,6 +55,7 @@ export async function search(request, env, ctx) {
   if (!env.DB) return json({ error: 'not configured' }, 503);
   const url = new URL(request.url);
   const { term, groups } = parseQuery(url.searchParams.get('q'));
+  ctx.waitUntil(maybeSync(env).catch(e => console.log('sync error', e?.message)));
   if (!groups.length) return json({ term, results: [] });
 
   const cache = caches.default;
@@ -141,4 +142,13 @@ export async function sync(env) {
     await env.DB.prepare(`INSERT OR REPLACE INTO meta (k, v) VALUES ('synced', ?)`).bind(digest).run();
   }
   return { imported: chunks.length, remainingChunks: remaining };
+}
+
+// Rückfall, falls der Zeitplan nicht läuft: höchstens alle 10 Minuten ein Abgleich, angestoßen durch eine Suche
+export async function maybeSync(env) {
+  const now = Date.now();
+  const last = Number(await env.DB.prepare(`SELECT v FROM meta WHERE k = 'sync_try'`).first('v') || 0);
+  if (now - last < 10 * 60 * 1000) return;
+  await env.DB.prepare(`INSERT OR REPLACE INTO meta (k, v) VALUES ('sync_try', ?)`).bind(String(now)).run();
+  console.log('sync', JSON.stringify(await sync(env)));
 }
