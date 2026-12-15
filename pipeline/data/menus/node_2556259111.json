@@ -1,0 +1,1 @@
+{"osm_id":"node_2556259111","name":"Mozzamo","cuisine":"italian","website":"https://mozzamo.de/pasing/","lat":48.1468593,"lon":11.4595857,"address":"Gleichmannstraße 1 81241 München","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='mozzamo.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}

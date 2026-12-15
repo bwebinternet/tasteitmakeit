@@ -1,0 +1,1 @@
+{"osm_id":"node_414661383","name":"Waldwirtschaft","cuisine":"bavarian","website":"https://waldwirtschaft.de/","lat":48.0669586,"lon":11.5396998,"address":"Georg-Kalb-Straße 3 82049 Pullach im Isartal","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='waldwirtschaft.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}

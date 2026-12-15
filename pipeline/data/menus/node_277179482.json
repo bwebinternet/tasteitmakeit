@@ -1,17 +1,1 @@
-{
- "osm_id": "node_277179482",
- "name": "Wirtshaus Valley’s",
- "cuisine": "regional",
- "website": "https://www.wirtshausvalley.de",
- "lat": 48.1172204,
- "lon": 11.5449862,
- "address": "Aberlestraße 52 81371",
- "place_id": null,
- "status": "ok",
- "sources": [
-  "https://www.wirtshausvalley.de/"
- ],
- "text": "Home - Wirtshaus Valley's\nHerzlich Willkommen im Wirtshaus Valley's!\nBraten, Schnitzel und deftige bayerische Standards - dazu Bier im Lokal oder auf einer Terrasse.",
- "crawled_at": "2026-12-14",
- "booking": {}
-}
+{"osm_id":"node_277179482","name":"Wirtshaus Valley’s","cuisine":"regional","website":"https://www.wirtshausvalley.de","lat":48.1172204,"lon":11.5449862,"address":"Aberlestraße 52 81371","place_id":"ChIJQcgejDXfnUcRx7QlLEs-oQM","status":"ok","sources":["https://www.wirtshausvalley.de/"],"text":"Home - Wirtshaus Valley's\nHerzlich Willkommen im Wirtshaus Valley's!\nBraten, Schnitzel und deftige bayerische Standards - dazu Bier im Lokal oder auf einer Terrasse.","crawled_at":"2026-12-14","booking":{},"place_checked":"2026-12-15"}

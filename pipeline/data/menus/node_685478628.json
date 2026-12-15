@@ -1,0 +1,1 @@
+{"osm_id":"node_685478628","name":"Mozzamo","cuisine":"italian","website":"https://mozzamo.de/thalkirchen/","lat":48.1051818,"lon":11.5439773,"address":"Pullacher Platz 6 München","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='mozzamo.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}

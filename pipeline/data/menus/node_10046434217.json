@@ -1,0 +1,1 @@
+{"osm_id":"node_10046434217","name":"Gold Cow","cuisine":"burger","website":"https://goldcow.de/2206","lat":48.2452471,"lon":11.4497181,"address":"Wallbergstraße 5 85221","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='goldcow.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}

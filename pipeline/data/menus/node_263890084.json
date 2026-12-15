@@ -1,17 +1,1 @@
-{
- "osm_id": "node_263890084",
- "name": "Spezlwirtschaft",
- "cuisine": "bavarian",
- "website": "https://www.spezlwirtschaft.me/",
- "lat": 48.1278283,
- "lon": 11.5994991,
- "address": "Pariser Straße 34 81667 München",
- "place_id": null,
- "status": "ok",
- "sources": [
-  "https://www.spezlwirtschaft.me/"
- ],
- "text": "Startseite - Spezlwirtschaft",
- "crawled_at": "2026-12-14",
- "booking": {}
-}
+{"osm_id":"node_263890084","name":"Spezlwirtschaft","cuisine":"bavarian","website":"https://www.spezlwirtschaft.me/","lat":48.1278283,"lon":11.5994991,"address":"Pariser Straße 34 81667 München","place_id":"ChIJS_gMjoHfnUcR9n73bsj3kBI","status":"ok","sources":["https://www.spezlwirtschaft.me/"],"text":"Startseite - Spezlwirtschaft","crawled_at":"2026-12-14","booking":{},"place_checked":"2026-12-15"}

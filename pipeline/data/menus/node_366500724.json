@@ -1,17 +1,1 @@
-{
- "osm_id": "node_366500724",
- "name": "Waldheim des evang. Handwerkervereins in Gräfelfing",
- "cuisine": "german",
- "website": "https://ehv-muenchen.de/waldheim/",
- "lat": 48.1201834,
- "lon": 11.4136088,
- "address": "Geigerstraße 33 82166 Gräfelfing",
- "place_id": null,
- "status": "ok",
- "sources": [
-  "https://ehv-muenchen.de/waldheim/"
- ],
- "text": "Waldheim Gräfelfing - Evangelischer Handwerker-Verein\nWaldheim Gräfelfing\nVereinsheim mit Biergarten im Grünen\nÖffnungszeiten\nDie aktuellen Öffnungszeiten finden Sie unter anderem bei\nGoogle Maps\noder unter\nhttps://www.waldheim-graefelfing.de/\nGelände\nSeit dem Jahr 1924 ist das \"Waldheim Gräfelfing\" im Besitz des Evangelischen Handwerker-Vereins.\nAuf einer Fläche von ca. 30 000 qm, die mitten im Naturschutzgebiet liegt, befindet sich außer dem Vereinsheim mit Ausschank und Sitzplätzen ein Kinderspielplatz, sowie eine große Spiel- und Fußballwiese.\nDer Biergarten steht auch Nicht-Mitgliedern offen.\nAuf dem Gelände befinden sich zudem eine Stockbahn und eine Tischtennisplatte. Die Tischtennisplatte kann kostenfrei genutzt werden, die Stockbahn gegen Gebühr.\nRings um das Waldheim finden sich seltene Pflanzen und Biotope, die vom\nLandesbund für Vogelschutz\nbetreut werden. Zudem engagiert sich der Bund Naturschutz Gräfelfing im Bereich des Hutewaldes und kümmert sich aktiv um den Naturschutz.\nÖffnungszeiten\nDie aktuellen Öffnungszeiten finden Sie unter anderem bei\nGoogle Maps\noder unter\nhttps://www.waldheim-graefelfing.de/\nAnfahrt & Kontakt\nWaldheim\nGeigerstraße 33, 82116 Gräfelfing\n(0 89) 89 40 88 92\nS 6 bis Bahnhof Gräfelfing. Ab dort 1,1 km zu Fuß.\nParkplätze sind in begrenzter Anzahl vorhanden, wir empfehlen die Anreise zu Fuß oder mit dem Fahrrad\nCookie Consent mit Real Cookie Banner",
- "crawled_at": "2026-12-14",
- "booking": {}
-}
+{"osm_id":"node_366500724","name":"Waldheim des evang. Handwerkervereins in Gräfelfing","cuisine":"german","website":"https://ehv-muenchen.de/waldheim/","lat":48.1201834,"lon":11.4136088,"address":"Geigerstraße 33 82166 Gräfelfing","place_id":"ChIJjX03zZnXnUcRBSSHr2HeYzI","status":"ok","sources":["https://ehv-muenchen.de/waldheim/"],"text":"Waldheim Gräfelfing - Evangelischer Handwerker-Verein\nWaldheim Gräfelfing\nVereinsheim mit Biergarten im Grünen\nÖffnungszeiten\nDie aktuellen Öffnungszeiten finden Sie unter anderem bei\nGoogle Maps\noder unter\nhttps://www.waldheim-graefelfing.de/\nGelände\nSeit dem Jahr 1924 ist das \"Waldheim Gräfelfing\" im Besitz des Evangelischen Handwerker-Vereins.\nAuf einer Fläche von ca. 30 000 qm, die mitten im Naturschutzgebiet liegt, befindet sich außer dem Vereinsheim mit Ausschank und Sitzplätzen ein Kinderspielplatz, sowie eine große Spiel- und Fußballwiese.\nDer Biergarten steht auch Nicht-Mitgliedern offen.\nAuf dem Gelände befinden sich zudem eine Stockbahn und eine Tischtennisplatte. Die Tischtennisplatte kann kostenfrei genutzt werden, die Stockbahn gegen Gebühr.\nRings um das Waldheim finden sich seltene Pflanzen und Biotope, die vom\nLandesbund für Vogelschutz\nbetreut werden. Zudem engagiert sich der Bund Naturschutz Gräfelfing im Bereich des Hutewaldes und kümmert sich aktiv um den Naturschutz.\nÖffnungszeiten\nDie aktuellen Öffnungszeiten finden Sie unter anderem bei\nGoogle Maps\noder unter\nhttps://www.waldheim-graefelfing.de/\nAnfahrt & Kontakt\nWaldheim\nGeigerstraße 33, 82116 Gräfelfing\n(0 89) 89 40 88 92\nS 6 bis Bahnhof Gräfelfing. Ab dort 1,1 km zu Fuß.\nParkplätze sind in begrenzter Anzahl vorhanden, wir empfehlen die Anreise zu Fuß oder mit dem Fahrrad\nCookie Consent mit Real Cookie Banner","crawled_at":"2026-12-14","booking":{},"place_checked":"2026-12-15"}

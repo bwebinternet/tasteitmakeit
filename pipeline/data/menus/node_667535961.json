@@ -1,0 +1,1 @@
+{"osm_id":"node_667535961","name":"Bei Mario","cuisine":"italian","website":"http://ristorantebeimario.de/","lat":48.1521395,"lon":11.5782839,"address":"Adalbertstraße 15 80799 München","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='ristorantebeimario.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}

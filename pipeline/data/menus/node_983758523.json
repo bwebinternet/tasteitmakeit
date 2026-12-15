@@ -1,0 +1,1 @@
+{"osm_id":"node_983758523","name":"Maison Massard","cuisine":"french","website":"https://maison-massard.de/","lat":48.1255529,"lon":11.5978279,"address":"Bazeillesstraße 5 81669 München","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='maison-massard.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}

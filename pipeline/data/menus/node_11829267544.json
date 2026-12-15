@@ -1,0 +1,1 @@
+{"osm_id":"node_11829267544","name":"Hofbräuhaus","cuisine":"bavarian","website":"https://www.hofbraeuhaus.de/","lat":48.1376334,"lon":11.5799788,"address":"","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='www.hofbraeuhaus.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}

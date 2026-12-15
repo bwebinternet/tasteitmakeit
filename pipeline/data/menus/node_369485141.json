@@ -1,17 +1,1 @@
-{
- "osm_id": "node_369485141",
- "name": "Gasthaus zur Post",
- "cuisine": "regional;balkan",
- "website": "https://www.mkh-corp.com",
- "lat": 48.0998827,
- "lon": 11.6301391,
- "address": "Pfanzeltplatz 12 81737 München",
- "place_id": null,
- "status": "ok",
- "sources": [
-  "https://www.mkh-corp.com/"
- ],
- "text": "Restaurant Gasthaus Zur Post Altperlach bei Zwei Löwen | Besuchen & Genießen – Jetzt Reservieren\n0\nZwei Löwen – Moderner Grill, bayerisch-mediterran gedacht.\nWir verbinden die Herzlichkeit bayerischer Gastlichkeit mit den Aromen des Mittelmeers. Unsere Küche setzt auf Qualität, regionale Produkte und faire Preise – vom Schnitzel über Ćevapi und saisonale Spezialitäten bis zu vegetarischen Optionen. Dazu gibt’s eine stimmige Getränkeauswahl mit Bier vom Fass, Cocktail, Weinen und Klassikern an der Bar. Der Nebenraum der Restaurant bietet für Versammlungen und Feiern bis zu 40 Personen Platz.",
- "crawled_at": "2026-12-14",
- "booking": {}
-}
+{"osm_id":"node_369485141","name":"Gasthaus zur Post","cuisine":"regional;balkan","website":"https://www.mkh-corp.com","lat":48.0998827,"lon":11.6301391,"address":"Pfanzeltplatz 12 81737 München","place_id":"ChIJLwEca9rfnUcRMpE5TaxRMag","status":"ok","sources":["https://www.mkh-corp.com/"],"text":"Restaurant Gasthaus Zur Post Altperlach bei Zwei Löwen | Besuchen & Genießen – Jetzt Reservieren\n0\nZwei Löwen – Moderner Grill, bayerisch-mediterran gedacht.\nWir verbinden die Herzlichkeit bayerischer Gastlichkeit mit den Aromen des Mittelmeers. Unsere Küche setzt auf Qualität, regionale Produkte und faire Preise – vom Schnitzel über Ćevapi und saisonale Spezialitäten bis zu vegetarischen Optionen. Dazu gibt’s eine stimmige Getränkeauswahl mit Bier vom Fass, Cocktail, Weinen und Klassikern an der Bar. Der Nebenraum der Restaurant bietet für Versammlungen und Feiern bis zu 40 Personen Platz.","crawled_at":"2026-12-14","booking":{},"place_checked":"2026-12-15"}

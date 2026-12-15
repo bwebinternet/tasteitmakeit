@@ -1,0 +1,1 @@
+{"osm_id":"node_219688125","name":"Drunken Cow","cuisine":"burger","website":"https://drunkencow.de/","lat":48.1497066,"lon":11.5608937,"address":"Gabelsbergerstraße 58 80333 München","place_id":null,"status":"error","error":"HTTPSConnectionPool(host='drunkencow.de', port=443): Read timed out. (read timeout=15)","crawled_at":"2026-12-15"}
