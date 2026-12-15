@@ -148,7 +148,7 @@ export async function sync(env) {
 export async function maybeSync(env) {
   const now = Date.now();
   const last = Number(await env.DB.prepare(`SELECT v FROM meta WHERE k = 'sync_try'`).first('v') || 0);
-  if (now - last < 10 * 60 * 1000) return;
+  if (now - last < 9 * 60 * 1000) return;
   await env.DB.prepare(`INSERT OR REPLACE INTO meta (k, v) VALUES ('sync_try', ?)`).bind(String(now)).run();
   console.log('sync', JSON.stringify(await sync(env)));
 }
