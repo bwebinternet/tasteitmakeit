@@ -17,11 +17,12 @@ npm run dev          # http://localhost:3000
 npx next build       # statischer Export nach ./out
 ```
 
-## Cloudflare Pages
+## Cloudflare Workers (Workers Builds, verbunden mit GitHub)
 - Build-Befehl: `npx next build`
-- Ausgabeordner: `out`
-- Umgebungsvariablen: `NODE_VERSION=22`, `GOOGLE_MAPS_API_KEY=<Places API (New)>` (als „Secret“)
-- Der Ordner `functions/` wird automatisch als Server-Funktion erkannt (`/api/place`).
+- Deploy-Befehl: `npx wrangler deploy` (liest `wrangler.jsonc`)
+- Statische Seiten kommen aus `out/`, `/api/place` läuft über `worker/index.js`
+- Laufzeit-Secret im Worker (Settings → Variables and Secrets): `GOOGLE_MAPS_API_KEY`
+- Build-Variable: `NODE_VERSION=22`
 
 ## Vor dem Livegang
 - Impressum ergänzen (Registergericht, HRB, USt-IdNr.) – `app/impressum/page.js`
