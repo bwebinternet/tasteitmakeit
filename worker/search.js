@@ -36,10 +36,22 @@ export function parseQuery(q) {
   return { term: words.join(' '), groups };
 }
 
+// Kurze Begriffe nur am Wortanfang oder -ende ("Ramen" nicht in "temperamentvoll", "Pho" nicht in "Phosphat")
+const esc = v => v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const reCache = new Map();
+function shortRe(v) {
+  if (!reCache.has(v)) {
+    const e = esc(v), B = '[^a-zß]';
+    reCache.set(v, v.length <= 3 ? new RegExp(`(^|${B})${e}($|${B})`) : new RegExp(`(^|${B})${e}|${e}($|${B})`));
+  }
+  return reCache.get(v);
+}
+
 function lineHits(line, groups) {
   const f = fold(line);
   return groups.every(g => g.some(v => {
     if (!f.includes(v)) return false;
+    if (v.length <= 5 && !shortRe(v).test(f)) return false;
     const fp = Object.entries(FALSE).find(([k]) => v.startsWith(k));
     if (!fp) return true;
     // mindestens ein Wort mit dem Begriff, das kein Scheintreffer ist
@@ -66,7 +78,7 @@ export async function search(request, env, ctx) {
     const match = groups.map(g => '(' + g.map(v => `"${v.replace(/"/g, '""')}"`).join(' OR ') + ')').join(' AND ');
     const { results } = await env.DB.prepare(
       `SELECT r.id, r.name, r.lat, r.lon, r.address, r.website, r.menu_url AS menuUrl, r.place_id AS placeId,
-              r.booking, d.body FROM docs d JOIN rest r ON r.n = d.rowid WHERE docs MATCH ?1 LIMIT 150`,
+              r.booking, d.body FROM docs d JOIN rest r ON r.n = d.rowid WHERE docs MATCH ?1 LIMIT 250`,
     ).bind(match).all();
     const out = [];
     for (const r of results) {
