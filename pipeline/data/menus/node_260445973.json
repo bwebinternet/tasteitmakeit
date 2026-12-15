@@ -1,0 +1,17 @@
+{
+ "osm_id": "node_260445973",
+ "name": "Truderinger Wirtshaus",
+ "cuisine": "regional",
+ "website": "https://truderingerwirtshaus.de/",
+ "lat": 48.1259405,
+ "lon": 11.6739532,
+ "address": "Kirchtruderinger Straße 17 81829 München",
+ "place_id": null,
+ "status": "ok",
+ "sources": [
+  "https://truderingerwirtshaus.de/"
+ ],
+ "text": "Truderinger Wirtshaus München - Tradition trifft Moderne",
+ "crawled_at": "2026-12-14",
+ "booking": {}
+}

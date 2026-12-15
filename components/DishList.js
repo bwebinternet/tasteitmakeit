@@ -106,8 +106,8 @@ export default function DishList({ dishes }) {
         return (
           <article className="dish" key={key}>
             <figure>
-              {d.image && <img src={d.image} alt={d.title} loading="lazy" width="1000" height="753" />}
-              <figcaption className="sym">Symbolbild</figcaption>
+              {d.image ? <><img src={d.image} alt={d.title} loading="lazy" width="1000" height="753" /><figcaption className="sym">Symbolbild</figcaption></>
+                : <div className="noimg" aria-hidden="true" />}
             </figure>
             <div>
               <div className="km">{dist != null ? dist.toFixed(1).replace('.', ',') + ' km' : ''}</div>

@@ -1,0 +1,17 @@
+{
+ "osm_id": "node_279831411",
+ "name": "Lupo",
+ "cuisine": "italian;regional",
+ "website": "https://www.tc-lupo.de/",
+ "lat": 48.1664005,
+ "lon": 11.5697797,
+ "address": "Erich-Kästner-Straße 43 80796 München",
+ "place_id": null,
+ "status": "ok",
+ "sources": [
+  "https://www.tc-lupo.de/speisekarte/"
+ ],
+ "text": "schmankerl-1\n089/30 34 88\ninfo@tc-lupo.de\nErich-KÃ¤stner-StraÃe 43, 80796 MÃ¼nchen\nRechtliches\nImpressum\nDatenschutzerklÃ¤rung\nAnfahrt\nAdresse\nGaststÃ¤tte Lupo\nErich-KÃ¤stner-StraÃe 43\n80796 MÃ¼nchen",
+ "crawled_at": "2026-12-14",
+ "booking": {}
+}

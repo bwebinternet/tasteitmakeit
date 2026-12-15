@@ -61,3 +61,7 @@ a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}img{display:blo
 /* Fuß */
 .foot{background:#141414;color:#d8d6cf;padding:44px 0;font-family:"Archivo Variable",Archivo,sans-serif;font-size:14px}.foot .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
 .foot b{display:block;color:#fff;font-size:15px;margin-bottom:6px}.foot p{margin:0;line-height:1.55}.foot .logo{color:#fff;font-size:26px}
+
+/* Platzhalter, solange ein Thema noch keine Fotos hat */
+.noimg{aspect-ratio:4/3;background:var(--tint);border-top:4px solid var(--red);margin-bottom:12px}
+.dishes .noimg{background:var(--bg)}

@@ -1,0 +1,712 @@
+{
+ "rosenkohl rezept": {
+  "keyword": "rosenkohl rezept",
+  "slug": "rosenkohl",
+  "restaurant_count": 5,
+  "dishes": [
+   {
+    "title": "Wildschweinrückensteak mit Pfeffersoße, Speck-Rosenkohl und Rösti",
+    "slug": "wildschweinrueckensteak-mit-pfeffersosse-speck-rosenkohl-und-roesti",
+    "restaurants": [
+     {
+      "osm_id": "node_71154228",
+      "name": "Pfandl Wirt",
+      "address": "Putzbrunner Straße 10 85521 Ottobrunn",
+      "lat": 48.0655904,
+      "lon": 11.6625858,
+      "place_id": "ChIJgc3ZNuzhnUcR96OdVBNleUE",
+      "seen_at": "2026-12-14",
+      "website": "https://www.pfandlwirt.de/",
+      "menu_url": "https://www.pfandlwirt.de/galerie/unsere-gerichte",
+      "booking": {},
+      "menu_name": "Wildschweinrückensteak \"Madagaskar\" mit Pfeffersoße, Speck-Rosenkohl und Rösti",
+      "role": "hauptgericht",
+      "price": null
+     }
+    ],
+    "recipe": {
+     "title": "Wildschweinrückensteak mit Pfeffersoße, Speck-Rosenkohl und Rösti",
+     "intro": "Ein herbstlicher Klassiker, wie man ihn von bayerischen Wirtshaus-Speisekarten kennt, hier als eigene, alltagstaugliche Version für zuhause. Der Rosenkohl wird erst blanchiert und dann im Speckfett angebraten. So bleibt er grün, bissfest und mild-nussig statt bitter. Dazu kommen ein knuspriges Rösti und eine cremige Pfeffersoße.",
+     "prep_minutes": 40,
+     "cook_minutes": 50,
+     "difficulty": "mittel",
+     "ingredients": [
+      {
+       "group": "Speck-Rosenkohl",
+       "items": [
+        "600 g frischer Rosenkohl (mittelgroße, feste, geschlossene Röschen)",
+        "120 g durchwachsener Räucherspeck, in kleinen Würfeln",
+        "1 mittelgroße Zwiebel, fein gewürfelt",
+        "1 EL Butter",
+        "100 ml Gemüse- oder Geflügelbrühe",
+        "1 Prise Zucker",
+        "frisch geriebene Muskatnuss",
+        "Salz und frisch gemahlener schwarzer Pfeffer",
+        "1 TL Zitronensaft (nach Geschmack)",
+        "Zum Blanchieren: 2 l Wasser, 2 TL Salz, eine große Schüssel Eiswasser"
+       ]
+      },
+      {
+       "group": "Wildschweinrückensteaks",
+       "items": [
+        "4 Wildschweinrückensteaks à ca. 180 g, 2 bis 2,5 cm dick",
+        "1 EL Butterschmalz oder Rapsöl zum Braten",
+        "1 EL Butter",
+        "2 Zweige Thymian",
+        "1 Knoblauchzehe, angedrückt",
+        "Salz und frisch gemahlener Pfeffer"
+       ]
+      },
+      {
+       "group": "Pfeffersoße",
+       "items": [
+        "2 Schalotten, fein gewürfelt",
+        "1 EL Butter",
+        "1 EL Tomatenmark",
+        "1 TL schwarze Pfefferkörner, grob zerstoßen",
+        "1 EL grüne Pfefferkörner (aus dem Glas), abgetropft und leicht angedrückt",
+        "100 ml kräftiger Rotwein",
+        "200 ml Wildfond (ersatzweise Kalbs- oder Rinderfond)",
+        "150 g Sahne",
+        "1 EL Preiselbeeren",
+        "1 Schuss Cognac (optional)",
+        "Salz",
+        "1 TL Speisestärke, in 1 EL kaltem Wasser angerührt (nur bei Bedarf)"
+       ]
+      },
+      {
+       "group": "Rösti",
+       "items": [
+        "800 g vorwiegend festkochende Kartoffeln",
+        "1 TL Salz",
+        "1 Prise Muskat",
+        "3 bis 4 EL Butterschmalz zum Ausbacken"
+       ]
+      }
+     ],
+     "steps": [
+      "Vorbereitung: Die Steaks mindestens 30 Minuten vor dem Braten aus dem Kühlschrank nehmen, damit sie Raumtemperatur annehmen und gleichmäßig garen. Den Backofen auf 100 °C Ober-/Unterhitze vorheizen. Ein Backblech und vier Teller hineinstellen, damit die fertigen Komponenten warm bleiben.",
+      "Rosenkohl putzen: Welke oder gelbe äußere Blätter entfernen. Den trockenen braunen Strunkansatz hauchdünn abschneiden, sodass die Röschen nicht auseinanderfallen. Bei sehr großen Röschen den Strunk zusätzlich kreuzweise einschneiden, damit sie gleichmäßig garen. Röschen in einer Schüssel kurz in kaltem Wasser waschen und abtropfen lassen. Sehr kleine und sehr große Röschen am besten sortieren und die großen halbieren, damit alle gleichzeitig gar werden.",
+      "Rosenkohl blanchieren: Die 2 l Wasser mit 2 TL Salz in einem großen Topf stark aufkochen. Den Rosenkohl hineingeben und bei sprudelndem Kochen 4 bis 5 Minuten garen, bis er außen leicht weich ist, im Kern aber noch Biss hat. Kurz vor dem Ende ein Röschen probieren. Mit einer Schaumkelle direkt in das Eiswasser geben und 2 Minuten abschrecken. So bleibt die Farbe leuchtend grün und der Garprozess stoppt. Gut abtropfen lassen, auf einem Küchentuch trocken tupfen und der Länge nach halbieren oder vierteln. Je trockener der Rosenkohl, desto besser bräunt er später.",
+      "Rösti vorbereiten: Die Kartoffeln schälen und auf der groben Seite der Reibe raspeln. Nicht wässern, denn die Stärke sorgt für Halt. Die Raspel portionsweise in einem sauberen Küchentuch kräftig auspressen, bis kaum noch Flüssigkeit austritt. Mit Salz und Muskat mischen.",
+      "Rösti braten: 2 EL Butterschmalz in einer großen beschichteten Pfanne bei mittlerer Hitze erhitzen. Die Kartoffelmasse in vier Portionen locker zu etwa 1,5 cm dicken Talern in die Pfanne geben und leicht flach drücken, nicht festpressen. Bei mittlerer bis niedriger Hitze 6 bis 7 Minuten pro Seite goldbraun und knusprig braten, zwischendurch bei Bedarf Butterschmalz nachgeben. Fertige Rösti auf einem Gitter oder Blech im Ofen warmhalten. Gegebenenfalls in zwei Durchgängen arbeiten.",
+      "Speck für den Rosenkohl auslassen: In einer weiten Pfanne die Speckwürfel ohne zusätzliches Fett bei mittlerer Hitze 5 bis 6 Minuten langsam auslassen, bis sie knusprig und goldbraun sind. Den Speck mit einer Schaumkelle herausnehmen und beiseitestellen. Das ausgelassene Fett in der Pfanne lassen, es gibt dem Rosenkohl später das Aroma.",
+      "Pfeffersoße ansetzen: In einem kleinen Topf die Butter erhitzen und die Schalotten 2 bis 3 Minuten glasig dünsten. Tomatenmark und beide Pfeffersorten zugeben und 1 Minute mitrösten, bis es angenehm duftet. Mit Cognac (falls verwendet) und Rotwein ablöschen und auf etwa die Hälfte einkochen lassen. Wildfond zugießen und 10 Minuten leise köcheln lassen, bis die Flüssigkeit sämig und um etwa ein Drittel reduziert ist.",
+      "Soße vollenden: Sahne und Preiselbeeren in die Soße rühren und weitere 5 bis 8 Minuten sanft einköcheln lassen. Mit Salz abschmecken. Ist sie zu dünn, die angerührte Speisestärke einrühren und kurz aufkochen. Die Soße bei kleinster Hitze warmhalten. Sie sollte den Löffel gut überziehen. Nach Wunsch noch etwas Pfeffer nachlegen.",
+      "Rosenkohl braten: Die Pfanne mit dem Speckfett wieder auf mittlere bis hohe Hitze stellen und die Butter zugeben. Zwiebelwürfel 2 Minuten glasig anschwitzen. Den blanchierten Rosenkohl mit den Schnittflächen nach unten einlegen und 4 bis 5 Minuten ohne Rühren anbraten, bis die Schnittflächen goldbraun karamellisiert sind. Dann kurz durchschwenken und mit Salz, reichlich Pfeffer, Muskat und einer Prise Zucker würzen.",
+      "Rosenkohl fertig garen: Die Brühe angießen und mit Deckel 2 bis 3 Minuten dämpfen, bis der Rosenkohl bissfest-zart ist und die Flüssigkeit fast verdampft ist. Deckel abnehmen, den Speck wieder untermischen und alles 1 Minute durchschwenken. Mit Zitronensaft abschmecken, denn die Säure rundet die leichte Herbe ab. Bis zum Servieren im Ofen warmhalten.",
+      "Steaks braten: Die Steaks mit Küchenpapier trocken tupfen und erst direkt vor dem Braten rundum salzen und pfeffern. Butterschmalz in einer schweren Pfanne stark erhitzen. Die Steaks einlegen und pro Seite 2 bis 3 Minuten kräftig anbraten. Hitze reduzieren, Butter, Thymian und Knoblauch zugeben und die Steaks 1 Minute mit der aufschäumenden Butter begießen.",
+      "Garen und ruhen lassen: Die Steaks auf ein Gitter oder Blech legen und im Ofen bei 100 °C etwa 8 bis 12 Minuten nachgaren, bis die Kerntemperatur 70 bis 72 °C beträgt. Wildschwein sollte durchgegart sein und nicht roh oder blutig auf den Tisch kommen. Anschließend 5 Minuten locker abgedeckt ruhen lassen, damit sich der Fleischsaft verteilt.",
+      "Anrichten: Je ein Rösti auf einen vorgewärmten Teller setzen, das Steak daneben legen und mit Pfeffersoße nappieren oder die Soße separat dazu reichen. Den Speck-Rosenkohl danebenlegen und sofort servieren."
+     ],
+     "tips": [
+      "Rosenkohl einkaufen: Feste, geschlossene Röschen mit frischem, grünem Aussehen wählen. Gelbliche, lockere oder stark schwarzfleckige Röschen meiden. Nach dem ersten Frost schmeckt Rosenkohl meist besonders mild, da die Pflanze Stärke in Zucker umwandelt.",
+      "Gegen Bitterkeit und Kohlgeruch: Nicht zu lange garen. Zu weich gekochter Rosenkohl wird bitter, graugrün und riecht stark nach Schwefel. Blanchieren mit Salz, Abschrecken und kurzes Anbraten ist die schonendste Methode.",
+      "Gleichmäßige Größe: Röschen ähnlicher Größe garen gleichmäßig. Große Röschen halbieren oder vierteln, kleine ganz lassen.",
+      "Röstaromen: Den Rosenkohl gut abtrocknen und nicht zu eng in die Pfanne legen. Lieber in zwei Portionen braten, sonst dämpft er statt zu bräunen.",
+      "Vorbereiten: Rosenkohl kann am Vortag geputzt, blanchiert und abgeschreckt werden. Im Kühlschrank luftdicht aufbewahrt, muss er vor dem Servieren nur noch mit dem Speck angebraten werden.",
+      "Varianten: Für mehr Biss geröstete Haselnüsse oder gehackte Maronen unterheben. Mit einem Spritzer Apfelessig oder einem Löffel Senf bekommt der Rosenkohl eine frische Note. Vegetarisch funktioniert er mit Butter und Röstzwiebeln statt Speck.",
+      "Wildschwein: Fleisch vom Metzger oder Jäger kaufen, das auf Trichinen untersucht wurde. Trotzdem immer durchgaren, am sichersten mit einem Bratenthermometer (Kerntemperatur 70 bis 72 °C).",
+      "Rösti-Alternative: Wer es einfacher mag, kocht die Kartoffeln am Vortag in der Schale, lässt sie auskühlen und raspelt sie am nächsten Tag. Das ergibt ein lockereres Rösti, das weniger Wasser abgibt.",
+      "Getränk: Dazu passt ein kräftiger, nicht zu tanninreicher Rotwein wie Spätburgunder oder ein dunkles Festbier."
+     ],
+     "faq": [
+      {
+       "q": "Warum schmeckt mein Rosenkohl bitter?",
+       "a": "Bitterstoffe verstärken sich bei zu langem Kochen. Außerdem sind sehr große, ältere Röschen herber. Kurz blanchieren, sofort abschrecken, danach kurz anbraten, und der Rosenkohl bleibt mild. Eine Prise Zucker, Speck oder ein Spritzer Zitronensaft gleichen Restbitterkeit aus."
+      },
+      {
+       "q": "Muss ich Rosenkohl blanchieren?",
+       "a": "Nicht zwingend, aber es lohnt sich. Das Blanchieren sorgt für gleichmäßige Garung, leuchtend grüne Farbe und weniger Kohlgeruch. Ohne Blanchieren braucht der geviertelte Rosenkohl in der Pfanne etwa 12 bis 15 Minuten, bis er gar ist, und bräunt dabei schneller."
+      },
+      {
+       "q": "Kann ich TK-Rosenkohl verwenden?",
+       "a": "Ja. TK-Rosenkohl ist bereits blanchiert. Ungetaut direkt in die Pfanne geben, bei starker Hitze das Wasser verdampfen lassen und dann wie im Rezept anbraten. Er wird nicht ganz so knackig, schmeckt aber gut."
+      },
+      {
+       "q": "Kann ich den Speck-Rosenkohl vorbereiten?",
+       "a": "Ja. Putzen, Blanchieren und Abschrecken lassen sich am Vortag erledigen. Fertig gebratener Rosenkohl hält sich im Kühlschrank 1 bis 2 Tage und kann in der Pfanne aufgewärmt werden, verliert dabei aber etwas Biss und Farbe."
+      },
+      {
+       "q": "Wie erkenne ich, wann das Wildschweinsteak gar ist?",
+       "a": "Am zuverlässigsten mit einem Bratenthermometer: 70 bis 72 °C Kerntemperatur. Der austretende Saft sollte klar sein, das Fleisch im Inneren blassrosa bis hellgrau und nicht roh."
+      },
+      {
+       "q": "Womit kann ich Wildfond ersetzen?",
+       "a": "Mit Kalbs- oder Rinderfond. Ein paar zerdrückte Wacholderbeeren geben der Soße ein wildtypisches Aroma."
+      },
+      {
+       "q": "Wie wird das Rösti richtig knusprig?",
+       "a": "Die Kartoffelraspel gut auspressen, genug Butterschmalz verwenden und das Rösti bei mittlerer Hitze ohne Hin-und-her-Wenden braten. Erst wenden, wenn sich die Unterseite goldbraun von der Pfanne löst."
+      }
+     ],
+     "seo_title": "Wildschwein-Rückensteak mit Speck-Rosenkohl & Rösti",
+     "meta_description": "Wildschweinsteak mit Pfeffersoße, Rösti und Speck-Rosenkohl für 4 Personen: Rezept mit ausführlicher Anleitung, damit der Rosenkohl nicht bitter wird."
+    }
+   },
+   {
+    "title": "Hirschgulasch mit Spätzle und Rosenkohl",
+    "slug": "hirschgulasch-mit-spaetzle-und-rosenkohl",
+    "restaurants": [
+     {
+      "osm_id": "node_308039139",
+      "name": "Schwabinger Wassermann",
+      "address": "Herzogstraße 82 80796 München",
+      "lat": 48.1628157,
+      "lon": 11.5728557,
+      "place_id": "ChIJ_3OdKMV1nkcRjTfb3jQ6bdI",
+      "seen_at": "2026-12-14",
+      "website": "https://www.schwabinger-wassermann.de/",
+      "menu_url": "https://schwabinger-wassermann.de/wp-content/uploads/Mittagskarte.pdf",
+      "booking": {},
+      "menu_name": "Hirschgulasch mit Spätzle und Rosenkohl",
+      "role": "hauptgericht",
+      "price": null
+     }
+    ],
+    "recipe": {
+     "title": "Hirschgulasch mit Spätzle und Rosenkohl mit Speck",
+     "intro": "Hirschgulasch mit Spätzle und Rosenkohl steht in dieser oder ähnlicher Form auf vielen Münchner Speisekarten. Dies ist eine eigene, alltagstaugliche Version für zu Hause. Der Rosenkohl wird erst kurz blanchiert und dann mit Speck goldbraun gebraten. So schmeckt er nussig-mild und nicht bitter oder matschig.",
+     "prep_minutes": 45,
+     "cook_minutes": 110,
+     "difficulty": "mittel",
+     "ingredients": [
+      {
+       "group": "Hirschgulasch",
+       "items": [
+        "800 g Hirschgulasch (Keule oder Schulter), in 3 cm große Würfel geschnitten",
+        "3 EL Butterschmalz oder Rapsöl",
+        "2 große Zwiebeln (ca. 300 g), grob gewürfelt",
+        "2 Karotten, gewürfelt",
+        "2 EL Tomatenmark",
+        "1 EL Mehl",
+        "1 TL Paprikapulver edelsüß",
+        "400 ml trockener Rotwein",
+        "400 ml Wildfond oder Rinderbrühe",
+        "2 Lorbeerblätter",
+        "6 Wacholderbeeren, leicht angedrückt",
+        "1 TL getrockneter Thymian",
+        "2 EL Preiselbeeren",
+        "1 Stück Zartbitterschokolade (ca. 10 g), optional",
+        "Salz und schwarzer Pfeffer aus der Mühle"
+       ]
+      },
+      {
+       "group": "Spätzle",
+       "items": [
+        "400 g Mehl (Type 405 oder Spätzlemehl)",
+        "4 Eier (Größe M)",
+        "150 ml Mineralwasser mit Kohlensäure",
+        "1 TL Salz",
+        "1 Prise frisch geriebene Muskatnuss",
+        "2 EL Butter zum Schwenken"
+       ]
+      },
+      {
+       "group": "Rosenkohl mit Speck",
+       "items": [
+        "700 g Rosenkohl, frisch (alternativ tiefgekühlt)",
+        "100 g durchwachsener Speck oder Bacon, in kleinen Würfeln",
+        "1 Schalotte, fein gewürfelt",
+        "1 EL Butter",
+        "100 ml Gemüsebrühe",
+        "1 Prise Zucker",
+        "frisch geriebene Muskatnuss",
+        "1 TL Zitronensaft",
+        "2 EL grob gehackte Haselnüsse, trocken geröstet (optional)",
+        "Salz und Pfeffer",
+        "Salzwasser zum Blanchieren (ca. 2 l Wasser mit 2 TL Salz)",
+        "Eiswasser oder sehr kaltes Wasser zum Abschrecken"
+       ]
+      }
+     ],
+     "steps": [
+      "Gulasch vorbereiten: Das Fleisch mit Küchenpapier gut trocken tupfen und erst kurz vor dem Anbraten salzen und pfeffern. Nasses Fleisch kocht nur im eigenen Saft und bekommt keine Röstaromen.",
+      "Fleisch anbraten: Butterschmalz in einem großen Schmortopf stark erhitzen. Das Fleisch in 2–3 Portionen jeweils 4–5 Minuten rundum kräftig braun anbraten und herausnehmen. Der Topf darf nicht überfüllt sein.",
+      "Gemüse anrösten: Zwiebeln und Karotten in den Bratensatz geben und 5–6 Minuten bei mittlerer Hitze goldbraun rösten. Tomatenmark und Paprikapulver 1 Minute mitrösten, dann das Mehl einrühren und kurz anschwitzen.",
+      "Ablöschen und schmoren: Mit dem Rotwein ablöschen und den Bratensatz vom Boden lösen. Den Wein um etwa die Hälfte einkochen lassen (ca. 5 Minuten). Fleisch, Fond, Lorbeer, Wacholder und Thymian dazugeben. Zugedeckt bei kleiner Hitze 90–100 Minuten sanft köcheln lassen, bis das Fleisch weich ist. Gelegentlich umrühren und bei Bedarf einen Schluck Wasser nachgießen.",
+      "Rosenkohl putzen (ab ca. 60 Minuten Gulaschzeit): Welke oder gelbe äußere Blätter entfernen. Den Strunk nur hauchdünn abschneiden, damit die Röschen nicht auseinanderfallen. Die Röschen der Größe nach sortieren und große der Länge nach halbieren, mittlere vierteln oder ebenfalls halbieren. Nur so garen alle Stücke gleichmäßig.",
+      "Rosenkohl blanchieren: Das Salzwasser sprudelnd aufkochen. Den Rosenkohl 4 Minuten kochen, nicht länger. Dann sofort in Eiswasser abschrecken, damit er knackig und grün bleibt. Gut abtropfen lassen und auf einem Küchentuch trocken tupfen. Trockene Röschen bräunen in der Pfanne deutlich besser. Das Blanchieren macht den Kohl milder und verkürzt die Bratzeit. Den Kohl kannst du so schon bis zu einen Tag vorher vorbereiten.",
+      "Spätzleteig herstellen: Mehl, Eier, Mineralwasser, Salz und Muskat in einer Schüssel mit dem Kochlöffel oder Handmixer kräftig 4–5 Minuten schlagen, bis der Teig Blasen wirft und zäh vom Löffel reißt. Er soll schwer vom Löffel fallen. Ist er zu fest, esslöffelweise Wasser zugeben, ist er zu flüssig, etwas Mehl. 10 Minuten quellen lassen.",
+      "Gulasch abschmecken: Etwa 10 Minuten vor Ende der Garzeit die Preiselbeeren einrühren. Mit Salz, Pfeffer und nach Wunsch etwas Schokolade abrunden. Ist die Sauce zu dünn, ohne Deckel kurz einkochen lassen. Lorbeerblätter entfernen. Bis zum Servieren zugedeckt warm halten.",
+      "Speck auslassen: Eine große Pfanne ohne zusätzliches Fett erhitzen. Die Speckwürfel bei mittlerer Hitze 4–5 Minuten auslassen, bis sie knusprig sind. Mit einer Schaumkelle herausnehmen, das Fett in der Pfanne lassen. Bei sehr magerem Speck 1 TL Öl zugeben.",
+      "Rosenkohl braten: Butter zum Speckfett geben und die Pfanne bei mittlerer bis hoher Hitze erhitzen. Den Rosenkohl mit der Schnittfläche nach unten einlegen, nicht zu eng, sonst dämpft er. Eventuell in 2 Portionen braten. Ohne Rühren 4–5 Minuten braten, bis die Schnittflächen goldbraun sind. Dann wenden und 2 Minuten weiterbraten.",
+      "Rosenkohl fertigstellen: Schalotte zugeben und 1 Minute mitbraten. Mit Zucker bestreuen und mit der Brühe ablöschen. Bei kleiner Hitze 3–4 Minuten ohne Deckel köcheln, bis die Flüssigkeit fast verdampft ist. Der Rosenkohl soll bissfest sein und sich mit einer Gabel leicht einstechen lassen. Speck wieder zugeben, mit Muskat, Salz, Pfeffer und Zitronensaft abschmecken. Nach Wunsch mit gerösteten Haselnüssen bestreuen.",
+      "Spätzle kochen: Reichlich Salzwasser in einem breiten Topf aufkochen, dann die Hitze reduzieren, sodass es nur noch simmert. Den Teig portionsweise mit Spätzlehobel, Spätzlepresse oder vom Brett ins Wasser geben. Sobald die Spätzle an die Oberfläche steigen, noch 1 Minute ziehen lassen, mit der Schaumkelle herausheben und kurz abtropfen lassen.",
+      "Spätzle schwenken: Die Butter in einer großen Pfanne schmelzen und die Spätzle darin kurz schwenken. Wer es kräftiger mag, lässt sie 2–3 Minuten leicht anbraten.",
+      "Anrichten: Spätzle und Rosenkohl auf vorgewärmten Tellern verteilen und das Gulasch mit reichlich Sauce daneben geben. Sofort servieren."
+     ],
+     "tips": [
+      "Mit der Kreuz-Einschnitt-Methode wird der Rosenkohl nicht besser. Besser ist es, die Röschen zu halbieren, dann garen sie gleichmäßig und bräunen auf der flachen Seite schön.",
+      "Rosenkohl wird bitter und schwefelig, wenn er zu lange gekocht wird. Kurzes Blanchieren (4 Minuten) und kräftiges Anbraten sind die beste Gegenmaßnahme. Zucker, Zitronensaft und Speck gleichen Bitterkeit zusätzlich aus.",
+      "Tiefgekühlten Rosenkohl nicht blanchieren: Leicht antauen lassen, trocken tupfen und direkt in der Pfanne braten, dafür aber etwas länger.",
+      "Für eine vegetarische Variante des Rosenkohls den Speck weglassen und stattdessen 2 EL Butter und 2 EL geröstete Haselnüsse oder Walnüsse verwenden. Eine Prise geräuchertes Paprikapulver sorgt für Würze.",
+      "Das Gulasch schmeckt am nächsten Tag oft noch besser. Du kannst es gut am Vortag kochen, im Kühlschrank aufbewahren und langsam wieder erwärmen. Es lässt sich bis zu 3 Monate einfrieren.",
+      "Hirschfleisch ist mager und wird bei zu hoher Hitze trocken. Nach dem Anbraten daher nur noch sanft schmoren, nie sprudelnd kochen.",
+      "Für die Spätzle gilt: je kräftiger der Teig geschlagen wird, desto lockerer das Ergebnis. Probiere vorab 1–2 Spätzle, um Konsistenz und Salz zu prüfen.",
+      "Passende Getränke: ein kräftiger Rotwein, zum Beispiel ein Spätburgunder, oder ein dunkles Bier."
+     ],
+     "faq": [
+      {
+       "q": "Wie lange muss Rosenkohl kochen?",
+       "a": "Geviertelt oder halbiert reichen 4 Minuten in Salzwasser zum Blanchieren, anschließend 5–8 Minuten Braten in der Pfanne. Ganze, große Röschen brauchen im Wasser etwa 8–10 Minuten. Er ist gar, wenn er sich mit einer Gabel leicht einstechen lässt, aber noch Biss hat."
+      },
+      {
+       "q": "Wie vermeide ich, dass Rosenkohl bitter schmeckt?",
+       "a": "Kurz blanchieren, sofort abschrecken und danach scharf anbraten. Dabei entstehen Röstaromen, die die Bitterkeit überdecken. Eine Prise Zucker, etwas Muskat, Speck oder Butter und ein paar Tropfen Zitronensaft runden das Aroma ab. Sehr große Röschen und Rosenkohl mit langem Strunk sind oft bitterer."
+      },
+      {
+       "q": "Kann ich Rosenkohl vorbereiten?",
+       "a": "Ja. Putzen, Halbieren und Blanchieren kannst du bis zu einen Tag vorher erledigen. Den abgetropften Rosenkohl im Kühlschrank aufbewahren und erst kurz vor dem Servieren in der Pfanne anbraten."
+      },
+      {
+       "q": "Kann ich tiefgekühlten Rosenkohl verwenden?",
+       "a": "Ja, das geht gut. Leicht antauen lassen, gründlich trocken tupfen und ohne Blanchieren direkt in die Pfanne geben. Die Bratzeit verlängert sich um ca. 3–5 Minuten, und er wird etwas weicher als frischer Rosenkohl."
+      },
+      {
+       "q": "Womit kann ich Hirschgulasch ersetzen?",
+       "a": "Reh-, Wildschwein- oder Rindergulasch funktionieren ebenfalls. Rind benötigt etwa 30 Minuten längere Schmorzeit, Reh ist ähnlich zart wie Hirsch und gart etwas schneller."
+      },
+      {
+       "q": "Kann ich Spätzle auch ohne Spätzlehobel machen?",
+       "a": "Ja. Du kannst den Teig mit einer Kartoffelpresse, einem groben Sieb oder mit einem Schaber von einem nassen Brett ins siedende Wasser schaben. Wichtig ist, dass der Teig fest genug ist und das Wasser nur leicht siedet."
+      }
+     ],
+     "seo_title": "Rosenkohl Rezept: Hirschgulasch mit Spätzle",
+     "meta_description": "Rosenkohl-Rezept mit Speck zu Hirschgulasch und Spätzle: mild statt bitter, Schritt für Schritt erklärt. Für 4 Personen, alltagstauglich."
+    }
+   },
+   {
+    "title": "Haselnussspätzle mit Rosenkohl und Preiselbeer-Wildsoße",
+    "slug": "haselnussspaetzle-mit-rosenkohl-und-preiselbeer-wildsosse",
+    "restaurants": [
+     {
+      "osm_id": "node_354451797",
+      "name": "Augustiner Spieglwirt",
+      "address": "Feldmochinger Straße 38",
+      "lat": 48.1820912,
+      "lon": 11.5214611,
+      "place_id": "ChIJP8_Ozvh2nkcRGM5n0fU0cX4",
+      "seen_at": "2026-12-14",
+      "website": "https://augustiner-spieglwirt.de/",
+      "menu_url": "https://augustiner-spieglwirt.de/speisekarte-augustiner-spieglwirt/",
+      "booking": {},
+      "menu_name": "Haselnussspätzle mit Rosenkohl und Preiselbeer Wild Soße",
+      "role": "hauptgericht",
+      "price": null
+     }
+    ],
+    "recipe": {
+     "title": "Haselnussspätzle mit Rosenkohl und Preiselbeer-Wildsoße",
+     "intro": "Nussige Spätzle, kräftig angebratener Rosenkohl und eine fruchtig-würzige Wildsoße mit Preiselbeeren: ein Herbst- und Wintergericht nach bayerischem Vorbild, das sich gut zu Hause kochen lässt. Das Rezept ist meine eigene Alltagsversion, kein Restaurantoriginal. Besonders ausführlich beschreibe ich den Rosenkohl, damit er aromatisch, bissfest und nicht bitter wird.",
+     "prep_minutes": 35,
+     "cook_minutes": 40,
+     "difficulty": "mittel",
+     "ingredients": [
+      {
+       "group": "Rosenkohl mit Speck",
+       "items": [
+        "600 g frischer Rosenkohl (mittelgroße, feste Röschen)",
+        "100 g Speckwürfel (mager oder durchwachsen)",
+        "2 Schalotten",
+        "1 EL Butterschmalz oder Öl",
+        "1 EL Butter",
+        "50 ml Gemüsebrühe",
+        "1 TL Ahornsirup oder Honig (optional)",
+        "1 Spritzer Zitronensaft",
+        "Salz, schwarzer Pfeffer, frisch geriebene Muskatnuss",
+        "Salz für das Blanchierwasser (ca. 1 EL auf 2 l Wasser)"
+       ]
+      },
+      {
+       "group": "Haselnussspätzle",
+       "items": [
+        "300 g Weizenmehl (Type 405 oder 550)",
+        "60 g gemahlene Haselnüsse",
+        "4 Eier (Größe M)",
+        "ca. 120 ml Milch oder Mineralwasser mit Kohlensäure",
+        "1 gestrichener TL Salz",
+        "1 Prise Muskat",
+        "30 g Haselnusskerne, grob gehackt und trocken geröstet",
+        "2 EL Butter zum Schwenken",
+        "Salzwasser zum Garen"
+       ]
+      },
+      {
+       "group": "Preiselbeer-Wildsoße",
+       "items": [
+        "1 Zwiebel",
+        "1 kleine Karotte",
+        "1 EL Butterschmalz",
+        "1 EL Tomatenmark",
+        "150 ml kräftiger Rotwein",
+        "300 ml Wildfond (Glas)",
+        "100 ml Sahne",
+        "3 EL Preiselbeeren aus dem Glas",
+        "4 Wacholderbeeren, leicht angedrückt",
+        "1 Lorbeerblatt",
+        "2 Zweige Thymian",
+        "1 TL Speisestärke, in 2 EL kaltem Wasser angerührt (nach Bedarf)",
+        "Salz, Pfeffer, 1 Spritzer Essig oder Zitronensaft zum Abschmecken"
+       ]
+      }
+     ],
+     "steps": [
+      "Vorbereitung: Zwiebel und Karotte für die Soße fein würfeln. Schalotten für den Rosenkohl fein hacken. Haselnusskerne in einer trockenen Pfanne bei mittlerer Hitze 3–4 Minuten rösten, bis sie duften, dann grob hacken und beiseitestellen.",
+      "Wildsoße ansetzen: Butterschmalz in einem Topf erhitzen. Zwiebel und Karotte 5 Minuten bei mittlerer Hitze goldbraun anbraten. Tomatenmark einrühren und 1 Minute mitrösten, bis es dunkler wird und angenehm riecht.",
+      "Mit dem Rotwein ablöschen und bei starker Hitze um etwa die Hälfte einkochen lassen. Wildfond, Wacholder, Lorbeer und Thymian zugeben und die Soße offen bei schwacher bis mittlerer Hitze 20–25 Minuten leise köcheln lassen, bis sie sämig und aromatisch ist.",
+      "Teig für die Spätzle: Mehl, gemahlene Haselnüsse, Salz und Muskat in einer großen Schüssel mischen. Eier und die Hälfte der Flüssigkeit zugeben und mit einem Kochlöffel kräftig schlagen, bis der Teig Blasen wirft und zäh vom Löffel reißt. Nach und nach so viel Flüssigkeit zugeben, dass der Teig langsam vom Löffel fällt. Er soll zähflüssig sein, nicht flüssig. 15 Minuten quellen lassen.",
+      "Rosenkohl putzen (der wichtigste Schritt): Die Röschen unter kaltem Wasser abbrausen. Den braunen, trockenen Strunkansatz hauchdünn abschneiden. Welke, gelbe oder fleckige äußere Blätter entfernen. Große Röschen der Länge nach halbieren, kleine ganz lassen. Alle Stücke sollten ungefähr gleich groß sein, damit sie gleichzeitig gar werden. Bei sehr festen Strünken den Strunk 3–4 mm kreuzweise einschneiden.",
+      "Rosenkohl blanchieren: Reichlich Salzwasser aufkochen. Den Rosenkohl hineingeben und 3–4 Minuten sprudelnd kochen, nicht länger. Er soll noch deutlichen Biss haben. Sofort in ein Sieb gießen und in Eiswasser oder unter sehr kaltem Wasser abschrecken. So bleibt die Farbe leuchtend grün, die Röschen kochen nicht nach, und der schwefelige Kohlgeruch bleibt aus. Anschließend auf einem Küchentuch gründlich trocken tupfen, denn nasser Rosenkohl brät nicht, sondern dämpft.",
+      "Rosenkohl braten: Butterschmalz in einer großen, schweren Pfanne bei mittlerer bis hoher Hitze erhitzen. Die Speckwürfel 3–4 Minuten auslassen, bis sie Farbe nehmen, dann mit dem Schaumlöffel herausnehmen. Den Rosenkohl mit der Schnittfläche nach unten in das heiße Fett legen, nicht überladen (notfalls in zwei Portionen braten). 4–5 Minuten ohne Rühren braten, bis die Unterseite goldbraun und leicht karamellisiert ist. Dann wenden und 2–3 Minuten weiterbraten.",
+      "Rosenkohl fertigstellen: Schalotten und Butter zugeben und 1 Minute mitbraten. Speck zurück in die Pfanne geben. Mit Gemüsebrühe ablöschen, Deckel auflegen und 2 Minuten dämpfen lassen, bis die Brühe verdampft ist. Mit Salz, Pfeffer und frisch geriebenem Muskat würzen. Wer mag, gibt 1 TL Ahornsirup dazu, was Bitternoten ausgleicht. Zum Schluss mit einem Spritzer Zitronensaft abschmecken. Warm halten, aber nicht weiter garen.",
+      "Spätzle kochen: Einen großen Topf mit Salzwasser aufkochen, dann die Hitze etwas reduzieren, sodass das Wasser leicht sprudelt. Den Teig portionsweise durch eine Spätzlepresse oder ein Spätzlesieb ins Wasser drücken oder alternativ von einem nassen Brett schaben. Sobald die Spätzle an die Oberfläche steigen, noch etwa 1 Minute ziehen lassen und mit der Schaumkelle herausheben. Gut abtropfen lassen.",
+      "Spätzle schwenken: Butter in einer großen Pfanne schmelzen lassen. Die Spätzle darin bei mittlerer Hitze 2–3 Minuten schwenken, bis sie leicht Farbe nehmen. Mit Salz abschmecken und die Hälfte der gerösteten Haselnüsse untermischen.",
+      "Soße vollenden: Thymianzweige, Lorbeerblatt und, wenn gewünscht, die Wacholderbeeren entfernen. Sahne und Preiselbeeren einrühren und 3–4 Minuten köcheln lassen. Falls die Soße zu dünn ist, die angerührte Stärke einrühren und kurz aufkochen. Mit Salz, Pfeffer und einem kleinen Spritzer Essig oder Zitronensaft abschmecken. Sie soll fruchtig, würzig und leicht säuerlich sein.",
+      "Anrichten: Spätzle auf vorgewärmte tiefe Teller geben, den Rosenkohl daneben oder obenauf verteilen und mit der Wildsoße übergießen oder umgeben. Mit den restlichen Haselnüssen bestreuen und sofort servieren."
+     ],
+     "tips": [
+      "Rosenkohl nach dem Blanchieren wirklich trocken tupfen und nicht zu eng in die Pfanne geben. Nur so entstehen die goldbraunen Röstaromen statt gedämpfter Röschen.",
+      "Frischen Rosenkohl nach Möglichkeit nach dem ersten Frost kaufen, denn er schmeckt oft milder und süßer. Die Röschen sollten fest, geschlossen und frisch grün sein.",
+      "Bitterkeit mildern: kurz blanchieren, nicht verkochen, mit etwas Fett (Butter, Speck), einer Prise Süße (Ahornsirup, Honig) und einem Spritzer Säure abrunden.",
+      "Tiefkühl-Rosenkohl lässt sich auch verwenden: nicht blanchieren, sondern antauen lassen, gründlich trocken tupfen und direkt anbraten. Er wird etwas weicher als frischer.",
+      "Für eine vegetarische Variante den Speck durch 1 EL zusätzliche Butter und 1 TL geräuchertes Paprikapulver ersetzen und statt Wildfond kräftigen Pilz- oder Gemüsefond mit getrockneten Steinpilzen verwenden.",
+      "Aus der Wildsoße wird ein Hauptgericht mit mehr Fleisch, wenn du 400–500 g Wildgulasch (Reh oder Hirsch) scharf anbrätst und vor dem Ablöschen mit dem Gemüse in den Topf gibst. Dann eine Garzeit von 60–90 Minuten einplanen.",
+      "Zeitplan: Soße und Spätzleteig vorbereiten, während die Soße köchelt. Rosenkohl blanchieren und erst kurz vor dem Servieren braten, die Spätzle zuletzt kochen."
+     ],
+     "faq": [
+      {
+       "q": "Wie bereite ich Rosenkohl richtig zu, damit er nicht bitter schmeckt?",
+       "a": "Putze die Röschen, schneide den Strunk dünn an und entferne welke Blätter. Blanchiere sie 3–4 Minuten in Salzwasser, schrecke sie ab und brate sie anschließend kräftig an. Zu langes Kochen verstärkt den Kohlgeruch und die Bitterkeit. Butter, Speck, etwas Süße und ein Spritzer Zitrone sorgen für Ausgleich."
+      },
+      {
+       "q": "Muss ich Rosenkohl kreuzweise einschneiden?",
+       "a": "Notwendig ist das nicht. Halbierte Röschen garen gleichmäßig und bekommen durch die flache Schnittfläche mehr Röstaromen. Ein Kreuzschnitt im Strunk hilft nur bei großen, sehr festen Röschen, die ganz bleiben."
+      },
+      {
+       "q": "Kann ich Rosenkohl auch im Ofen zubereiten?",
+       "a": "Ja. Halbierte, blanchierte und trockene Röschen mit Öl, Salz und Pfeffer mischen und bei 220 °C Ober-/Unterhitze etwa 15–20 Minuten rösten, einmal wenden. Den Speck in den letzten 8 Minuten dazugeben."
+      },
+      {
+       "q": "Kann ich Rosenkohl vorbereiten?",
+       "a": "Ja. Putzen und blanchieren kannst du ihn bis zu einen Tag vorher. Gut abgetropft und trocken im Kühlschrank aufbewahren, dann erst vor dem Servieren braten."
+      },
+      {
+       "q": "Wie gelingen Spätzle ohne Spätzlepresse?",
+       "a": "Streiche den Teig portionsweise mit einem Teigschaber auf ein nasses Brett und schabe dünne Streifen mit einem Messer ins kochende Wasser. Alternativ drückst du den Teig durch ein grobes Sieb oder eine Kartoffelpresse mit großen Löchern."
+      },
+      {
+       "q": "Welcher Wein passt zur Wildsoße und zum Gericht?",
+       "a": "Für die Soße eignet sich ein kräftiger, trockener Rotwein wie Spätburgunder oder Merlot. Zum Essen passt dazu ein fruchtiger Spätburgunder oder, alkoholfrei, ein Traubensaft mit etwas Säure."
+      },
+      {
+       "q": "Kann ich die Haselnussspätzle einfrieren?",
+       "a": "Ja. Gekochte, abgetropfte Spätzle abkühlen lassen, auf einem Blech vorfrieren und dann in einen Beutel füllen. Zum Servieren direkt aus dem Tiefkühler in Butter anbraten."
+      }
+     ],
+     "seo_title": "Haselnussspätzle mit Rosenkohl & Wildsoße – Rezept",
+     "meta_description": "Rosenkohl Rezept: knusprig gebraten, dazu Haselnussspätzle und Preiselbeer-Wildsoße. Für 4 Personen, mit Tipps gegen Bitterkeit."
+    }
+   },
+   {
+    "title": "Wildschweinrücken mit Preiselbeerjus, Kürbis-Kartoffelröstinchen und Rosenkohl",
+    "slug": "wildschweinruecken-mit-preiselbeerjus-kuerbis-kartoffelroestinchen-und-rosenkohl",
+    "restaurants": [
+     {
+      "osm_id": "node_309532744",
+      "name": "Perlacher Hof",
+      "address": "",
+      "lat": 48.0983243,
+      "lon": 11.6300778,
+      "place_id": "ChIJh-zvwNDfnUcR80d2GQuuVXo",
+      "seen_at": "2026-12-14",
+      "website": "https://www.perlacherhof.de/",
+      "menu_url": "https://www.perlacherhof.de/files/woka-14.12.-20.12.2026.pdf",
+      "booking": {},
+      "menu_name": "Wildschweinrücken auf Wildpreiselbeerjus mit Kürbis-Kartoffelröstinchen und Rosenkohl",
+      "role": "hauptgericht",
+      "price": null
+     }
+    ],
+    "recipe": {
+     "title": "Wildschweinrücken mit Preiselbeerjus, Kürbis-Kartoffelröstinchen und Rosenkohl",
+     "intro": "Wildschweinrücken mit Preiselbeeren, Kürbis und Rosenkohl ist ein typisches Herbst- und Wintergericht, das in ähnlicher Form auf vielen bayerischen Speisekarten steht. Dies ist eine eigene, alltagstaugliche Version für zu Hause. Der Rosenkohl wird blanchiert und dann mit Speck angebraten, so wird er nussig-süß statt bitter und matschig.",
+     "prep_minutes": 40,
+     "cook_minutes": 50,
+     "difficulty": "mittel",
+     "ingredients": [
+      {
+       "group": "Wildschweinrücken",
+       "items": [
+        "800 g Wildschweinrücken, ausgelöst, mit dünnem Fettrand und ohne Knochen",
+        "Salz und frisch gemahlener Pfeffer",
+        "1 EL Butterschmalz",
+        "2 Zweige Thymian",
+        "1 Knoblauchzehe, angedrückt",
+        "4 Wacholderbeeren, angedrückt"
+       ]
+      },
+      {
+       "group": "Preiselbeerjus",
+       "items": [
+        "1 Schalotte, fein gewürfelt",
+        "1 TL Butterschmalz oder Öl",
+        "1 EL Tomatenmark",
+        "100 ml kräftiger Rotwein",
+        "300 ml Wildfond (aus dem Glas)",
+        "1 Lorbeerblatt",
+        "2 Wacholderbeeren, angedrückt",
+        "2–3 EL Wildpreiselbeeren aus dem Glas",
+        "1 EL kalte Butter",
+        "Salz, Pfeffer"
+       ]
+      },
+      {
+       "group": "Kürbis-Kartoffelröstinchen",
+       "items": [
+        "500 g festkochende Kartoffeln, roh geschält",
+        "250 g Hokkaido-Kürbis (Schale kann dranbleiben), entkernt",
+        "1 Ei (Größe M)",
+        "2 EL Kartoffelstärke",
+        "1/2 TL Salz plus Salz zum Entwässern",
+        "Pfeffer und frisch geriebene Muskatnuss",
+        "3–4 EL Butterschmalz oder Öl zum Braten"
+       ]
+      },
+      {
+       "group": "Rosenkohl mit Speck",
+       "items": [
+        "700 g Rosenkohl (geputzt ca. 600 g)",
+        "2 l Wasser plus 1 EL Salz zum Blanchieren",
+        "1 große Schüssel Eiswasser zum Abschrecken",
+        "100 g geräucherte Speckwürfel (durchwachsen)",
+        "1 Schalotte, in feinen Streifen",
+        "1 EL Butter",
+        "60 ml Gemüsebrühe",
+        "1 Prise frisch geriebene Muskatnuss",
+        "1 Spritzer Zitronensaft",
+        "Pfeffer, nach Bedarf etwas Salz",
+        "optional: 30 g grob gehackte Haselnüsse, in der Pfanne geröstet"
+       ]
+      }
+     ],
+     "steps": [
+      "Vorbereiten: Das Fleisch 30–45 Minuten vor dem Braten aus dem Kühlschrank nehmen und trocken tupfen. Den Backofen auf 150 °C Ober-/Unterhitze vorheizen und einen Rost mit Backblech in die Mitte schieben. Das Fleisch erst kurz vor dem Anbraten salzen.",
+      "Jus ansetzen: Im Topf 1 TL Butterschmalz erhitzen und die Schalotte 2 Minuten glasig anschwitzen. Tomatenmark zugeben und 1 Minute rösten, bis es dunkler wird und angenehm duftet. Mit Rotwein ablöschen und fast vollständig einkochen lassen (ca. 5 Minuten). Wildfond, Lorbeer und Wacholder zugeben und bei mittlerer Hitze auf etwa 200 ml einkochen lassen (ca. 20 Minuten). Das passiert nebenbei, während Sie die Beilagen vorbereiten.",
+      "Rosenkohl putzen (der wichtigste Schritt): Von jedem Röschen den trockenen Strunk hauchdünn abschneiden, nicht tief einschneiden, sonst fallen die Blätter ab. Welke, gelbliche oder beschädigte äußere Blätter abzupfen. Die Röschen unter kaltem Wasser kurz abspülen. Kleine Röschen (unter 2 cm) ganz lassen, mittlere halbieren, große vierteln. Alle Stücke sollten ähnlich groß sein, damit sie gleichmäßig garen. Die Schnittflächen sollten möglichst glatt sein, da sie später in der Pfanne die Röstaromen bilden.",
+      "Rosenkohl blanchieren: 2 l Wasser mit 1 EL Salz in einem großen Topf sprudelnd aufkochen, den Deckel dabei offen lassen. Den Rosenkohl hineingeben und 3–4 Minuten kochen (halbierte Röschen eher 3, ganze eher 5 Minuten). Er soll außen weich, innen aber noch deutlich bissfest sein. Mit der Schaumkelle sofort in das Eiswasser geben, damit er die grüne Farbe behält und nicht nachgart. Nach 1–2 Minuten in ein Sieb geben und gut abtropfen lassen, am besten auf einem Küchentuch trocken tupfen. Trockener Rosenkohl bräunt in der Pfanne schöner. Das lässt sich bis zu 1 Tag im Voraus erledigen.",
+      "Röstinchen-Masse: Kartoffeln und Kürbis auf der groben Reibe raspeln, in eine Schüssel geben und mit 1/2 TL Salz vermengen. 5 Minuten ziehen lassen, dann in einem sauberen Küchentuch kräftig auspressen, bis kaum noch Flüssigkeit austritt. Mit Ei, Kartoffelstärke, Pfeffer und Muskat vermengen. Die Masse mit nassen Händen zu 8 flachen, ca. 8 cm großen Talern formen.",
+      "Fleisch anbraten: Das Fleisch rundum mit Salz und Pfeffer würzen. In einer ofenfesten Pfanne Butterschmalz stark erhitzen und das Fleisch zuerst auf der Fettseite 2–3 Minuten, dann rundum je 1–2 Minuten kräftig anbraten. Thymian, Knoblauch und Wacholder in die Pfanne geben, dann die Pfanne in den Ofen schieben (oder das Fleisch auf den Rost legen). Je nach Dicke 25–35 Minuten garen, bis ein Bratenthermometer 68 °C Kerntemperatur anzeigt.",
+      "Röstinchen braten: Währenddessen 2 EL Butterschmalz in einer großen beschichteten Pfanne bei mittlerer Hitze erhitzen. Die Hälfte der Taler einlegen, leicht flachdrücken und auf jeder Seite 4–5 Minuten goldbraun und knusprig braten. Nicht zu früh wenden. Auf Küchenpapier abtropfen lassen und im Ofen auf dem Rost warm halten. Mit dem restlichen Fett die zweite Portion braten.",
+      "Fleisch ruhen lassen: Das Fleisch aus dem Ofen nehmen, in Alufolie locker einschlagen und 10 Minuten ruhen lassen. Die Kerntemperatur steigt dabei auf etwa 70–72 °C, der Saft verteilt sich im Fleisch. Den Bratensatz aus der Pfanne mit etwas Jus lösen und zurück in den Jus rühren.",
+      "Jus fertigstellen: Lorbeer und Wacholder entfernen. Preiselbeeren einrühren und 2 Minuten köcheln lassen. Mit Salz und Pfeffer abschmecken, falls nötig mit 1 TL Preiselbeeren mehr nachsüßen. Vom Herd nehmen und die kalte Butter in kleinen Stücken einrühren, das macht den Jus glänzend und rund. Nicht mehr kochen lassen.",
+      "Rosenkohl braten: Eine große Pfanne ohne Fett auf mittlere Hitze setzen, die Speckwürfel darin 3–4 Minuten auslassen, bis sie knusprig sind. Die Schalottenstreifen 1 Minute mitbraten. Den Rosenkohl mit den Schnittflächen nach unten in die Pfanne legen und 4–5 Minuten ohne Rühren anbraten, bis er goldbraun ist. Dann wenden, Butter zugeben und 2 Minuten schwenken. Mit Gemüsebrühe ablöschen, 1–2 Minuten einkochen lassen. Mit Muskat, Pfeffer, Zitronensaft und nur bei Bedarf Salz abschmecken (der Speck salzt schon). Nach Wunsch Haselnüsse unterheben.",
+      "Anrichten: Das Fleisch quer zur Faser in 1 cm dicke Scheiben schneiden. Jus auf vorgewärmte Teller geben, das Fleisch darauflegen, je 2 Röstinchen und eine großzügige Portion Rosenkohl danebensetzen. Sofort servieren."
+     ],
+     "tips": [
+      "Rosenkohl nach dem ersten Frost ist milder und süßer. Frisch erkennt man ihn an festen, geschlossenen, hellgrünen Röschen ohne gelbe Blätter.",
+      "Das Blanchieren und Abschrecken ist wichtig: Es schwächt Bitterstoffe ab und der Rosenkohl bleibt grün. Zu langes Kochen setzt dagegen die typischen Kohlgerüche frei, daher lieber zu kurz als zu lang kochen und den Deckel offen lassen.",
+      "Für Röstaromen die Pfanne nicht überladen: Der Rosenkohl braucht Bodenkontakt. Bei 600 g lieber zwei Pfannen oder zwei Durchgänge nehmen, sonst dämpft er und bräunt nicht.",
+      "Vegetarische Variante des Rosenkohls: Speck weglassen, stattdessen 2 EL Butter und Haselnüsse oder gekochte Maronen verwenden und mit einem Hauch Räucherpaprika würzen.",
+      "Für mehr Abwechslung: Eine kleine säuerliche Apfelspalte oder 1 TL Ahornsirup in den Rosenkohl geben, das passt gut zur Wildnote.",
+      "Wildschweinfleisch sollte trichinenuntersucht sein (beim Jäger oder Metzger nachfragen). Das Bundesinstitut für Risikobewertung (BfR) empfiehlt für Wildschwein eine Kerntemperatur von mindestens 70 °C. Für Schwangere, Kinder, Ältere und Immungeschwächte gilt: gut durchgaren.",
+      "Die Röstinchen lassen sich vorbraten: Bei 200 °C Ober-/Unterhitze 8–10 Minuten auf Backpapier aufbacken, dann werden sie wieder knusprig.",
+      "Reste vom Rosenkohl schmecken am nächsten Tag in einer Pfanne mit Ei oder in einer Pasta."
+     ],
+     "faq": [
+      {
+       "q": "Wie vermeide ich, dass Rosenkohl bitter schmeckt?",
+       "a": "Frischen, festen Rosenkohl kaufen, die äußeren welken Blätter entfernen und die Röschen nur kurz blanchieren (3–4 Minuten). Eiswasser, eine Prise Salz im Kochwasser und anschließendes Anbraten mit Butter oder Speck sorgen für milde, nussige Süße. Auch Rosenkohl nach dem ersten Frost ist milder."
+      },
+      {
+       "q": "Muss ich Rosenkohl vor dem Braten blanchieren?",
+       "a": "Es ist nicht zwingend, aber empfehlenswert. Ohne Blanchieren brauchen Sie 10–12 Minuten Bratzeit mit Deckel, das Ergebnis wird ungleichmäßiger. Mit Blanchieren gelingt er in 6–7 Minuten in der Pfanne und bleibt gleichmäßiger bissfest."
+      },
+      {
+       "q": "Kann ich Rosenkohl aus dem Tiefkühlfach verwenden?",
+       "a": "Ja, aber er ist weicher. Tiefgekühlten Rosenkohl nicht blanchieren, sondern aufgetaut gut trocken tupfen und direkt anbraten. Die Bratzeit beträgt etwa 8–10 Minuten, er wird weniger knackig als frischer."
+      },
+      {
+       "q": "Wie lässt sich Rosenkohl bekömmlicher machen?",
+       "a": "Ein Teelöffel Kümmel oder Fenchelsamen im Blanchierwasser kann helfen, ebenso gründliches Kauen. Zudem sollte der Rosenkohl gar, aber nicht zerkocht sein. Rosenkohl bleibt dennoch ein Kohlgemüse, das manche Menschen schwerer vertragen."
+      },
+      {
+       "q": "Kann ich den Rosenkohl vorbereiten?",
+       "a": "Ja. Putzen und Blanchieren funktionieren bis zu 1 Tag vorher. Den abgetropften Rosenkohl im Kühlschrank in einer Dose lagern und erst kurz vor dem Servieren mit Speck anbraten."
+      },
+      {
+       "q": "Welche Kerntemperatur braucht der Wildschweinrücken?",
+       "a": "In diesem Rezept wird er bei 68 °C aus dem Ofen genommen und steigt beim Ruhen auf etwa 70–72 °C. Das ist saftig, aber durch. Das Fleisch sollte trichinenuntersucht sein. Wer es lieber noch etwas rosa mag, sollte das Risiko kennen und vorab mit dem Jäger oder Metzger Rücksprache halten."
+      },
+      {
+       "q": "Womit kann ich den Wildfond ersetzen?",
+       "a": "Gut passen Rinderfond oder kräftige Gemüsebrühe. Geben Sie dann einige zerdrückte Wacholderbeeren und etwas mehr Rotwein hinzu, um die Wildnote zu betonen."
+      }
+     ],
+     "seo_title": "Rosenkohl Rezept: Wildschweinrücken mit Preiselbeerjus",
+     "meta_description": "Rosenkohl-Rezept mit Speck, perfekt zu Wildschweinrücken, Preiselbeerjus und Kürbis-Kartoffelröstinchen. Schritt für Schritt, für 4 Personen."
+    }
+   },
+   {
+    "title": "Geschmorte Rehkeule mit Wacholder-Rotwein-Jus, Haselnussspätzle und Speck-Rosenkohl",
+    "slug": "geschmorte-rehkeule-mit-wacholder-rotwein-jus-haselnussspaetzle-und-speck-rosenkohl",
+    "restaurants": [
+     {
+      "osm_id": "node_138009689",
+      "name": "Gasthof Hinterbrühl",
+      "address": "2 81479 München",
+      "lat": 48.0860693,
+      "lon": 11.5402277,
+      "place_id": "ChIJOwssis_enUcR2KwX1DxmpoI",
+      "seen_at": "2026-12-14",
+      "website": "https://gasthof-hinterbruehl.de",
+      "menu_url": "https://gasthof-hinterbruehl.de/tageskarte-gasthof-hinterbruehl/",
+      "booking": {},
+      "menu_name": "Rehkeule geschmort · Wacholder-Rotwein-Jus · Haselnussspätzle · Speckrosenkohl",
+      "role": "hauptgericht",
+      "price": 25.9
+     }
+    ],
+    "recipe": {
+     "title": "Geschmorte Rehkeule mit Wacholder-Rotwein-Jus, Haselnussspätzle und Speck-Rosenkohl",
+     "intro": "Zartes, langsam geschmortes Wild mit dunkler Rotwein-Jus, nussigen Spätzle und einem Rosenkohl, der knusprig-speckig statt matschig und bitter wird. Das Gericht ist an Münchner Wirtshausklassiker angelehnt, das Rezept ist eine eigene Alltagsversion. Das Schmoren übernimmt der Ofen. Spätzle und Rosenkohl bereitest du währenddessen in Ruhe vor.",
+     "prep_minutes": 50,
+     "cook_minutes": 150,
+     "difficulty": "mittel",
+     "ingredients": [
+      {
+       "group": "Geschmorte Rehkeule mit Wacholder-Rotwein-Jus",
+       "items": [
+        "1,2 kg Rehkeule, ausgelöst und in 2–3 große Stücke geteilt (oder 1,6 kg mit Knochen)",
+        "1½ TL Salz",
+        "½ TL schwarzer Pfeffer, frisch gemahlen",
+        "2 EL Butterschmalz",
+        "2 Zwiebeln, grob gewürfelt",
+        "2 Karotten, grob gewürfelt",
+        "150 g Knollensellerie, grob gewürfelt",
+        "2 EL Tomatenmark",
+        "500 ml kräftiger trockener Rotwein",
+        "400 ml Wild- oder Rinderfond",
+        "10 Wacholderbeeren, leicht angedrückt",
+        "4 Pimentkörner",
+        "2 Lorbeerblätter",
+        "3 Zweige Thymian",
+        "1 Zweig Rosmarin",
+        "1–2 EL Preiselbeeren (aus dem Glas)",
+        "1 EL kalte Butter zum Binden der Jus",
+        "bei Bedarf: 1 TL Speisestärke, in etwas kaltem Wasser angerührt"
+       ]
+      },
+      {
+       "group": "Haselnussspätzle",
+       "items": [
+        "250 g Mehl (Type 405 oder 550)",
+        "50 g gemahlene Haselnüsse",
+        "4 Eier (Größe M)",
+        "100–120 ml Mineralwasser mit Kohlensäure",
+        "1 TL Salz",
+        "1 Prise frisch geriebene Muskatnuss",
+        "Salz für das Kochwasser",
+        "30 g Butter zum Schwenken",
+        "30 g Haselnüsse, grob gehackt und in einer Pfanne ohne Fett geröstet"
+       ]
+      },
+      {
+       "group": "Rosenkohl mit Speck",
+       "items": [
+        "600 g frischer Rosenkohl",
+        "120 g durchwachsener Räucherspeck, in kleinen Würfeln (ca. 7 mm)",
+        "1 große Schalotte, fein gewürfelt",
+        "1 EL Butter",
+        "1 TL Zucker oder Ahornsirup (optional, für leichte Karamellnote)",
+        "100 ml Gemüsebrühe",
+        "1 TL Zitronensaft oder heller Essig, zum Abschmecken",
+        "frisch geriebene Muskatnuss",
+        "Salz und Pfeffer",
+        "Salz für das Blanchierwasser (ca. 1 EL auf 2 Liter)",
+        "Eiswürfel oder sehr kaltes Wasser zum Abschrecken"
+       ]
+      }
+     ],
+     "steps": [
+      "Ofen und Fleisch vorbereiten: Die Rehkeule 30–45 Minuten vor dem Braten aus dem Kühlschrank nehmen. Den Ofen auf 160 °C Ober-/Unterhitze vorheizen. Das Fleisch gründlich trocken tupfen, damit es später gut Farbe annimmt, und rundum mit Salz und Pfeffer würzen.",
+      "Fleisch anbraten: Butterschmalz in einem ofenfesten Bräter oder Schmortopf bei hoher Hitze erhitzen. Die Fleischstücke 2–3 Minuten pro Seite kräftig anbraten, bis sie rundum goldbraun sind. Herausnehmen und beiseitestellen.",
+      "Ansatz für die Jus: Zwiebeln, Karotten und Sellerie im verbliebenen Bratfett 5–6 Minuten bei mittlerer bis hoher Hitze anrösten. Tomatenmark zugeben und 1–2 Minuten mitrösten, bis es duftet und leicht dunkler wird. Mit dem Rotwein ablöschen und den Bratensatz vom Boden lösen. Den Wein bei starker Hitze um etwa ein Drittel einkochen lassen, das dauert ca. 8 Minuten.",
+      "Schmoren: Fond, Wacholder, Piment, Lorbeer, Thymian und Rosmarin zugeben. Das Fleisch zurück in den Bräter legen. Die Flüssigkeit sollte etwa bis zur Hälfte des Fleisches reichen, sonst etwas Fond nachgießen. Deckel auflegen und im Ofen 2 bis 2½ Stunden schmoren. Nach der Hälfte der Zeit das Fleisch einmal wenden. Es ist fertig, wenn eine Gabel ohne Widerstand hineingleitet.",
+      "Rosenkohl putzen (Schritt 1 von 4): Den Rosenkohl in der Schmorzeit vorbereiten. Welke oder gelbe äußere Blätter entfernen. Den trockenen Strunk hauchdünn abschneiden, aber nicht zu viel wegnehmen, sonst fallen die Röschen auseinander. Röschen von ähnlicher Größe zusammenlassen. Sehr große Röschen halbieren oder vierteln, damit alle gleichzeitig gar werden. Kleine, bis etwa 2,5 cm große Röschen können ganz bleiben. Danach in einem Sieb kurz waschen.",
+      "Rosenkohl blanchieren (Schritt 2 von 4): Mindestens 2 Liter Wasser mit ca. 1 EL Salz zum Kochen bringen. Eine große Schüssel mit Eiswasser bereitstellen. Den Rosenkohl portionsweise ins sprudelnde Wasser geben und 3 Minuten (halbierte Röschen) bis 4 Minuten (ganze Röschen) offen kochen. Mit einer Schaumkelle herausnehmen und sofort ins Eiswasser geben. Das stoppt den Garprozess, erhält die grüne Farbe und mildert die Bitternote. Danach gut abtropfen lassen und auf einem sauberen Küchentuch trocken tupfen. Je trockener der Rosenkohl ist, desto besser bräunt er später. Das kannst du auch schon am Vortag machen.",
+      "Spätzleteig herstellen: Mehl, gemahlene Haselnüsse, Salz und Muskat in einer Schüssel mischen. Eier und Mineralwasser zugeben und mit einem Kochlöffel kräftig schlagen, bis der Teig Blasen wirft und zähflüssig vom Löffel reißt. Er sollte langsam vom Löffel fallen, nicht laufen. Falls nötig, esslöffelweise Wasser oder Mehl korrigieren. Den Teig 15–20 Minuten ruhen lassen.",
+      "Jus fertigstellen: Das Fleisch aus dem Bräter nehmen, in Alufolie wickeln und warm halten. Die Schmorflüssigkeit durch ein feines Sieb in einen Topf gießen und das Gemüse dabei gut ausdrücken. Bei hoher Hitze 10–15 Minuten einkochen, bis die Jus sämig ist und kräftig schmeckt. Fett an der Oberfläche abschöpfen. Mit Salz, Pfeffer und den Preiselbeeren abschmecken. Wenn sie zu dünn bleibt, die angerührte Stärke einrühren und kurz aufkochen. Zum Schluss die kalte Butter in Flocken einrühren und nicht mehr kochen lassen, dann wird die Jus glänzend.",
+      "Speck auslassen (Schritt 3 von 4): Während die Jus einkocht, die Speckwürfel in einer großen, kalten Pfanne bei mittlerer Hitze langsam erhitzen. Nach 5–6 Minuten sind sie goldbraun und knusprig, das Fett ist ausgelassen. Die Speckwürfel mit einer Schaumkelle herausnehmen und beiseitestellen. Das Fett in der Pfanne lassen. Bei sehr magerem Speck 1 TL Butter ergänzen.",
+      "Rosenkohl braten und glasieren (Schritt 4 von 4): Die Pfanne auf mittlere bis hohe Hitze stellen und die Butter zugeben. Den abgetropften Rosenkohl mit der Schnittfläche nach unten einlegen. Die Pfanne nicht überladen, sonst dämpft der Rosenkohl, statt zu bräunen. Im Zweifel in zwei Portionen braten. 4–5 Minuten ohne Rühren braten, bis die Schnittflächen tief goldbraun sind. Dann wenden, die Schalotte zugeben und 1–2 Minuten mitbraten. Optional den Zucker darüberstreuen und kurz karamellisieren lassen. Mit der Brühe ablöschen, Deckel auflegen und 3 Minuten dämpfen. Dann den Deckel abnehmen und die Flüssigkeit fast vollständig verdampfen lassen. Der Rosenkohl ist fertig, wenn er sich mit einem Messer leicht einstechen lässt, innen aber noch einen leichten Biss hat. Zum Schluss den Speck untermischen und mit Salz, Pfeffer, Muskat und Zitronensaft abschmecken. Die Säure macht den Geschmack frischer und rundet die Bitternote ab.",
+      "Spätzle kochen: Reichlich Salzwasser zum Kochen bringen, dann die Hitze reduzieren, sodass es nur noch siedet. Den Teig portionsweise durch eine Spätzlepresse, einen Spätzlehobel oder vom Brett ins Wasser schaben. Sobald die Spätzle oben schwimmen, noch 1 Minute ziehen lassen und mit der Schaumkelle herausheben. Butter in einer großen Pfanne schmelzen, die Spätzle darin schwenken und die gerösteten Haselnüsse unterheben. Mit etwas Salz abschmecken.",
+      "Anrichten: Die Rehkeule quer zur Faser in dicke Scheiben schneiden oder in Stücke zerteilen. Mit Spätzle und Rosenkohl auf vorgewärmten Tellern anrichten und die heiße Jus darübergeben oder separat reichen."
+     ],
+     "tips": [
+      "Rosenkohl gleichmäßig schneiden: Gleich große Stücke garen gleichmäßig. So gibt es weder harte Kerne noch zerfallende Blätter.",
+      "Nicht zu lange kochen: Überkochter Rosenkohl wird grau, weich und riecht stark nach Schwefel. Lieber kurz blanchieren und den Rest in der Pfanne erledigen.",
+      "Das Eiswasser nicht überspringen: Das schnelle Abkühlen hält die Farbe und sorgt für Biss.",
+      "Rosenkohl trocken in die Pfanne geben: Nasse Röschen dämpfen und bräunen nicht. Gründlich abtupfen und die Schnittfläche zuerst auf den Pfannenboden legen.",
+      "Bitternote ausbalancieren: Ein Hauch Zucker oder Ahornsirup, das Speckfett und ein paar Tropfen Zitronensaft gleichen die Bitterstoffe aus. Frischer Rosenkohl nach den ersten Frösten schmeckt oft milder.",
+      "Kreuzschnitt am Strunk ist optional: Bei ganzen, größeren Röschen kannst du den Strunk kreuzweise einschneiden. Bei halbierten Röschen ist das nicht nötig.",
+      "Gut vorzubereiten: Das Fleisch lässt sich am Vortag schmoren und in der Jus über Nacht kühl lagern, am nächsten Tag schmeckt es oft noch besser. Den Rosenkohl kannst du am Vortag putzen und blanchieren und am Servierabend nur noch braten.",
+      "Tiefkühl-Rosenkohl: Er muss nicht blanchiert werden. Auftauen, gut trocken tupfen und direkt in die Pfanne geben. Die Bratzeit ist etwas kürzer.",
+      "Wacholder dosieren: Wacholder schmeckt schnell dominant. Bei empfindlichem Gaumen mit 6–8 Beeren beginnen.",
+      "Weinwahl: Nimm zum Kochen einen Rotwein, den du auch trinken würdest, zum Beispiel einen trockenen Spätburgunder oder Dornfelder. Hinweis: Alkohol wird beim Schmoren nicht vollständig abgebaut."
+     ],
+     "faq": [
+      {
+       "q": "Wie wird Rosenkohl nicht bitter?",
+       "a": "Frischen Rosenkohl nicht zu lange garen und vor dem Braten 3–4 Minuten in Salzwasser blanchieren. Danach hilft eine Prise Zucker oder Ahornsirup, ebenso etwas Butter oder Speckfett. Ein paar Tropfen Zitronensaft zum Schluss runden den Geschmack ab. Möglichst frische, feste Röschen mit geschlossenen Blättern verwenden."
+      },
+      {
+       "q": "Wie lange muss Rosenkohl kochen?",
+       "a": "Für dieses Rezept 3–4 Minuten blanchieren, dann in der Pfanne 4–5 Minuten anbraten und weitere 3 Minuten mit Brühe dämpfen. Insgesamt hat er dann noch Biss, ist aber durchgegart. Bei reinem Kochen in Wasser brauchen ganze Röschen etwa 8–10 Minuten, wirken dann aber weniger aromatisch."
+      },
+      {
+       "q": "Muss man Rosenkohl einschneiden?",
+       "a": "Es ist optional. Ein Kreuzschnitt im Strunk hilft bei großen, ganzen Röschen beim gleichmäßigen Garen. Wenn du sie halbierst oder viertelst, brauchst du keinen Kreuzschnitt. Zusätzlich entstehen so Schnittflächen, die in der Pfanne schön bräunen."
+      },
+      {
+       "q": "Kann ich Rosenkohl vorbereiten?",
+       "a": "Ja. Rosenkohl putzen, blanchieren, abschrecken und trocken tupfen. Dann luftdicht verpackt im Kühlschrank bis zum nächsten Tag aufbewahren. Speck und Rosenkohl erst kurz vor dem Servieren in der Pfanne braten, damit er nicht weich wird."
+      },
+      {
+       "q": "Kann ich tiefgekühlten Rosenkohl verwenden?",
+       "a": "Ja, das funktioniert gut. Auftauen, gründlich trocken tupfen und ohne Blanchieren in die Pfanne geben. Die Bratzeit verkürzt sich etwas. Das Ergebnis ist meist etwas weicher als bei frischem Rosenkohl."
+      },
+      {
+       "q": "Welche Alternative gibt es zur Rehkeule?",
+       "a": "Du kannst Hirschkeule, Wildschweinkeule oder Rinderschmorfleisch wie Wade oder Schulter verwenden. Die Garzeit kann je nach Fleisch und Stückgröße variieren. Entscheidend ist, dass das Fleisch weich ist und sich leicht mit einer Gabel zerteilen lässt."
+      },
+      {
+       "q": "Wie erkenne ich, dass die Rehkeule gar ist?",
+       "a": "Eine Gabel oder ein Messer sollte ohne Widerstand ins Fleisch eindringen und die Fasern lassen sich leicht lösen. Wenn das Fleisch noch zäh ist, einfach weitere 20–30 Minuten schmoren und erneut prüfen."
+      },
+      {
+       "q": "Gibt es eine vegetarische Variante für den Rosenkohl?",
+       "a": "Ja. Statt Speck kannst du 100 g Räuchertofu in Würfeln oder geröstete Haselnüsse verwenden und in 1–2 EL Öl und Butter braten. Ein Hauch Paprikapulver (geräuchert) bringt zusätzlich Raucharoma."
+      }
+     ],
+     "seo_title": "Rosenkohl mit Speck – Rezept zu geschmorter Rehkeule",
+     "meta_description": "Speck-Rosenkohl knusprig-bissfest zubereiten – dazu geschmorte Rehkeule mit Wacholder-Rotwein-Jus und Haselnussspätzle. Für 4 Personen."
+    }
+   }
+  ],
+  "variants": [
+   "rosenkohl rezepte",
+   "rosenkohl",
+   "rezepte mit rosenkohl",
+   "rosenkohl rezept",
+   "rosenkohl pfanne",
+   "rosenkohl rezepte pfanne",
+   "rosenkohl rezepte ofen",
+   "rezepte für rosenkohl",
+   "rezept mit rosenkohl",
+   "rosenkohl ofen",
+   "rosenkohl kochen",
+   "rosenkohl gesund",
+   "rosenkohl im ofen"
+  ]
+ }
+}

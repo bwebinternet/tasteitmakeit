@@ -1,0 +1,90 @@
+# Erzeugt neue Themenseiten und schreibt sie ins Repository. Cloudflare veröffentlicht danach automatisch.
+#
+# Start von Hand: GitHub → Actions → „Inhalte erzeugen“ → „Run workflow“
+# Automatisch: jeden Montag früh (nur neue Keywords, gedeckelt).
+#
+# Benötigte Secrets (Settings → Secrets and variables → Actions):
+#   ANTHROPIC_API_KEY   – Rezepte und Texte
+#   SERPAPI_KEY         – Google-Trends-Keywords
+#   GOOGLE_MAPS_API_KEY – place_id der Restaurants (Places API New)
+
+name: Inhalte erzeugen
+
+on:
+  workflow_dispatch:
+    inputs:
+      neue_keywords:
+        description: "Neue Trend-Keywords holen und Rezepte dazu erzeugen"
+        type: boolean
+        default: true
+      max_keywords:
+        description: "Höchstens so viele neue Keywords pro Lauf (Kosten)"
+        default: "5"
+      max_themen:
+        description: "Höchstens so viele neue Themenseiten pro Lauf"
+        default: "5"
+  schedule:
+    - cron: "17 3 * * 1" # Montag 3:17 UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inhalte
+  cancel-in-progress: false
+
+jobs:
+  inhalte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: pipeline
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+      GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+      MAX_KW: ${{ inputs.max_keywords || '5' }}
+      MAX_TOPICS: ${{ inputs.max_themen || '5' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Pakete installieren
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+
+      - name: Speisekarten, Trends und Rezepte
+        if: github.event_name == 'schedule' || inputs.neue_keywords
+        run: |
+          python3 crawl_menus.py --cuisine bavarian,regional,german --limit 80
+          python3 detect_booking.py
+          if [ -n "$GOOGLE_MAPS_API_KEY" ]; then python3 add_place_ids.py; fi
+          if [ -n "$SERPAPI_KEY" ]; then python3 trends_keywords.py --seed rezepte --depth 2 --timeframe "today 1-m"; fi
+          python3 match_keywords.py
+          python3 build_dish_pages.py --new-only --max-keywords "$MAX_KW" --max-hits 25 --out "data/pages_$(date +%Y%m%d).json"
+
+      - name: Themenseiten erzeugen
+        run: python3 build_topics.py --max-topics "$MAX_TOPICS"
+
+      - name: Seite testweise bauen
+        working-directory: .
+        run: |
+          npm ci --no-audit --no-fund
+          npx next build
+
+      - name: Ergebnis speichern
+        working-directory: .
+        run: |
+          git config user.name "tasteitmakeit-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/site.json pipeline/data
+          if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+          git commit -m "Neue Inhalte $(date +%Y-%m-%d)"
+          git push

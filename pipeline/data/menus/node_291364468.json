@@ -1,0 +1,17 @@
+{
+ "osm_id": "node_291364468",
+ "name": "Tattenbach",
+ "cuisine": "bavarian",
+ "website": "https://www.tattenbach.de/",
+ "lat": 48.13995,
+ "lon": 11.5899248,
+ "address": "Tattenbachstraße 6 80538 München",
+ "place_id": null,
+ "status": "ok",
+ "sources": [
+  "https://www.tattenbach.de/"
+ ],
+ "text": "Tattenbach – Wirtshaus & Stüberl in München-Lehel\nZum Inhalt springen\nTattenbachstr. 6, 80538 München\n089 / 22 52 68\nMo–Fr von 11–1 Uhr\nSa von 15–1 Uhr\nSo von 12–1 Uhr\nFeiertag von 12–0 Uhr\nMenü\nAugustiner-Bräu München (öffnet in neuem Tab)\nFacebook Fanseite (öffnet in neuem Tab)\nInstagram (öffnet in neuem Tab)\nWillkommen im Tattenbach\nDas Tattenbach ist ein Wirtshaus & Stüberl im Lehel.\nTattenbachstraße 6\n80538 München\nLehel\n089 / 22 52 68\nSpeisekarte\n,\nMittagsmenü\nund\nSchmankerlkarten\nzeigen, was es zu essen und zu trinken gibt.\nFür einen Tisch, eine Feier oder den Weg zu uns:\nReservierung\n,\nVeranstaltungsanfrage\nund\nAnfahrt\n.",
+ "crawled_at": "2026-12-14",
+ "booking": {}
+}

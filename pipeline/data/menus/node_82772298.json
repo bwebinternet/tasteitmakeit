@@ -1,0 +1,12 @@
+{
+ "osm_id": "node_82772298",
+ "name": "Augustiner Bräustuben",
+ "cuisine": "bavarian",
+ "website": "https://www.braeustuben.de/",
+ "lat": 48.1392055,
+ "lon": 11.5456469,
+ "address": "Landsberger Straße 19 80339 München",
+ "place_id": null,
+ "status": "blocked_or_error",
+ "crawled_at": "2026-12-14"
+}

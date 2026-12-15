@@ -12,7 +12,7 @@ export default function Home() {
         <div className="tiles">
           {topics.map(t => (
             <a className="tile" key={t.slug} href={`/de/${t.city}/${t.slug}/`}>
-              <img src={t.hero.src} alt={t.hero.alt} width="1024" height="688" />
+              {t.hero ? <img src={t.hero.src} alt={t.hero.alt} width="1024" height="688" /> : <div className="noimg" />}
               <div className="kick" style={{ marginBottom: 6 }}>{t.cityName} · {t.dishes.length} Gerichte</div>
               <h3>{t.title}</h3>
               <p>{t.standfirst}</p>

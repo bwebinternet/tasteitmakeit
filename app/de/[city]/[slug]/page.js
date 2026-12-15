@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
     title: t.seoTitle,
     description: t.metaDescription,
     alternates: { canonical: url },
-    openGraph: { title: t.seoTitle, description: t.metaDescription, url, images: [t.hero.src], locale: 'de_DE', type: 'article' },
+    openGraph: { title: t.seoTitle, description: t.metaDescription, url, images: t.hero ? [t.hero.src] : [], locale: 'de_DE', type: 'article' },
   };
 }
 
@@ -29,7 +29,7 @@ function jsonLd(t) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Recipe', name: t.base.title, image: [SITE.url + t.hero.src], description: t.base.intro,
+        '@type': 'Recipe', name: t.base.title, ...(t.hero ? { image: [SITE.url + t.hero.src] } : {}), description: t.base.intro,
         author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, datePublished: t.checkedAt,
         recipeYield: t.base.yield, prepTime: `PT${t.base.prep}M`, cookTime: `PT${t.base.cook}M`, totalTime: `PT${t.base.prep + t.base.cook}M`,
         recipeCategory: t.base.category, recipeCuisine: t.base.cuisine, keywords: t.variants.slice(0, 6).join(', '),
@@ -73,10 +73,10 @@ export default async function TopicPage({ params }) {
         <div className="by">Taste it. Make it. Redaktion · Speisekarten geprüft am {fmtDate(t.checkedAt)}</div>
       </div>
       <div className="w">
-        <figure className="hero">
+        {t.hero && <figure className="hero">
           <img src={t.hero.src} alt={t.hero.alt} width="1024" height="688" fetchPriority="high" />
           <figcaption className="cap">{t.hero.caption} Symbolbild.</figcaption>
-        </figure>
+        </figure>}
         <div className="nums">
           <div><b>{t.dishes.length}</b><span>Gerichte auf {t.cityName}er Karten</span></div>
           <div><b>{restaurants}</b><span>Restaurants</span></div>

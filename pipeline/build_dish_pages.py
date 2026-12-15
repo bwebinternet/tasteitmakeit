@@ -39,6 +39,7 @@ RECIPE_PROMPT = """Schreibe ein eigenes, alltagstaugliches Rezept für „{title
 Das Gericht steht so oder ähnlich auf Münchner Speisekarten, z.B.: {examples}.
 Der Schwerpunkt liegt auf „{keyword}“ – diesen Teil besonders ausführlich erklären.
 Nicht behaupten, es sei das Originalrezept eines Restaurants.
+In Texten keine doppelten Anführungszeichen verwenden, stattdessen „…“.
 Antworte nur mit JSON:
 {{"title": ..., "intro": "2-3 Sätze", "prep_minutes": Zahl, "cook_minutes": Zahl, "difficulty": "leicht|mittel|anspruchsvoll",
   "ingredients": [{{"group": "z.B. Rosenkohl mit Speck", "items": ["500 g Rosenkohl", ...]}}],
@@ -76,7 +77,11 @@ def parse_json(raw):
             return json.loads(attempt)
         except json.JSONDecodeError:
             continue
-    raise ValueError(f"JSON nicht lesbar: {chunk[:200]!r}")
+    try:  # letzte Rettung: kaputtes JSON reparieren (z.B. Anführungszeichen im Text)
+        import json_repair
+        return json_repair.loads(chunk)
+    except Exception:
+        raise ValueError(f"JSON nicht lesbar: {chunk[:200]!r}")
 
 
 def ask(client, model, prompt, max_tokens):
@@ -110,6 +115,9 @@ def main():
     ap.add_argument("--out", default=None, help="Standard: data/pages.json bzw. data/pages_dryrun.json beim Probelauf")
     ap.add_argument("--only", action="append", help="nur dieses Keyword verarbeiten (mehrfach möglich)")
     ap.add_argument("--max-hits", type=int, default=40, help="max. Restaurant-Treffer pro Keyword an die KI (Kosten)")
+    ap.add_argument("--new-only", action="store_true", help="Keywords überspringen, die es schon in data/pages*.json oder auf der Website gibt")
+    ap.add_argument("--max-keywords", type=int, default=0, help="höchstens so viele Keywords (die mit den meisten Restaurants zuerst)")
+    ap.add_argument("--min-restaurants-kw", type=int, default=3, help="Keyword nur, wenn es mindestens so viele Restaurant-Treffer hat")
     ap.add_argument("--min-restaurants", type=int, default=1, help="Gericht erst ab so vielen Restaurants aufnehmen")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -124,6 +132,20 @@ def main():
     items = [(k, m) for k, m in matches.items() if m["restaurants"]]
     if a.only:
         items = [(k, m) for k, m in items if k in a.only]
+    if a.new_only:
+        import glob as _g
+        known = set()
+        for f in _g.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "pages*.json")):
+            known |= set(json.load(open(f)))
+        site_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "site.json")
+        if os.path.exists(site_file):
+            known |= {t["keyword"] for t in json.load(open(site_file))["topics"]}
+        items = [(k, m) for k, m in items if k not in known]
+    items = [(k, m) for k, m in items if len(m["restaurants"]) >= a.min_restaurants_kw]
+    items.sort(key=lambda x: -len(x[1]["restaurants"]))
+    if a.max_keywords:
+        items = items[: a.max_keywords]
+    print("Keywords in diesem Lauf:", ", ".join(k for k, _ in items) or "keine")
     for kw, m in items:
         dishes, skipped = {}, 0
         for h in m["restaurants"][: a.max_hits]:
