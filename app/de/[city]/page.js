@@ -9,11 +9,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const { city } = await params;
-  const t = topics.find(x => x.city === city);
+  const list = topics.filter(x => x.city === city);
+  const t = list[0];
   if (!t) return {};
   return {
-    title: `Rezepte von ${t.cityName}s Speisekarten`,
-    description: `Alle Gerichte, die wir auf ${t.cityName}s Speisekarten gefunden haben – mit Rezept zum Nachkochen und den Restaurants, die sie servieren.`,
+    title: `Alle Gerichte aus ${t.cityName} – Rezepte zum Nachkochen`,
+    description: `${list.length} Gerichte von ${t.cityName}s Speisekarten im Überblick: von Rosenkohl bis Risotto, jedes mit Grundrezept, Varianten und den Restaurants, die es servieren.`,
     alternates: { canonical: `/de/${city}/` },
   };
 }
