@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   const t = list[0];
   if (!t) return {};
   return {
-    title: `Alle Gerichte aus ${t.cityName} – Rezepte zum Nachkochen`,
+    title: { absolute: `Alle Gerichte aus ${t.cityName} – Rezepte zum Nachkochen` },
     description: `${list.length} Gerichte von ${t.cityName}s Speisekarten im Überblick: von Rosenkohl bis Risotto, jedes mit Grundrezept, Varianten und den Restaurants, die es servieren.`,
     alternates: { canonical: `/de/${city}/` },
   };
