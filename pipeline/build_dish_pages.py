@@ -15,6 +15,7 @@ Aufruf:
   python3 build_dish_pages.py --dry-run           # ohne KI: zeigt Struktur und die Prompts
   ANTHROPIC_API_KEY=... python3 build_dish_pages.py
 """
+from concurrent.futures import ThreadPoolExecutor
 import argparse, json, os, re, unicodedata
 
 MODEL_EXTRACT = os.environ.get("MODEL_EXTRACT", "claude-haiku-5-5")
@@ -120,6 +121,8 @@ def main():
     ap.add_argument("--min-restaurants-kw", type=int, default=3, help="Keyword nur, wenn es mindestens so viele Restaurant-Treffer hat")
     ap.add_argument("--min-restaurants", type=int, default=1, help="Gericht erst ab so vielen Restaurants aufnehmen")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--workers", type=int, default=6, help="gleichzeitige KI-Anfragen")
+    ap.add_argument("--max-dishes", type=int, default=10, help="höchstens so viele Gerichte (mit Rezept) pro Keyword")
     a = ap.parse_args()
     a.out = a.out or ("data/pages_dryrun.json" if a.dry_run else "data/pages.json")
     matches = json.load(open(a.matches))
@@ -148,16 +151,24 @@ def main():
     print("Keywords in diesem Lauf:", ", ".join(k for k, _ in items) or "keine")
     for kw, m in items:
         dishes, skipped = {}, 0
-        for h in m["restaurants"][: a.max_hits]:
+        hits = m["restaurants"][: a.max_hits]
+
+        def extract(h):
             p = EXTRACT_PROMPT.format(restaurant=h["name"], context=h["context"], keyword=kw)
             if a.dry_run:
-                d = {"menu_name": h["menu_line"][:90], "title": h["menu_line"][:60], "main": "", "role": h["type"].lower(),
-                     "price": None, "valid": True}
-            else:
-                try:
-                    d = ask(client, MODEL_EXTRACT, p, 4000)
-                except Exception as e:
-                    print(f"   Extraktion fehlgeschlagen ({h['name']}): {type(e).__name__}: {str(e)[:250]}"); continue
+                return h, {"menu_name": h["menu_line"][:90], "title": h["menu_line"][:60], "main": "",
+                           "role": h["type"].lower(), "price": None, "valid": True}
+            try:
+                return h, ask(client, MODEL_EXTRACT, p, 4000)
+            except Exception as e:
+                print(f"   Extraktion fehlgeschlagen ({h['name']}): {type(e).__name__}: {str(e)[:250]}")
+                return h, None
+
+        with ThreadPoolExecutor(a.workers) as ex:
+            extracted = list(ex.map(extract, hits))
+        for h, d in extracted:
+            if d is None:
+                continue
             if not d.get("valid") or d.get("matches_keyword") is False:
                 skipped += 1
                 continue
@@ -167,18 +178,24 @@ def main():
                                     | {"menu_name": d["menu_name"], "role": d["role"], "price": d["price"]})
         dishes = [d for d in dishes.values() if len(d["restaurants"]) >= a.min_restaurants]
         dishes.sort(key=lambda d: -len(d["restaurants"]))
-        for d in dishes:
+        dishes = dishes[: a.max_dishes]  # nur die häufigsten Gerichte bekommen ein Rezept (Kosten, Laufzeit)
+
+        def recipe(d):
             examples = "; ".join(f'„{r["menu_name"]}“ ({r["name"]})' for r in d["restaurants"][:3])
             p = RECIPE_PROMPT.format(title=d["title"], examples=examples, keyword=kw)
             if a.dry_run:
                 d["recipe"] = {"_prompt": p}
-            else:
-                try:
-                    d["recipe"] = ask(client, MODEL_RECIPE, p, 16000)
-                    recipes_ok += 1
-                except Exception as e:
-                    print(f'   Rezept fehlgeschlagen ({d["title"]}): {type(e).__name__}: {e}')
-                    d["recipe"] = {"_error": str(e)[:300]}
+                return False
+            try:
+                d["recipe"] = ask(client, MODEL_RECIPE, p, 16000)
+                return True
+            except Exception as e:
+                print(f'   Rezept fehlgeschlagen ({d["title"]}): {type(e).__name__}: {e}')
+                d["recipe"] = {"_error": str(e)[:300]}
+                return False
+
+        with ThreadPoolExecutor(a.workers) as ex:
+            recipes_ok += sum(ex.map(recipe, dishes))
         pages[kw] = {"keyword": kw, "slug": slug(kw.replace("rezepte", "").replace("rezept", "")),
                      "restaurant_count": len({r["osm_id"] for d in dishes for r in d["restaurants"]}),
                      "dishes": dishes}
@@ -186,6 +203,7 @@ def main():
         print(f"\n## {kw}: {len(dishes)} Gerichte, {pages[kw]['restaurant_count']} Restaurants, {skipped} Treffer aussortiert")
         for d in dishes[:5]:
             print(f'   - {d["title"][:70]}  ({len(d["restaurants"])} Restaurant/s)')
+        json.dump(pages, open(a.out, "w"), ensure_ascii=False, indent=1)  # nach jedem Keyword sichern
     json.dump(pages, open(a.out, "w"), ensure_ascii=False, indent=1)
     print(f"\nGespeichert: {a.out}" + ("" if a.dry_run else f"  –  {recipes_ok} Rezepte erzeugt"))
     if a.dry_run:
