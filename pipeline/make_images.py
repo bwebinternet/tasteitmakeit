@@ -3,7 +3,7 @@
 Erzeugt die offenen Fotos aus data/image_prompts.json über die Higgsfield-API und legt sie als JPEG
 unter public/img/... ab (Titelbild 1600×1067, Gerichte 1000×750). Erledigte Aufträge werden entfernt.
 
-Umgebung: HF_API_KEY_ID, HF_API_KEY_SECRET (GitHub-Secrets)
+Umgebung: HF_API_KEY (GitHub-Secret; alternativ HF_API_KEY_ID + HF_API_KEY_SECRET)
           HF_IMAGE_MODEL (optional, Standard: higgsfield-ai/soul/v2/standard)
 Aufruf:   python3 make_images.py [--max 40]
 """
@@ -20,9 +20,19 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TODO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "image_prompts.json")
 
 
+def credential():
+    """Ein Schlüssel (HF_API_KEY, oft schon „ID:Secret“) oder getrennt HF_API_KEY_ID + HF_API_KEY_SECRET."""
+    if os.environ.get("HF_API_KEY_ID") and os.environ.get("HF_API_KEY_SECRET"):
+        return f"{os.environ['HF_API_KEY_ID']}:{os.environ['HF_API_KEY_SECRET']}"
+    return os.environ.get("HF_API_KEY", "").strip()
+
+
 def headers():
-    return {"Authorization": f"Key {os.environ['HF_API_KEY_ID']}:{os.environ['HF_API_KEY_SECRET']}",
-            "Content-Type": "application/json"}
+    key = credential()
+    h = {"Authorization": f"Key {key}", "Content-Type": "application/json"}
+    if ":" not in key:  # älteres Format mit nur einem Schlüssel
+        h["hf-api-key"] = key
+    return h
 
 
 def generate(prompt):
@@ -58,7 +68,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=40, help="höchstens so viele Bilder pro Lauf (Kosten)")
     a = ap.parse_args()
-    if not (os.environ.get("HF_API_KEY_ID") and os.environ.get("HF_API_KEY_SECRET")):
+    if not credential():
         sys.exit("Kein Higgsfield-Schlüssel gesetzt – Fotos übersprungen.")
     todo = json.load(open(TODO)) if os.path.exists(TODO) else []
     rest, done = [], 0
