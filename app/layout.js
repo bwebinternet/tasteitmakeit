@@ -31,7 +31,7 @@ export default function RootLayout({ children }) {
           <div><span className="logo">Taste it. Make it<span>.</span></span><p style={{ marginTop: 8 }}>Gerichte von Münchner Speisekarten – zum Nachkochen.</p></div>
           <div><b>Quellen</b><p>Restaurantdaten © OpenStreetMap-Mitwirkende (ODbL). Gerichte von den Speisekarten der Restaurants, mit Datum. Ortsdetails von Google.</p></div>
           <div><b>Hinweis</b><p>Rezepte sind eigene Versionen, inspiriert von den Speisekarten. Fotos sind Symbolbilder, nicht die Gerichte der Restaurants. Karten ändern sich – „gesehen am“ beachten.</p></div>
-          <div><b>Rechtliches</b><p><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p></div>
+          <div><b>Rechtliches</b><p><a href="/ueber-uns/">Über uns</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p></div>
         </div></footer>
       </body>
     </html>
