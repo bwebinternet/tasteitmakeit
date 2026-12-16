@@ -37,7 +37,7 @@ concurrency:
 jobs:
   inhalte:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     defaults:
       run:
         working-directory: pipeline
@@ -63,6 +63,9 @@ jobs:
           sudo apt-get install -y -qq poppler-utils >/dev/null
 
       - name: Speisekarten, Trends und Rezepte
+        # Zeitgrenze: was bis dahin fertig ist (Zwischenstand nach jedem Keyword), wird trotzdem weiterverarbeitet
+        timeout-minutes: 75
+        continue-on-error: true
         if: github.event_name == 'schedule' || inputs.neue_keywords
         run: |
           python3 crawl_menus.py --max-minutes 30
@@ -97,4 +100,5 @@ jobs:
           git add -A data/site.json pipeline/data public/idx public/img
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Neue Inhalte $(date +%Y-%m-%d)"
+          git pull --rebase
           git push
