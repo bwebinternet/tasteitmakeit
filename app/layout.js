@@ -8,7 +8,7 @@ import { SITE } from '../lib/data';
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: 'Rezepte von Münchner Speisekarten | Taste it. Make it.', template: '%s | Taste it. Make it.' },
-  description: 'Was Münchens Restaurants gerade kochen – mit eigenem Rezept zum Nachkochen. Such ein Gericht und finde die Wirtshäuser, die es servieren.',
+  description: 'Was Münchens Restaurants gerade kochen – mit eigenem Rezept zum Nachkochen. Such ein Gericht und finde die Restaurants, die es servieren.',
   openGraph: {
     siteName: 'Taste it. Make it.', locale: 'de_DE', type: 'website',
     title: 'Rezepte von Münchner Speisekarten',

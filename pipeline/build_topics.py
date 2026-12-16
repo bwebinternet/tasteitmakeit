@@ -61,7 +61,7 @@ Antworte nur mit JSON:
   "nativeAds": [{{"headline": "max. 70 Zeichen", "text": "max. 100 Zeichen"}}]}}
 5 bis 6 Schritte, 5 bis 7 FAQ, genau 5 nativeAds.
 
-Regeln für „title“: Nennt München, Münchner Küchen oder Wirtshäuser, aber nicht nach Schema
+Regeln für „title“: Nennt München, Münchner Küchen oder Restaurants (Wirtshaus nur bei bayerischen Gerichten), aber nicht nach Schema
 „X in München: …“ und nie „Was (gerade) auf den Karten steht“. Wechsle die Form ab: Aufzählung
 („Von A bis B: …“), Zahl („Sieben Münchner Teller …“), Gegensatz, Doppelpunkt mit Pointe.
 Die Schlagzeile muss sich klar von diesen bestehenden unterscheiden: {existing}

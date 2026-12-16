@@ -9,7 +9,7 @@ export default function Home() {
       <section className="hd"><div className="w">
         <div className="kick">München · Speisekarten zum Nachkochen</div>
         <h1>Was Münchens Küchen gerade kochen</h1>
-        <p className="stand">Wir lesen die Speisekarten der Stadt und schreiben zu jedem Gericht ein Rezept für zuhause – mit dem Wirtshaus, in dem du es probieren kannst.</p>
+        <p className="stand">Wir lesen die Speisekarten der Stadt und schreiben zu jedem Gericht ein Rezept für zuhause – mit den Restaurants, in denen du es probieren kannst: vom Wirtshaus bis zum Vietnamesen um die Ecke.</p>
         <div style={{ marginTop: 30 }}><SearchBox big /></div>
         <Examples />
       </div></section>
