@@ -23,15 +23,15 @@ export default function RootLayout({ children }) {
     <html lang="de">
       <body>
         <header className="mast"><div className="w">
-          <a className="logo" href="/">Taste it. Make it<span>.</span></a>
-          <nav><a href="/">Alle Gerichte</a><a href="/suche/">Suche</a><a href="/de/muenchen/rosenkohl/">Saison: Rosenkohl</a></nav>
+          <a className="logo" href="/de/">Taste it. Make it<span>.</span></a>
+          <nav><a href="/de/">Alle Gerichte</a><a href="/de/suche/">Suche</a><a href="/de/muenchen/rosenkohl/">Saison: Rosenkohl</a></nav>
         </div></header>
         {children}
         <footer className="foot"><div className="w">
           <div><span className="logo">Taste it. Make it<span>.</span></span><p style={{ marginTop: 8 }}>Gerichte von Münchner Speisekarten – zum Nachkochen.</p></div>
           <div><b>Quellen</b><p>Restaurantdaten © OpenStreetMap-Mitwirkende (ODbL). Gerichte von den Speisekarten der Restaurants, mit Datum. Ortsdetails von Google.</p></div>
           <div><b>Hinweis</b><p>Rezepte sind eigene Versionen, inspiriert von den Speisekarten. Fotos sind Symbolbilder, nicht die Gerichte der Restaurants. Karten ändern sich – „gesehen am“ beachten.</p></div>
-          <div><b>Rechtliches</b><p><a href="/ueber-uns/">Über uns</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p></div>
+          <div><b>Rechtliches</b><p><a href="/de/ueber-uns/">Über uns</a> · <a href="/de/impressum/">Impressum</a> · <a href="/de/datenschutz/">Datenschutz</a></p></div>
         </div></footer>
       </body>
     </html>

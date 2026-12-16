@@ -8,7 +8,7 @@ const fold = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 export function SearchBox({ autoFocus = false, big = false, defaultValue = '' }) {
   return (
-    <form action="/suche/" method="get" role="search" className={big ? 'qs big' : 'qs'}>
+    <form action="/de/suche/" method="get" role="search" className={big ? 'qs big' : 'qs'}>
       <label className="vh" htmlFor={big ? 'q-big' : 'q'}>Gericht suchen</label>
       <input id={big ? 'q-big' : 'q'} name="q" type="search" defaultValue={defaultValue} autoFocus={autoFocus}
         placeholder="Gericht suchen, z. B. Rouladen" autoComplete="off" minLength={3} maxLength={60} required />
@@ -20,7 +20,7 @@ export function SearchBox({ autoFocus = false, big = false, defaultValue = '' })
 export function Examples() {
   return (
     <div className="chips">
-      {EXAMPLES.map(e => <a key={e} href={`/suche/?q=${encodeURIComponent(e)}`}>{e}</a>)}
+      {EXAMPLES.map(e => <a key={e} href={`/de/suche/?q=${encodeURIComponent(e)}`}>{e}</a>)}
     </div>
   );
 }

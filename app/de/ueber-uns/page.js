@@ -1,9 +1,9 @@
-import { SITE, topics } from '../../lib/data';
+import { SITE, topics } from '../../../lib/data';
 
 export const metadata = {
   title: 'Über uns – so entstehen unsere Rezepte',
   description: 'Taste it. Make it. zeigt, was Münchens Restaurants gerade kochen, und liefert das Rezept zum Nachkochen. Wer dahintersteht und wie die Inhalte entstehen.',
-  alternates: { canonical: '/ueber-uns/' },
+  alternates: { canonical: '/de/ueber-uns/' },
 };
 
 const H = ({ children }) => <h2 style={{ fontSize: 'clamp(26px,3.2vw,34px)', margin: '44px 0 12px' }}>{children}</h2>;
@@ -13,7 +13,7 @@ export default function UeberUns() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    url: `${SITE.url}/ueber-uns/`,
+    url: `${SITE.url}/de/ueber-uns/`,
     name: 'Über Taste it. Make it.',
     publisher: {
       '@type': 'Organization',
@@ -51,7 +51,7 @@ export default function UeberUns() {
 
         <H>Fehler gefunden? Restaurant betroffen?</H>
         <p>Steht ein Gericht nicht mehr auf der Karte, stimmt eine Angabe nicht oder möchtest du als Restaurant nicht aufgeführt werden? Schreib uns an <a href="mailto:info@bwebinternet.global">info@bwebinternet.global</a> – wir korrigieren das zeitnah.</p>
-        <p style={{ marginTop: 32 }}>b.web.de Internet Solutions UG (haftungsbeschränkt) · Stuntzstr. 2 · 81677 München · <a href="/impressum/">Impressum</a></p>
+        <p style={{ marginTop: 32 }}>b.web.de Internet Solutions UG (haftungsbeschränkt) · Stuntzstr. 2 · 81677 München · <a href="/de/impressum/">Impressum</a></p>
       </div></section>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </main>

@@ -51,7 +51,7 @@ function jsonLd(t) {
       },
       {
         '@type': 'BreadcrumbList', itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Start', item: SITE.url + '/' },
+          { '@type': 'ListItem', position: 1, name: 'Start', item: SITE.url + '/de/' },
           { '@type': 'ListItem', position: 2, name: t.cityName, item: `${SITE.url}/de/${t.city}/` },
           { '@type': 'ListItem', position: 3, name: t.base.title, item: base },
         ],

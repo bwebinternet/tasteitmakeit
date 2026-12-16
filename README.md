@@ -44,3 +44,8 @@ npx next build       # statischer Export nach ./out
 
 GitHub → Actions → „Speisekarten crawlen“: crawlt alle Restaurants aus `pipeline/data/osm.json`, die noch fehlen,
 ergänzt Buchungslinks und place_ids und baut den Suchindex neu.
+
+## Sprachstruktur
+
+Jede Sprache hat einen eigenen Ordner: `/de/…` (später `/en/…`, `/fr/…`). Die Startseite `/` leitet vorübergehend (302)
+auf `/de/` weiter und wird später zur Sprachauswahl (x-default). Alte Adressen ohne `/de/` leitet der Worker dauerhaft (301) um.

@@ -1,10 +1,10 @@
-import Search from '../../components/Search';
-import { topics } from '../../lib/data';
+import Search from '../../../components/Search';
+import { topics } from '../../../lib/data';
 
 export const metadata = {
   title: 'Gericht suchen – Münchner Speisekarten',
   description: 'Such ein Gericht und finde die Münchner Restaurants, auf deren Speisekarte es steht – mit Entfernung, Bewertung und Reservierung.',
-  alternates: { canonical: '/suche/' },
+  alternates: { canonical: '/de/suche/' },
   robots: { index: false, follow: true }, // Suchergebnisse nicht indexieren, Themenseiten schon
 };
 

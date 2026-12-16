@@ -5,6 +5,12 @@ import { search, trending, sync, maybeSync } from './search.js';
 export default {
   async fetch(request, env, ctx) {
     const { pathname } = new URL(request.url);
+    // Sprachstruktur: deutsche Seiten liegen unter /de/. Alte Adressen dauerhaft umleiten,
+    // die Startseite vorübergehend (302), bis es weitere Sprachen und eine Sprachauswahl gibt.
+    const url = new URL(request.url);
+    if (pathname === '/' || pathname === '/index.html') return Response.redirect(`${url.origin}/de/${url.search}`, 302);
+    const moved = pathname.match(/^\/(suche|ueber-uns|impressum|datenschutz)(\/.*)?$/);
+    if (moved) return Response.redirect(`${url.origin}/de/${moved[1]}/${url.search}`, 301);
     if (pathname === '/api/place') return place({ request, env, waitUntil: p => ctx.waitUntil(p) });
     if (pathname === '/api/search') return search(request, env, ctx);
     if (pathname === '/api/trending') return trending(env);
