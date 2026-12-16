@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
 import { SPOTS, km, PlaceInfo } from './DishList';
+import { bookingLink } from '../lib/links';
 
 const PAGE = 10; // Google-Daten nur für sichtbare Einträge laden (Kosten)
 const EXAMPLES = ['Rouladen', 'Schweinsbraten', 'Kaiserschmarrn', 'Käsespätzle', 'Ramen', 'Tafelspitz'];
@@ -116,7 +117,10 @@ export default function Search({ topics }) {
               {r.placeId && <PlaceInfo placeId={r.placeId} />}
               <div className="acts">
                 {r.menuUrl && <a className="b" href={r.menuUrl} rel="noopener">Speisekarte</a>}
-                <a className="b r" href={r.booking || r.website} rel="noopener">{r.booking ? 'Tisch reservieren' : 'Website & reservieren'}</a>
+                {(() => { const bl = bookingLink(r); return <>
+                  <a className="b r" href={bl.url} rel={bl.rel}>{bl.label}</a>
+                  {bl.partner && <small className="pl">Partnerlink</small>}
+                </>; })()}
               </div>
             </article>
           ))}

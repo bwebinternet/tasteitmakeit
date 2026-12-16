@@ -79,3 +79,4 @@ a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}img{display:blo
 .topic span:last-child{font-family:"Archivo Variable",Archivo,sans-serif;font-weight:700;font-size:15px;color:var(--red)}
 .res{padding:26px 0;border-bottom:1px solid var(--hair)}.res h3{font-size:clamp(24px,3vw,30px);margin:2px 0 4px}
 .lines{list-style:none;margin:12px 0;padding:0}.lines li{font-size:17px;padding:3px 0}.lines q{font-style:italic}
+.pl{align-self:center;font-family:"Archivo Variable",Archivo,sans-serif;font-size:12px;color:var(--muted,#666)}

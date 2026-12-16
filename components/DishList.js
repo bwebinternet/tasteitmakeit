@@ -1,4 +1,5 @@
 'use client';
+import { bookingLink } from '../lib/links';
 import { useEffect, useMemo, useState } from 'react';
 
 // Startpunkte, falls der Besucher seinen Standort nicht freigibt
@@ -10,7 +11,6 @@ export const SPOTS = [
   ['Moosach', 48.1797, 11.5106],
 ];
 // Reihenfolge der Buchungsanbieter; Partnerlinks kommen später über die Daten (booking.affiliateUrl)
-const BOOKING = ['thefork', 'opentable', 'quandoo', 'resmio', 'aleno', 'formitable', 'google_reserve'];
 
 export const km = (a, b, c, d) => {
   const t = x => (x * Math.PI) / 180, R = 6371;
@@ -20,13 +20,6 @@ export const km = (a, b, c, d) => {
 const fmtDate = s => s.split('-').reverse().join('.');
 const euro = p => p.toFixed(2).replace('.', ',') + ' €';
 
-function bookingLink(r) {
-  const b = r.booking || {};
-  if (b.affiliateUrl) return { url: b.affiliateUrl, label: 'Tisch reservieren', rel: 'sponsored noopener' };
-  const p = BOOKING.find(k => b[k]);
-  if (p) return { url: b[p], label: 'Tisch reservieren', rel: 'noopener' };
-  return { url: r.website, label: 'Website & reservieren', rel: 'noopener' };
-}
 
 // Live-Daten von Google über unsere eigene Server-Funktion (/api/place), der Schlüssel bleibt geheim
 export function PlaceInfo({ placeId }) {
@@ -124,6 +117,7 @@ export default function DishList({ dishes }) {
                   {open[key] ? 'Rezept schließen' : 'Rezept lesen'}
                 </button>
                 <a className="b" href={bl.url} rel={bl.rel}>{bl.label}</a>
+                {bl.partner && <small className="pl">Partnerlink</small>}
               </div>
             </div>
             {open[key] && <Recipe r={d.recipe} />}
