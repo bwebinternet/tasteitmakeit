@@ -18,7 +18,7 @@ export default function Datenschutz() {
         Telefon: +49 89 96118868 · E-Mail: <a href="mailto:info@bwebinternet.global">info@bwebinternet.global</a></p>
 
       <H>2. Das Wichtigste in Kürze</H>
-      <p>Diese Website setzt keine Cookies, verwendet keine Werbedienste und speichert nichts in deinem Browser. Für eine anonyme Reichweitenmessung nutzen wir Cloudflare Web Analytics, das ohne Cookies und ohne Wiedererkennung auskommt. Schriftarten werden von unserem eigenen Server ausgeliefert. Beim Aufruf der Seiten werden technisch notwendige Daten durch unseren Hosting-Anbieter verarbeitet. Deinen Standort nutzen wir nur, wenn du ihn selbst freigibst, und auch dann nur in deinem Browser. Von der Suche zählen wir nur die Suchbegriffe, ohne Bezug zu dir.</p>
+      <p>Diese Website setzt keine Cookies, verwendet keine Werbedienste und speichert nichts in deinem Browser. Für eine anonyme Reichweitenmessung nutzen wir Cloudflare Web Analytics, das ohne Cookies und ohne Wiedererkennung auskommt. Gekennzeichnete Partnerlinks laufen beim Anklicken über Sovrn (siehe Abschnitt 10). Schriftarten werden von unserem eigenen Server ausgeliefert. Beim Aufruf der Seiten werden technisch notwendige Daten durch unseren Hosting-Anbieter verarbeitet. Deinen Standort nutzen wir nur, wenn du ihn selbst freigibst, und auch dann nur in deinem Browser. Von der Suche zählen wir nur die Suchbegriffe, ohne Bezug zu dir.</p>
 
       <H>3. Hosting und Auslieferung über Cloudflare</H>
       <p>Diese Website wird über die Cloudflare-Plattform ausgeliefert (Anbieter: Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA). Beim Aufruf einer Seite verarbeitet Cloudflare technisch notwendige Verbindungsdaten, insbesondere deine IP-Adresse, Datum und Uhrzeit des Abrufs, die aufgerufene Adresse, Browsertyp und Betriebssystem. Das ist erforderlich, um die Website auszuliefern und vor Angriffen und Missbrauch zu schützen.</p>
@@ -42,17 +42,20 @@ export default function Datenschutz() {
       <H>9. Links zu anderen Websites</H>
       <p>Wir verlinken auf die Websites und Speisekarten der Restaurants, auf Google Maps sowie auf Reservierungsdienste. Erst wenn du einen solchen Link anklickst, verlässt du unsere Website; für die Datenverarbeitung dort ist der jeweilige Anbieter verantwortlich. Einige Reservierungslinks können künftig Partnerlinks sein, für die wir bei einer Buchung eine Provision erhalten. Der Anbieter kann dabei auf seiner Seite erfassen, dass du über unsere Website gekommen bist; für dich entstehen keine Mehrkosten.</p>
 
-      <H>10. Kontakt per E-Mail</H>
+      <H>10. Partnerlinks (Sovrn Commerce)</H>
+      <p>Einige „Tisch reservieren“-Schaltflächen sind als „Partnerlink“ gekennzeichnet. Sie führen zu Reservierungsplattformen wie OpenTable, TheFork oder Quandoo und laufen dabei über eine Weiterleitung von Sovrn Commerce (Sovrn, Inc., 5541 Central Avenue, Suite 100, Boulder, CO 80301, USA). Kommt über einen solchen Link eine Reservierung zustande, erhalten wir unter Umständen eine Provision; für dich ändert sich am Preis nichts. Auf unserer Website selbst wird dafür kein Skript geladen und kein Cookie gesetzt. Erst wenn du einen Partnerlink anklickst, ruft dein Browser die Server von Sovrn auf. Dabei werden technische Daten wie IP-Adresse, Browser, Zeitpunkt und die aufgerufene Zieladresse an Sovrn übermittelt; Sovrn und die jeweilige Plattform können Cookies setzen, um die Reservierung unserer Website zuzuordnen. Näheres findest du in der Datenschutzerklärung von Sovrn unter sovrn.com/privacy-policy. Rechtsgrundlage für die Einbindung der Links ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der Finanzierung unseres kostenlosen Angebots. Möchtest du das vermeiden, kannst du die Plattform auch direkt aufrufen.</p>
+
+      <H>11. Kontakt per E-Mail</H>
       <p>Wenn du uns per E-Mail schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Wir löschen die Daten, sobald sie nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
 
-      <H>11. Verschlüsselung</H>
+      <H>12. Verschlüsselung</H>
       <p>Die Verbindung zu dieser Website ist per TLS verschlüsselt. Du erkennst das an „https://“ und dem Schloss-Symbol in der Adresszeile.</p>
 
-      <H>12. Deine Rechte</H>
+      <H>13. Deine Rechte</H>
       <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Wende dich dazu an die oben genannte Adresse.</p>
       <p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Für uns zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, <a href="https://www.lda.bayern.de" rel="noopener">lda.bayern.de</a>.</p>
 
-      <H>13. Änderungen</H>
+      <H>14. Änderungen</H>
       <p>Wir passen diese Erklärung an, wenn sich die Website oder die eingesetzten Dienste ändern. Es gilt die jeweils hier veröffentlichte Fassung.</p>
     </div></main>
   );
