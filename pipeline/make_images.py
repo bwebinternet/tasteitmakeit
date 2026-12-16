@@ -42,7 +42,11 @@ def generate(prompt):
     job = r.json()
     url = job.get("status_url") or f"{API}/requests/{job['request_id']}/status"
     for _ in range(90):  # höchstens ~6 Minuten
-        s = requests.get(url, headers=headers(), timeout=30).json()
+        try:
+            s = requests.get(url, headers=headers(), timeout=30).json()
+        except (requests.RequestException, ValueError):  # kurze Netzstörung: einfach weiter abfragen
+            time.sleep(5)
+            continue
         st = s.get("status")
         if st == "completed":
             return s["images"][0]["url"]

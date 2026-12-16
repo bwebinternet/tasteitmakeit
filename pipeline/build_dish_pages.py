@@ -48,6 +48,11 @@ Antworte nur mit JSON:
   "seo_title": "max 60 Zeichen", "meta_description": "max 155 Zeichen"}}"""
 
 
+GENERIC = re.compile(r"\b(gemüse rezept|vegetarisch\w*|vegan\w*|ohne fleisch|fleischlos\w*|gesund\w*|schnell\w*|einfach\w*|leicht\w*|"
+                     r"back rezepte|backen|kuchen rezept|essen|abendbrot|abendessen|mittagessen|rezeptideen|"
+                     r"low carb|kalorien|diät|kinder|resteverwertung|party|fingerfood|weihnacht|silvester)\b", re.I)
+
+
 def slug(s):
     s = unicodedata.normalize("NFKD", s.lower().replace("ß", "ss").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue"))
     return re.sub(r"[^a-z0-9]+", "-", s.encode("ascii", "ignore").decode()).strip("-")
@@ -106,7 +111,10 @@ def ask(client, model, prompt, max_tokens):
         raw = "".join(getattr(b, "text", "") for b in msg.content)
         if msg.stop_reason == "max_tokens":
             raise ValueError(f"Antwort abgeschnitten (max_tokens={max_tokens})")
-        return parse_json(raw)
+        out = parse_json(raw)
+        if isinstance(out, list):  # manchmal kommt das Objekt in eine Liste verpackt zurück
+            out = next((x for x in out if isinstance(x, dict)), {})
+        return out
     raise last or RuntimeError("kein Modell verfügbar")
 
 
@@ -119,6 +127,7 @@ def main():
     ap.add_argument("--new-only", action="store_true", help="Keywords überspringen, die es schon in data/pages*.json oder auf der Website gibt")
     ap.add_argument("--max-keywords", type=int, default=0, help="höchstens so viele Keywords (die mit den meisten Restaurants zuerst)")
     ap.add_argument("--min-restaurants-kw", type=int, default=3, help="Keyword nur, wenn es mindestens so viele Restaurant-Treffer hat")
+    ap.add_argument("--max-restaurants-kw", type=int, default=250, help="Keyword überspringen, wenn es mehr Treffer hat (zu allgemein)")
     ap.add_argument("--min-restaurants", type=int, default=1, help="Gericht erst ab so vielen Restaurants aufnehmen")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--workers", type=int, default=6, help="gleichzeitige KI-Anfragen")
@@ -145,6 +154,11 @@ def main():
             known |= {t["keyword"] for t in json.load(open(site_file))["topics"]}
         items = [(k, m) for k, m in items if k not in known]
     items = [(k, m) for k, m in items if len(m["restaurants"]) >= a.min_restaurants_kw]
+    # Zu allgemeine Keywords ergeben beliebige Sammelseiten (Lachs auf der Seite „ohne Fleisch“) -> überspringen
+    generic = [k for k, m in items if GENERIC.search(k) or len(m["restaurants"]) > a.max_restaurants_kw]
+    if generic:
+        print("zu allgemein, übersprungen:", ", ".join(generic))
+    items = [(k, m) for k, m in items if k not in generic]
     items.sort(key=lambda x: -len(x[1]["restaurants"]))
     if a.max_keywords:
         items = items[: a.max_keywords]
