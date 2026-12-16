@@ -7,8 +7,15 @@ import { SITE } from '../lib/data';
 
 export const metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: 'Taste it. Make it. – Speisekarten zum Nachkochen', template: '%s | Taste it. Make it.' },
-  description: 'Gerichte, die gerade auf Münchner Speisekarten stehen – mit eigenem Rezept zum Nachkochen und dem Restaurant, das sie serviert.',
+  title: { default: 'Rezepte von Münchner Speisekarten | Taste it. Make it.', template: '%s | Taste it. Make it.' },
+  description: 'Was Münchens Restaurants gerade kochen – mit eigenem Rezept zum Nachkochen. Such ein Gericht und finde die Wirtshäuser, die es servieren.',
+  openGraph: {
+    siteName: 'Taste it. Make it.', locale: 'de_DE', type: 'website',
+    title: 'Rezepte von Münchner Speisekarten',
+    description: 'Was Münchens Restaurants gerade kochen – mit eigenem Rezept zum Nachkochen.',
+    images: ['/img/muenchen/rosenkohl/d0.jpg'],
+  },
+  twitter: { card: 'summary_large_image' },
 };
 
 export default function RootLayout({ children }) {

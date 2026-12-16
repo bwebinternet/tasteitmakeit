@@ -13,11 +13,13 @@ export async function generateMetadata({ params }) {
   const t = getTopic(city, slug);
   if (!t) return {};
   const url = `/de/${city}/${slug}/`;
+  // Markenname nur anhängen, wenn der Titel dann noch in die Google-Anzeige passt (~60 Zeichen)
+  const title = t.seoTitle.length <= 38 ? t.seoTitle : { absolute: t.seoTitle };
   return {
-    title: t.seoTitle,
+    title,
     description: t.metaDescription,
     alternates: { canonical: url },
-    openGraph: { title: t.seoTitle, description: t.metaDescription, url, images: t.hero ? [t.hero.src] : [], locale: 'de_DE', type: 'article' },
+    openGraph: { title: t.seoTitle, description: t.metaDescription, url, images: t.hero ? [t.hero.src] : [], locale: 'de_DE', type: 'article', siteName: 'Taste it. Make it.' },
   };
 }
 
