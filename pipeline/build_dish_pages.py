@@ -152,6 +152,9 @@ def main():
         site_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "site.json")
         if os.path.exists(site_file):
             known |= {t["keyword"] for t in json.load(open(site_file))["topics"]}
+        blocked_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "blocked_keywords.json")
+        if os.path.exists(blocked_file):  # bewusst entfernte Themen nicht neu erzeugen
+            known |= set(json.load(open(blocked_file)))
         items = [(k, m) for k, m in items if k not in known]
     items = [(k, m) for k, m in items if len(m["restaurants"]) >= a.min_restaurants_kw]
     # Zu allgemeine Keywords ergeben beliebige Sammelseiten (Lachs auf der Seite „ohne Fleisch“) -> überspringen

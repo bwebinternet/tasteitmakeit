@@ -165,6 +165,9 @@ def main():
 
     site = json.load(open(SITE))
     have = {t["keyword"] for t in site["topics"]} | {t["slug"] for t in site["topics"]}
+    blocked_file = os.path.join(os.path.dirname(__file__), "data", "blocked_keywords.json")
+    if os.path.exists(blocked_file):  # bewusst entfernte Themen (Keyword oder Slug) nicht neu erzeugen
+        have |= set(json.load(open(blocked_file)))
     files = a.pages or sorted(glob.glob(os.path.join(os.path.dirname(__file__), "data", "pages*.json")))
     pages = {}
     for f in files:
@@ -186,6 +189,9 @@ def main():
             continue
         if not topic:
             print("keine Rezepte, übersprungen:", kw)
+            continue
+        if topic["slug"] in have and not a.force:
+            print("übersprungen (gesperrt oder vorhanden):", topic["slug"])
             continue
         if topic["slug"] in {t["slug"] for t in site["topics"]} and not a.force:
             print("übersprungen (Slug existiert):", topic["slug"])
