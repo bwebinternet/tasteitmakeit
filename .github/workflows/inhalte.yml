@@ -68,7 +68,7 @@ jobs:
         continue-on-error: true
         if: github.event_name == 'schedule' || inputs.neue_keywords
         run: |
-          python3 crawl_menus.py --max-minutes 30
+          python3 crawl_menus.py --max-minutes 30 --refresh-days 30 --refresh-max 80
           python3 detect_booking.py
           if [ -n "$GOOGLE_MAPS_API_KEY" ]; then python3 add_place_ids.py; fi
           if [ -n "$SERPAPI_KEY" ]; then python3 trends_keywords.py --seed rezepte --depth 2 --timeframe "today 1-m"; fi
@@ -82,6 +82,9 @@ jobs:
 
       - name: Fotos erzeugen (Higgsfield)
         run: if [ -n "$HF_API_KEY" ]; then python3 make_images.py --max 40; else echo "Kein Higgsfield-Schlüssel – Seiten erscheinen vorerst ohne Fotos."; fi
+
+      - name: Pinterest-Bilder erzeugen
+        run: python3 make_pins.py
 
       - name: Native-Ad-Schlagzeilen exportieren
         run: python3 export_native_ads.py
@@ -97,7 +100,7 @@ jobs:
         run: |
           git config user.name "tasteitmakeit-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data/site.json pipeline/data public/idx public/img
+          git add -A data/site.json pipeline/data public/idx public/img public/pins
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Neue Inhalte $(date +%Y-%m-%d)"
           git pull --rebase

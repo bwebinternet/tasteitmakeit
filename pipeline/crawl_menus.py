@@ -109,14 +109,15 @@ def find_menu(home_url):
     return {"status": "ok", "sources": sources, "text": "\n\n".join(texts)[:60000]}
 
 
-def process(el, outdir):
+def process(el, outdir, refresh=False):
     tags = el["tags"]
     url = tags.get("website") or tags.get("contact:website")
     if not url.startswith("http"):
         url = "https://" + url
     oid = f'{el["type"]}_{el["id"]}'
     path = os.path.join(outdir, oid + ".json")
-    if os.path.exists(path):
+    old = json.load(open(path)) if os.path.exists(path) else None
+    if old and not refresh:
         return oid, "cached"
     lat = el.get("lat") or el.get("center", {}).get("lat")
     lon = el.get("lon") or el.get("center", {}).get("lon")
@@ -130,8 +131,17 @@ def process(el, outdir):
     except Exception as e:
         rec.update({"status": "error", "error": str(e)[:200]})
     rec["crawled_at"] = time.strftime("%Y-%m-%d")
+    if old:
+        if rec.get("status") != "ok" and old.get("status") == "ok":
+            # Website gerade nicht erreichbar: alte Karte behalten, nur den Versuch vermerken
+            old["checked_at"] = rec["crawled_at"]
+            rec = old
+        else:
+            for k in ("place_id", "place_checked", "booking"):  # bereits ermittelte Angaben übernehmen
+                if old.get(k) is not None:
+                    rec[k] = old[k]
     json.dump(rec, open(path, "w"), ensure_ascii=False, separators=(",", ":"))
-    return oid, rec["status"]
+    return oid, rec["status"] + ("_refresh" if old else "")
 
 
 def main():
@@ -142,6 +152,8 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="0 = alle")
     ap.add_argument("--workers", type=int, default=16)
     ap.add_argument("--max-minutes", type=float, default=0, help="danach sauber aufhören (0 = ohne Grenze)")
+    ap.add_argument("--refresh-days", type=int, default=0, help="Karten neu lesen, die älter sind als so viele Tage (0 = nie)")
+    ap.add_argument("--refresh-max", type=int, default=80, help="höchstens so viele Karten pro Lauf neu lesen")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     els = [e for e in json.load(open(a.osm))["elements"] if e.get("tags", {}).get("name")]
@@ -151,13 +163,25 @@ def main():
     if a.limit:
         els = els[: a.limit]
     todo = [e for e in els if not os.path.exists(os.path.join(a.out, f'{e["type"]}_{e["id"]}.json'))]
-    print(f"{len(els)} Restaurants, davon {len(todo)} noch nicht gecrawlt …", flush=True)
+    stale = []
+    if a.refresh_days:
+        cutoff = time.strftime("%Y-%m-%d", time.localtime(time.time() - a.refresh_days * 86400))
+        for e in els:
+            f = os.path.join(a.out, f'{e["type"]}_{e["id"]}.json')
+            if os.path.exists(f):
+                m = json.load(open(f))
+                if max(m.get("crawled_at", ""), m.get("checked_at", "")) < cutoff:
+                    stale.append((max(m.get("crawled_at", ""), m.get("checked_at", "")), e))
+        stale = [e for _, e in sorted(stale, key=lambda x: x[0])[: a.refresh_max]]
+    refresh_ids = {id(e) for e in stale}
+    todo += stale
+    print(f"{len(els)} Restaurants, {len(todo) - len(stale)} neu, {len(stale)} werden neu gelesen …", flush=True)
     deadline = time.time() + a.max_minutes * 60 if a.max_minutes else None
 
     def job(e):
         if deadline and time.time() > deadline:
             return None, "skipped_time"
-        return process(e, a.out)
+        return process(e, a.out, refresh=id(e) in refresh_ids)
 
     stats = {}
     with ThreadPoolExecutor(a.workers) as ex:
