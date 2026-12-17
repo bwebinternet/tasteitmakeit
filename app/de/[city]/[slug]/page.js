@@ -32,7 +32,8 @@ function jsonLd(t) {
     '@graph': [
       {
         '@type': 'Recipe', name: t.base.title, ...(t.hero ? { image: [SITE.url + t.hero.src] } : {}), description: t.base.intro,
-        author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, datePublished: t.checkedAt,
+        author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, datePublished: t.checkedAt, dateModified: t.checkedAt,
+        publisher: { '@type': 'Organization', name: 'b.web.de Internet Solutions UG (haftungsbeschränkt)', url: SITE.url + '/de/ueber-uns/' },
         recipeYield: t.base.yield, prepTime: `PT${t.base.prep}M`, cookTime: `PT${t.base.cook}M`, totalTime: `PT${t.base.prep + t.base.cook}M`,
         recipeCategory: t.base.category, recipeCuisine: t.base.cuisine, keywords: t.variants.slice(0, 6).join(', '),
         recipeIngredient: t.base.ingredients,
@@ -49,6 +50,9 @@ function jsonLd(t) {
           },
         })),
       },
+      ...(t.faq?.length ? [{
+        '@type': 'FAQPage', mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+      }] : []),
       {
         '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Start', item: SITE.url + '/de/' },

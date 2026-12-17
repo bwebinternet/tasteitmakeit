@@ -16,6 +16,7 @@ export const metadata = {
     images: ['/img/muenchen/rosenkohl/d0.jpg'],
   },
   twitter: { card: 'summary_large_image' },
+  alternates: { types: { 'text/plain': '/llms.txt' } },
 };
 
 export default function RootLayout({ children }) {
