@@ -8,6 +8,10 @@ export default {
     // Sprachstruktur: deutsche Seiten liegen unter /de/. Alte Adressen dauerhaft umleiten,
     // die Startseite vorübergehend (302), bis es weitere Sprachen und eine Sprachauswahl gibt.
     const url = new URL(request.url);
+    // Eine Adresse für alles: https und ohne www (sonst doppelte Inhalte bei Google)
+    if (url.hostname !== 'localhost' && (url.hostname.startsWith('www.') || url.protocol === 'http:')) {
+      return Response.redirect(`https://${url.hostname.replace(/^www\./, '')}${url.pathname}${url.search}`, 301);
+    }
     if (pathname === '/' || pathname === '/index.html') return Response.redirect(`${url.origin}/de/${url.search}`, 302);
     const moved = pathname.match(/^\/(suche|ueber-uns|impressum|datenschutz)(\/.*)?$/);
     if (moved) return Response.redirect(`${url.origin}/de/${moved[1]}/${url.search}`, 301);
