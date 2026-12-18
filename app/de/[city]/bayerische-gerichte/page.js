@@ -43,6 +43,7 @@ export default function Bayern() {
         <h1>Bayerische Gerichte: Was auf Münchens Wirtshauskarten steht</h1>
         <p className="stand">Wir haben die Speisekarten von {w} Münchner Wirtshäusern gelesen und gezählt, welche Klassiker wie oft vorkommen. Spitzenreiter: {bay.mains[0].name} auf {bay.mains[0].n} Karten.</p>
         <div className="by">Taste it. Make it. Redaktion · Stand der Karten: {fmt(bay.updated)}</div>
+        <p className="note">Gut zu wissen: Das sind noch nicht alle Wirtshäuser und Restaurants in {bay.cityName}, sondern die, deren Speisekarte wir bisher online lesen konnten. Wir erfassen laufend weitere Karten und zählen jede Nacht neu – die Rangliste wird also ständig aktualisiert.</p>
       </div></section>
 
       <section className="sec" style={{ paddingTop: 0 }}><div className="w">
