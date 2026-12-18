@@ -161,6 +161,34 @@ def short(text, n=150):
     return out
 
 
+HANDLES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "instagram_handles.json")
+STOP = {"restaurant", "gasthof", "gasthaus", "wirtshaus", "cafe", "bar", "muenchen", "munich", "munchen", "official", "zum", "zur", "der", "die", "das", "und", "the", "www", "com"}
+
+
+def norm(x):
+    x = x.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    return re.sub(r"[^a-z0-9]+", " ", x)
+
+
+def plausible(handle, name, website):
+    """Profil gehört erkennbar zum Restaurant: ein Wortteil (ab 4 Zeichen) aus Name oder Domain steckt im Handle."""
+    h = norm(handle).replace(" ", "")
+    dom = re.sub(r"^https?://(www\.)?", "", website or "").split("/")[0].rsplit(".", 1)[0]
+    words = {w for w in (norm(name) + " " + norm(dom)).split() if len(w) >= 4 and w not in STOP}
+    return any(w in h for w in words)
+
+
+def mentions(t, limit=6):
+    known = json.load(open(HANDLES)) if os.path.exists(HANDLES) else {}
+    out = []
+    for dish in t["dishes"][:6]:
+        for r in dish["restaurants"]:
+            h = known.get(r.get("website") or "")
+            if h and plausible(h, r["name"], r.get("website")) and h not in out:
+                out.append(h)
+    return out[:limit]
+
+
 def caption(t):
     tags = ["#rezept", "#rezepte", "#münchen", "#kochen", "#nachkochen", "#foodmunich", "#münchenisst", "#tasteitmakeit"]
     kw = re.sub(r"[^a-zäöüß]", "", (t.get("keyword") or t["slug"]).lower().split()[0])
@@ -171,6 +199,8 @@ def caption(t):
     return (f"{t['title']}\n\n{t['standfirst']}\n\n"
             f"Im Karussell: Grundrezept und wo es das in {t.get('cityName', 'München')} gerade gibt. "
             "Ganzes Rezept mit allen Restaurants: Link in Bio.\n\n"
+            + (("Gesehen bei " + " ".join("@" + h for h in mentions(t)) + "\n\n") if mentions(t) else "")
+            +
             "Rezept mit KI-Unterstützung erstellt, Fotos sind Symbolbilder.\n\n" + " ".join(dict.fromkeys(tags)))
 
 
