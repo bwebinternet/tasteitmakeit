@@ -1,5 +1,5 @@
 // Einstiegspunkt des Workers: /api/* sind Server-Funktionen, alles andere sind statische Seiten.
-import { onRequestGet as place } from '../functions/api/place.js';
+import { onRequestGet as place, onRequestBatch as places } from '../functions/api/place.js';
 import { search, trending, sync, maybeSync } from './search.js';
 
 export default {
@@ -16,6 +16,7 @@ export default {
     const moved = pathname.match(/^\/(suche|ueber-uns|impressum|datenschutz)(\/.*)?$/);
     if (moved) return Response.redirect(`${url.origin}/de/${moved[1]}/${url.search}`, 301);
     if (pathname === '/api/place') return place({ request, env, waitUntil: p => ctx.waitUntil(p) });
+    if (pathname === '/api/places') return places({ request, env, waitUntil: p => ctx.waitUntil(p) });
     if (pathname === '/api/search') return search(request, env, ctx);
     if (pathname === '/api/trending') return trending(env);
     // nur lokal (wrangler dev --var DEV_SYNC:1): Abgleich von Hand auslösen

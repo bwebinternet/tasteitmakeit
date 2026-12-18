@@ -1,6 +1,7 @@
 'use client';
 import { bookingLink } from '../lib/links';
 import { useEffect, useMemo, useState } from 'react';
+import { loadPlace, loadPlaces, score, MAX_RATED } from '../lib/places';
 
 // Startpunkte, falls der Besucher seinen Standort nicht freigibt
 export const SPOTS = [
@@ -26,8 +27,7 @@ export function PlaceInfo({ placeId }) {
   const [p, setP] = useState(null);
   useEffect(() => {
     let alive = true;
-    fetch(`/api/place?id=${encodeURIComponent(placeId)}`)
-      .then(r => (r.ok ? r.json() : { error: true })).then(j => alive && setP(j)).catch(() => alive && setP({ error: true }));
+    loadPlace(placeId).then(j => alive && setP(j || { error: true }));
     return () => { alive = false; };
   }, [placeId]);
   if (!p) return <div className="gl">Bewertung und Öffnungszeiten werden geladen …</div>;
@@ -41,6 +41,43 @@ export function PlaceInfo({ placeId }) {
       {p.mapsUrl ? <> · <a href={p.mapsUrl} rel="noopener">In Google Maps öffnen</a></> : null}
       <small>Daten von Google</small>
     </div>
+  );
+}
+
+// Sortierung: Entfernung (Standard) oder Bewertung. Für die Bewertung werden die nächsten MAX_RATED Restaurants geladen.
+export function useSort(rows, idOf) {
+  const [mode, setMode] = useState('dist');
+  const [ratings, setRatings] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const pool = useMemo(() => rows.slice(0, MAX_RATED), [rows]);
+  useEffect(() => {
+    if (mode !== 'rating') return;
+    const ids = [...new Set(pool.map(idOf).filter(Boolean))];
+    if (!ids.length) return setRatings({});
+    let alive = true;
+    setBusy(true);
+    loadPlaces(ids).then(m => { if (alive) { setRatings(m); setBusy(false); } });
+    return () => { alive = false; };
+  }, [mode, pool]);
+  const sorted = useMemo(() => {
+    if (mode !== 'rating' || !ratings) return rows;
+    const s = x => score(ratings[idOf(x)]);
+    return [...pool].sort((a, b) => s(b) - s(a) || (a.dist ?? 0) - (b.dist ?? 0)).concat(rows.slice(MAX_RATED));
+  }, [mode, ratings, rows, pool]);
+  return { mode, setMode, sorted, busy, capped: rows.length > MAX_RATED };
+}
+
+export function SortSelect({ sort }) {
+  return (
+    <>
+      <label htmlFor="sort">Sortieren nach</label>
+      <select id="sort" value={sort.mode} onChange={e => sort.setMode(e.target.value)}>
+        <option value="dist">Entfernung</option>
+        <option value="rating">Bewertung (Google-Sterne)</option>
+      </select>
+      {sort.mode === 'rating' && <small>{sort.busy ? 'Bewertungen werden geladen …'
+        : `Sterne gewichtet nach Anzahl der Bewertungen${sort.capped ? ` · unter den ${MAX_RATED} nächsten Restaurants` : ''}`}</small>}
+    </>
   );
 }
 
@@ -72,6 +109,7 @@ export default function DishList({ dishes }) {
   }, [dishes, from]);
 
   useEffect(() => { setFrom(SPOTS[0]); }, []);
+  const sort = useSort(rows, x => x.r.placeId);
 
   const locate = () => {
     if (!navigator.geolocation) return setGeoMsg('Standort wird von deinem Browser nicht unterstützt.');
@@ -93,8 +131,9 @@ export default function DishList({ dishes }) {
         </select>
         <button type="button" onClick={locate}>Meinen Standort verwenden</button>
         {geoMsg && <small>{geoMsg}</small>}
+        <span className="sep" /><SortSelect sort={sort} />
       </div>
-      {rows.map(({ d, r, key, dist }) => {
+      {sort.sorted.map(({ d, r, key, dist }) => {
         const bl = bookingLink(r);
         return (
           <article className="dish" key={key}>

@@ -6,31 +6,47 @@
 const FIELDS = 'rating,userRatingCount,currentOpeningHours.openNow,shortFormattedAddress,googleMapsUri';
 const TTL = 6 * 60 * 60;
 
-export async function onRequestGet({ request, env, waitUntil }) {
-  const id = new URL(request.url).searchParams.get('id') || '';
-  if (!/^[A-Za-z0-9_-]{10,300}$/.test(id)) return json({ error: 'bad id' }, 400);
-  // Schlüssel muss unter Settings → "Runtime variables and secrets" als Secret stehen (nicht bei den Build-Variablen)
-  if (!env.GOOGLE_MAPS_API_KEY) return json({ error: 'not configured' }, 503);
-
+// Ein Restaurant laden (aus dem Cache oder live von Google); gibt ein Objekt zurück oder null
+export async function getPlace(id, env, waitUntil) {
   const cache = caches.default;
   const key = new Request(`https://cache.local/place/${id}`);
   const hit = await cache.match(key);
-  if (hit) return hit;
-
+  if (hit) return hit.json();
   const r = await fetch(`https://places.googleapis.com/v1/places/${id}?languageCode=de`, {
     headers: { 'X-Goog-Api-Key': env.GOOGLE_MAPS_API_KEY, 'X-Goog-FieldMask': FIELDS },
   });
-  if (!r.ok) return json({ error: 'upstream ' + r.status }, 502);
+  if (!r.ok) return null;
   const p = await r.json();
-  const res = json({
+  const data = {
     rating: p.rating ?? null,
     userRatingCount: p.userRatingCount ?? 0,
     openNow: p.currentOpeningHours?.openNow ?? null,
     address: p.shortFormattedAddress ?? null,
     mapsUrl: p.googleMapsUri ?? null,
-  }, 200, TTL);
-  waitUntil(cache.put(key, res.clone()));
-  return res;
+  };
+  waitUntil(cache.put(key, json(data, 200, TTL)));
+  return data;
+}
+
+const ok = id => /^[A-Za-z0-9_-]{10,300}$/.test(id);
+
+export async function onRequestGet({ request, env, waitUntil }) {
+  const id = new URL(request.url).searchParams.get('id') || '';
+  if (!ok(id)) return json({ error: 'bad id' }, 400);
+  // Schlüssel muss unter Settings → "Runtime variables and secrets" als Secret stehen (nicht bei den Build-Variablen)
+  if (!env.GOOGLE_MAPS_API_KEY) return json({ error: 'not configured' }, 503);
+  const data = await getPlace(id, env, waitUntil);
+  return data ? json(data, 200, TTL) : json({ error: 'upstream' }, 502);
+}
+
+// Sammelabfrage für die Sortierung nach Bewertung: /api/places?ids=a,b,c (höchstens 25 auf einmal)
+export async function onRequestBatch({ request, env, waitUntil }) {
+  const ids = [...new Set((new URL(request.url).searchParams.get('ids') || '').split(',').filter(ok))].slice(0, 25);
+  if (!ids.length) return json({ error: 'bad ids' }, 400);
+  if (!env.GOOGLE_MAPS_API_KEY) return json({ error: 'not configured' }, 503);
+  const out = {};
+  await Promise.all(ids.map(async id => { out[id] = await getPlace(id, env, waitUntil).catch(() => null); }));
+  return json(out, 200, 600);
 }
 
 function json(body, status = 200, maxAge = 60) {

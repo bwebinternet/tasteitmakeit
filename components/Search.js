@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
-import { SPOTS, km, PlaceInfo } from './DishList';
+import { SPOTS, km, PlaceInfo, useSort, SortSelect } from './DishList';
 import { bookingLink } from '../lib/links';
 
 const PAGE = 10; // Google-Daten nur für sichtbare Einträge laden (Kosten)
@@ -48,6 +48,8 @@ export default function Search({ topics }) {
   const rows = useMemo(() => (data?.results || [])
     .map(r => ({ ...r, dist: km(from[1], from[2], r.lat, r.lon) }))
     .sort((a, b) => a.dist - b.dist), [data, from]);
+
+  const sort = useSort(rows, r => r.placeId);
 
   // Gibt es zu dem Begriff schon eine Themenseite mit Rezept?
   const topic = useMemo(() => {
@@ -106,8 +108,9 @@ export default function Search({ topics }) {
             </select>
             <button type="button" onClick={locate}>Meinen Standort verwenden</button>
             {geoMsg && <small>{geoMsg}</small>}
+            <span className="sep" /><SortSelect sort={sort} />
           </div>
-          {rows.slice(0, shown).map(r => (
+          {sort.sorted.slice(0, shown).map(r => (
             <article className="res" key={r.id}>
               <div className="km">{r.dist.toFixed(1).replace('.', ',')} km</div>
               <h3>{r.name}</h3>
