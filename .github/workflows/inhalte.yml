@@ -85,7 +85,7 @@ jobs:
         run: if [ -n "$HF_API_KEY" ]; then python3 make_images.py --max 40; else echo "Kein Higgsfield-Schlüssel – Seiten erscheinen vorerst ohne Fotos."; fi
 
       - name: Pinterest-Bilder erzeugen
-        run: python3 make_pins.py && python3 make_carousel.py
+        run: python3 make_pins.py && python3 make_carousel.py && python3 plan_instagram.py
 
       - name: Native-Ad-Schlagzeilen exportieren
         run: python3 export_native_ads.py
