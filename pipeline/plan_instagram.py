@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SITE = "https://tasteitmakeit.com"
 PLAN = os.path.join(HERE, "data", "ig_schedule.json")
+DONE = os.path.join(HERE, "data", "ig_done.json")  # Tage, die schon (z. B. von Hand) gepostet wurden – keine Datei mehr
 DAYDIR = os.path.join(ROOT, "public", "ig", "day")
 AHEAD = 14
 
@@ -38,11 +39,12 @@ def main():
             plan[day] = queue.pop(0)
     json.dump(dict(sorted(plan.items())), open(PLAN, "w"), ensure_ascii=False, indent=1)
 
+    done = set(json.load(open(DONE))) if os.path.exists(DONE) else set()
     os.makedirs(DAYDIR, exist_ok=True)
     for f in os.listdir(DAYDIR):
         os.remove(os.path.join(DAYDIR, f))
     for day, slug in plan.items():
-        if day < (today - datetime.timedelta(days=1)).isoformat() or slug not in topics:
+        if day < today.isoformat() or day in done or slug not in topics:
             continue
         fs = slides(slug)
         if len(fs) < 2:
