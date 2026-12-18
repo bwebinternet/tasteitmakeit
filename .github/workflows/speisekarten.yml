@@ -53,14 +53,14 @@ jobs:
         run: if [ -n "$GOOGLE_MAPS_API_KEY" ]; then python3 add_place_ids.py | tail -5; fi
 
       - name: Suchindex bauen
-        run: python3 build_search_index.py
+        run: python3 build_search_index.py && python3 build_bavarian.py
 
       - name: Ergebnis speichern
         working-directory: .
         run: |
           git config user.name "tasteitmakeit-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A pipeline/data public/idx
+          git add -A pipeline/data public/idx data/bayern.json
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Speisekarten $(date +%Y-%m-%d): $(ls pipeline/data/menus | wc -l) Restaurants"
           git pull --rebase

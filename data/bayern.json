@@ -1,0 +1,710 @@
+{
+ "city": "muenchen",
+ "cityName": "München",
+ "updated": "2026-12-18",
+ "wirtshaeuser": 274,
+ "menus": 1604,
+ "mains": [
+  {
+   "name": "Schweinsbraten",
+   "n": 109,
+   "pct": 40,
+   "q": "Schweinsbraten",
+   "topic": null,
+   "desc": "Schulter oder Bauch mit Kruste, Dunkelbiersoße und Knödel – der Sonntagsbraten schlechthin.",
+   "examples": [
+    {
+     "name": "Althaching",
+     "website": "https://www.wirtshaus-althaching.de/",
+     "address": "Rathausplatz 1 82008 Unterhaching"
+    },
+    {
+     "name": "König Ludwig an der Messe",
+     "website": "https://www.koenig-ludwig-an-der-messe.de/",
+     "address": "Willy-Brandt-Platz 6 81829 München"
+    },
+    {
+     "name": "Wirtshaus am Hart",
+     "website": "https://wirtshaus-am-hart.de/",
+     "address": "Sudetendeutschestraße 40 80937"
+    }
+   ]
+  },
+  {
+   "name": "Käsespätzle",
+   "n": 90,
+   "pct": 33,
+   "q": "Käsespätzle",
+   "topic": "spaetzle",
+   "desc": "Spätzle mit würzigem Bergkäse überbacken, obendrauf Röstzwiebeln.",
+   "examples": [
+    {
+     "name": "Haxen Grill",
+     "website": "https://haxengrill.com/",
+     "address": "Sparkassenstraße 6 80331"
+    },
+    {
+     "name": "Alter Wirt Moosach",
+     "website": "https://www.alter-wirt-moosach.de/",
+     "address": "Dachauer Straße 274 80992 München"
+    },
+    {
+     "name": "Alter Wirt Thalkirchen",
+     "website": "https://www.alter-wirt-thalkirchen.de/",
+     "address": "Fraunbergstraße 8 81379 München"
+    }
+   ]
+  },
+  {
+   "name": "Kaiserschmarrn",
+   "n": 89,
+   "pct": 32,
+   "q": "Kaiserschmarrn",
+   "topic": null,
+   "desc": "Zerrupfter Pfannkuchen mit Puderzucker und Apfelmus oder Zwetschgenröster.",
+   "examples": [
+    {
+     "name": "Zur Festwiese",
+     "website": "https://www.zurfestwiese.de/",
+     "address": "Schwanthalerstraße 85 80336 München"
+    },
+    {
+     "name": "Gasthaus der Biermann",
+     "website": "https://www.gasthausbiermann.de/",
+     "address": "Riemer Straße 350 81829 München"
+    },
+    {
+     "name": "Schoberwirt",
+     "website": "https://www.schoberwirt.de/",
+     "address": "Ohlmüllerstraße 20 81541 München"
+    }
+   ]
+  },
+  {
+   "name": "Wiener Schnitzel",
+   "n": 87,
+   "pct": 32,
+   "q": "Wiener Schnitzel",
+   "topic": null,
+   "desc": "Dünn geklopft, in Butterschmalz gebacken; oft mit Kartoffelsalat oder Preiselbeeren.",
+   "examples": [
+    {
+     "name": "Freisinger Hof",
+     "website": "https://www.freisinger-hof.de/de/restaurant/",
+     "address": ""
+    },
+    {
+     "name": "Haxen Grill",
+     "website": "https://haxengrill.com/",
+     "address": "Sparkassenstraße 6 80331"
+    },
+    {
+     "name": "Wirtshaus im Braunauer Hof",
+     "website": "https://braunauer-hof.com/",
+     "address": "Frauenstraße 40 80469 München"
+    }
+   ]
+  },
+  {
+   "name": "Gulasch",
+   "n": 68,
+   "pct": 25,
+   "q": "Gulasch",
+   "topic": null,
+   "desc": "Rindergulasch mit viel Zwiebel und Paprika, im Wirtshaus meist mit Knödel oder Spätzle.",
+   "examples": [
+    {
+     "name": "Die Küche im Kraftwerk",
+     "website": "https://www.diekuecheimkraftwerk.de",
+     "address": "Drygalski-Allee 25 81477 München"
+    },
+    {
+     "name": "Metzgerwirt",
+     "website": "https://www.metzger-wirt.com/",
+     "address": "Nördliche Auffahrtsallee 69 80638 München"
+    },
+    {
+     "name": "Da Wirtshauser",
+     "website": "https://www.wirtshauser.de/",
+     "address": "Agnes-Bernauer-Straße 239 81241 München"
+    }
+   ]
+  },
+  {
+   "name": "Zwiebelrostbraten",
+   "n": 65,
+   "pct": 24,
+   "q": "Zwiebelrostbraten",
+   "topic": null,
+   "desc": "Rumpsteak mit Bratensoße und einem Berg knuspriger Röstzwiebeln.",
+   "examples": [
+    {
+     "name": "Augustiner Schützengarten",
+     "website": "https://augustiner-schuetzengarten.de/",
+     "address": "Zielstattstraße 6 81379 München"
+    },
+    {
+     "name": "Beim Sedlmayr",
+     "website": "https://www.kuffler.de/de/beim-sedlmayr/",
+     "address": "Westenriederstraße 14 80331 München"
+    },
+    {
+     "name": "Harlachinger Jagdschlössl",
+     "website": "https://www.harlachinger-jagdschloessl.de/",
+     "address": "Geiselgasteigstraße 153 81545 München"
+    }
+   ]
+  },
+  {
+   "name": "Apfelstrudel",
+   "n": 58,
+   "pct": 21,
+   "q": "Apfelstrudel",
+   "topic": null,
+   "desc": "Hauchdünner Teig, Äpfel, Rosinen, Zimt – warm mit Vanillesoße.",
+   "examples": [
+    {
+     "name": "Aubinger's Zwicklwirt",
+     "website": "https://aubingers-zwicklwirt-muenchen.de/",
+     "address": ""
+    },
+    {
+     "name": "Irmi",
+     "website": "https://irmi-muenchen.de/",
+     "address": "Goethestraße 4 80336 München"
+    },
+    {
+     "name": "Der Pschorr",
+     "website": "https://www.der-pschorr.de/",
+     "address": "Viktualienmarkt 15 80331 München"
+    }
+   ]
+  },
+  {
+   "name": "Obatzda",
+   "n": 54,
+   "pct": 20,
+   "q": "Obatzda",
+   "topic": null,
+   "desc": "Camembert mit Butter, Zwiebel und Paprika angemacht – zur Brezn.",
+   "examples": [
+    {
+     "name": "Zum Riederstein",
+     "website": "https://www.zumriederstein.de/",
+     "address": ""
+    },
+    {
+     "name": "Wirtshaus Eder",
+     "website": "https://www.ederwirt.de/",
+     "address": "80339"
+    },
+    {
+     "name": "Zum Dürnbräu",
+     "website": "https://www.zumduernbraeu.de/",
+     "address": "Dürnbräugasse 2 80331 München"
+    }
+   ]
+  },
+  {
+   "name": "Backhendl",
+   "n": 52,
+   "pct": 19,
+   "q": "Hendl",
+   "topic": null,
+   "desc": "Brathendl vom Grill oder paniertes Backhendl, gern mit Kartoffelsalat.",
+   "examples": [
+    {
+     "name": "Burg Pappenheim",
+     "website": "https://www.gaststaette-pappenheim.de/",
+     "address": "Baaderstraße 46 München"
+    },
+    {
+     "name": "Alter Wirt Moosach",
+     "website": "https://www.alter-wirt-moosach.de/",
+     "address": "Dachauer Straße 274 80992 München"
+    },
+    {
+     "name": "Neuwirt",
+     "website": "https://gasthof-neuwirt.org/",
+     "address": "Bürgerplatz 10 85748 Garching bei München"
+    }
+   ]
+  },
+  {
+   "name": "Wurstsalat",
+   "n": 52,
+   "pct": 19,
+   "q": "Wurstsalat",
+   "topic": null,
+   "desc": "Regensburger in Streifen mit Zwiebel und Essig-Öl, „schweizer“ mit Käse.",
+   "examples": [
+    {
+     "name": "Tannengarten",
+     "website": "https://www.tannengarten-sendling.de/kontakt/",
+     "address": "Pfeuferstraße 32 81373 München"
+    },
+    {
+     "name": "Burg Pappenheim",
+     "website": "https://www.gaststaette-pappenheim.de/",
+     "address": "Baaderstraße 46 München"
+    },
+    {
+     "name": "Zur Mühle",
+     "website": "https://hotel-muehle.de/restaurant/",
+     "address": "Kirchplatz 3 85737 Ismaning"
+    }
+   ]
+  },
+  {
+   "name": "Weißwürste",
+   "n": 50,
+   "pct": 18,
+   "q": "Weißwurst",
+   "topic": null,
+   "desc": "Mit süßem Senf und Brezn, traditionell vor dem Mittagsläuten.",
+   "examples": [
+    {
+     "name": "Alter Wirt",
+     "website": "https://alterwirt-muenchen.de/",
+     "address": "Aribonenstraße 6 81669 München"
+    },
+    {
+     "name": "Echardinger Einkehr",
+     "website": "https://echardinger-einkehr.de/",
+     "address": "Bad-Kreuther-Straße 8 81671 München"
+    },
+    {
+     "name": "Allee Stüberl Dalmacija",
+     "website": "http://www.allee-stueberl.de",
+     "address": "Pappelallee 22 80995"
+    }
+   ]
+  },
+  {
+   "name": "Fleischpflanzerl",
+   "n": 49,
+   "pct": 18,
+   "q": "Fleischpflanzerl",
+   "topic": "hackfleisch",
+   "desc": "Münchens Frikadelle, mit eingeweichter Semmel und Majoran.",
+   "examples": [
+    {
+     "name": "König Ludwig an der Messe",
+     "website": "https://www.koenig-ludwig-an-der-messe.de/",
+     "address": "Willy-Brandt-Platz 6 81829 München"
+    },
+    {
+     "name": "Elsa",
+     "website": "https://restaurant-elsa.de/",
+     "address": "Bräuhausstraße 8 80331 München"
+    },
+    {
+     "name": "Echardinger Einkehr",
+     "website": "https://echardinger-einkehr.de/",
+     "address": "Bad-Kreuther-Straße 8 81671 München"
+    }
+   ]
+  },
+  {
+   "name": "Leberkäs",
+   "n": 40,
+   "pct": 15,
+   "q": "Leberkäse",
+   "topic": null,
+   "desc": "Frisch aus dem Ofen, mit Spiegelei, Kartoffelsalat oder in der Semmel.",
+   "examples": [
+    {
+     "name": "Harlachinger Gartenstadt",
+     "website": "https://www.harlachinger-gartenstadt.de/",
+     "address": "Naupliastraße 2 81547 München"
+    },
+    {
+     "name": "Rechthaler Hof",
+     "website": "https://rechthaler-hof.de/",
+     "address": "Arnulfstraße 10 80335 München"
+    },
+    {
+     "name": "Kastaniengarten",
+     "website": "https://www.blw-muenchen-west.de/paechter.html",
+     "address": "Westendstraße 230 80686 München"
+    }
+   ]
+  },
+  {
+   "name": "Schweinshaxe",
+   "n": 39,
+   "pct": 14,
+   "q": "Schweinshaxe",
+   "topic": null,
+   "desc": "Langsam gebraten, mit krachender Schwarte, dazu Knödel und Kraut.",
+   "examples": [
+    {
+     "name": "Paulaner am Nockherberg",
+     "website": "https://paulaner-nockherberg.com/",
+     "address": ""
+    },
+    {
+     "name": "Atzinger",
+     "website": "https://atzinger-restaurant.de/",
+     "address": "Schellingstraße 9 80799 München"
+    },
+    {
+     "name": "Zum Riederstein",
+     "website": "https://www.zumriederstein.de/",
+     "address": ""
+    }
+   ]
+  },
+  {
+   "name": "Tafelspitz",
+   "n": 34,
+   "pct": 12,
+   "q": "Tafelspitz",
+   "topic": null,
+   "desc": "Gekochtes Rindfleisch mit Meerrettich, Bouillon und Bratkartoffeln.",
+   "examples": [
+    {
+     "name": "Zur Festwiese",
+     "website": "https://www.zurfestwiese.de/",
+     "address": "Schwanthalerstraße 85 80336 München"
+    },
+    {
+     "name": "Bavaria Soul",
+     "website": "https://www.bavaria-soul.de/",
+     "address": "Nymphenburger Straße 117 80636 München"
+    },
+    {
+     "name": "Das Wirtshaus (Michaeligarten)",
+     "website": "https://www.michaeligarten.de/",
+     "address": "Feichtstraße 10 81735 München"
+    }
+   ]
+  },
+  {
+   "name": "Rostbratwürste",
+   "n": 31,
+   "pct": 11,
+   "q": "Nürnberger",
+   "topic": null,
+   "desc": "Kleine Nürnberger vom Grill, auf Sauerkraut.",
+   "examples": [
+    {
+     "name": "Spatenhaus an der Oper",
+     "website": "https://www.kuffler.de/de/spatenhaus/",
+     "address": "Residenzstraße 12 80333"
+    },
+    {
+     "name": "Haidhauser Augustiner",
+     "website": "https://haidhauser-augustiner.de/",
+     "address": "Wörthstraße 34 81667 München"
+    },
+    {
+     "name": "Bratwurstherzl",
+     "website": "https://www.bratwurstherzl.de",
+     "address": "Dreifaltigkeitsplatz 1 80331 München"
+    }
+   ]
+  },
+  {
+   "name": "Radi",
+   "n": 25,
+   "pct": 9,
+   "q": "Radi",
+   "topic": null,
+   "desc": "Spiralig geschnittener Rettich mit Salz – Biergartenbrotzeit.",
+   "examples": [
+    {
+     "name": "Paulaner am Nockherberg",
+     "website": "https://paulaner-nockherberg.com/",
+     "address": ""
+    },
+    {
+     "name": "Marie-Therese Gasthaus",
+     "website": "https://www.marie-therese.restaurant",
+     "address": "Pettenkoferstraße 48 München"
+    },
+    {
+     "name": "Beim Sedlmayr",
+     "website": "https://www.kuffler.de/de/beim-sedlmayr/",
+     "address": "Westenriederstraße 14 80331 München"
+    }
+   ]
+  },
+  {
+   "name": "Rinderrouladen",
+   "n": 21,
+   "pct": 8,
+   "q": "Rouladen",
+   "topic": null,
+   "desc": "Mit Speck, Gurke, Senf und Zwiebel gefüllt und lange geschmort.",
+   "examples": [
+    {
+     "name": "Alter Wirt",
+     "website": "https://www.alterwirtkrailling.de/",
+     "address": "Margaretenstraße 31 82152 Krailling"
+    },
+    {
+     "name": "Elsa",
+     "website": "https://restaurant-elsa.de/",
+     "address": "Bräuhausstraße 8 80331 München"
+    },
+    {
+     "name": "Zum Alten Kreuz",
+     "website": "https://zumaltenkreuz.eatbu.com",
+     "address": "Falkenstraße 23 81541 München"
+    }
+   ]
+  },
+  {
+   "name": "Leberknödelsuppe",
+   "n": 17,
+   "pct": 6,
+   "q": "Leberknödel",
+   "topic": null,
+   "desc": "Kräftige Rinderbrühe mit einem großen Leberknödel.",
+   "examples": [
+    {
+     "name": "Wirtshaus Lorber",
+     "website": "https://www.wirtshaus-lorber.de",
+     "address": ""
+    },
+    {
+     "name": "Zum Brünnstein",
+     "website": "https://zum-bruennstein.de/",
+     "address": "Elsässer Straße 36 81667 München"
+    },
+    {
+     "name": "Hofbräu am Oberwiesenfeld",
+     "website": "https://www.oberwiesenfeld.de/",
+     "address": "Hildeboldstraße 23 80797 München"
+    }
+   ]
+  },
+  {
+   "name": "Saibling",
+   "n": 17,
+   "pct": 6,
+   "q": "Saibling",
+   "topic": null,
+   "desc": "Fisch aus bayerischen Seen, meist im Ganzen oder als Filet gebraten.",
+   "examples": [
+    {
+     "name": "Eschengarten",
+     "website": "https://www.eschengarten.com/",
+     "address": "Ebereschenstraße 17 80935 München"
+    },
+    {
+     "name": "Zum Franziskaner",
+     "website": "https://zum-franziskaner.de/de/",
+     "address": "Residenzstraße 9 80333 München"
+    },
+    {
+     "name": "Burg Pappenheim",
+     "website": "https://www.gaststaette-pappenheim.de/",
+     "address": "Baaderstraße 46 München"
+    }
+   ]
+  },
+  {
+   "name": "Ochsenbackerl",
+   "n": 15,
+   "pct": 5,
+   "q": "Ochsenbacke",
+   "topic": null,
+   "desc": "Stundenlang geschmorte Backe in Rotweinsoße, butterzart.",
+   "examples": [
+    {
+     "name": "Zur Festwiese",
+     "website": "https://www.zurfestwiese.de/",
+     "address": "Schwanthalerstraße 85 80336 München"
+    },
+    {
+     "name": "Beim Sedlmayr",
+     "website": "https://www.kuffler.de/de/beim-sedlmayr/",
+     "address": "Westenriederstraße 14 80331 München"
+    },
+    {
+     "name": "Haxnbauer",
+     "website": "https://www.kuffler.de/de/haxnbauer/",
+     "address": "Tal 38 80331 München"
+    }
+   ]
+  },
+  {
+   "name": "Schupfnudeln",
+   "n": 10,
+   "pct": 4,
+   "q": "Schupfnudeln",
+   "topic": null,
+   "desc": "Fingernudeln aus Kartoffelteig, mit Sauerkraut und Speck geschwenkt.",
+   "examples": [
+    {
+     "name": "Fesch",
+     "website": "https://wirtshaus-fesch.de",
+     "address": "Müllerstraße 30 80469 München"
+    },
+    {
+     "name": "Stragula Realwirtschaft",
+     "website": "https://www.stragula.de",
+     "address": "Bergmannstraße 66 80339 München"
+    },
+    {
+     "name": "Königlicher Hirschgarten",
+     "website": "https://hirschgarten.de/",
+     "address": "Hirschgartenallee 1 80639 München"
+    }
+   ]
+  },
+  {
+   "name": "Krautwickerl",
+   "n": 6,
+   "pct": 2,
+   "q": "Krautwickerl",
+   "topic": null,
+   "desc": "Weißkohlblätter mit Hackfleisch gefüllt und geschmort.",
+   "examples": [
+    {
+     "name": "Dalma und August",
+     "website": "https://www.dalma-august.de/",
+     "address": ""
+    },
+    {
+     "name": "Echardinger Einkehr",
+     "website": "https://echardinger-einkehr.de/",
+     "address": "Bad-Kreuther-Straße 8 81671 München"
+    },
+    {
+     "name": "Perlacher Hof",
+     "website": "https://www.perlacherhof.de/",
+     "address": ""
+    }
+   ]
+  },
+  {
+   "name": "Dampfnudeln",
+   "n": 5,
+   "pct": 2,
+   "q": "Dampfnudeln",
+   "topic": null,
+   "desc": "Hefeklöße mit Karamellkruste und Vanillesoße.",
+   "examples": [
+    {
+     "name": "Elsa",
+     "website": "https://restaurant-elsa.de/",
+     "address": "Bräuhausstraße 8 80331 München"
+    },
+    {
+     "name": "Der Hufnagel",
+     "website": "https://www.der-hufnagel.de/",
+     "address": "Ottobrunner Straße 135 81737 München"
+    },
+    {
+     "name": "Königlicher Hirschgarten",
+     "website": "https://hirschgarten.de/",
+     "address": "Hirschgartenallee 1 80639 München"
+    }
+   ]
+  },
+  {
+   "name": "Germknödel",
+   "n": 5,
+   "pct": 2,
+   "q": "Germknödel",
+   "topic": null,
+   "desc": "Hefeknödel mit Powidl, Mohn und zerlassener Butter.",
+   "examples": [
+    {
+     "name": "Lindengarten",
+     "website": "https://www.lindengarten.eu",
+     "address": "Solalindenstraße 50 81825 München"
+    },
+    {
+     "name": "Schoberwirt",
+     "website": "https://www.schoberwirt.de/",
+     "address": "Ohlmüllerstraße 20 81541 München"
+    },
+    {
+     "name": "Wirtshaus Lorber",
+     "website": "https://www.wirtshaus-lorber.de",
+     "address": ""
+    }
+   ]
+  },
+  {
+   "name": "Saures Lüngerl",
+   "n": 5,
+   "pct": 2,
+   "q": "Lüngerl",
+   "topic": null,
+   "desc": "Innereien-Klassiker in säuerlicher Rahmsoße mit Semmelknödel.",
+   "examples": [
+    {
+     "name": "Hohenwart",
+     "website": "https://wirtshaus-hohenwart.de/",
+     "address": "Gietlstraße 15 81541 München"
+    },
+    {
+     "name": "Wirtshaus im Braunauer Hof",
+     "website": "https://braunauer-hof.com/",
+     "address": "Frauenstraße 40 80469 München"
+    },
+    {
+     "name": "Der Spöckmeier",
+     "website": "https://der-spoeckmeier.de/",
+     "address": "Rosenstraße 9 80331 München"
+    }
+   ]
+  }
+ ],
+ "sides": [
+  {
+   "name": "Knödel (alle)",
+   "n": 121,
+   "pct": 44,
+   "q": "Knödel",
+   "topic": null
+  },
+  {
+   "name": "Bratkartoffeln & Reiberdatschi",
+   "n": 96,
+   "pct": 35,
+   "q": "Bratkartoffeln",
+   "topic": null
+  },
+  {
+   "name": "Blaukraut",
+   "n": 74,
+   "pct": 27,
+   "q": "Blaukraut",
+   "topic": "rotkohl"
+  },
+  {
+   "name": "Kartoffelsalat",
+   "n": 70,
+   "pct": 26,
+   "q": "Kartoffelsalat",
+   "topic": null
+  },
+  {
+   "name": "Brezn",
+   "n": 67,
+   "pct": 24,
+   "q": "Brezn",
+   "topic": null
+  },
+  {
+   "name": "Sauerkraut",
+   "n": 57,
+   "pct": 21,
+   "q": "Sauerkraut",
+   "topic": null
+  },
+  {
+   "name": "Semmelknödel",
+   "n": 50,
+   "pct": 18,
+   "q": "Semmelknödel",
+   "topic": null
+  }
+ ]
+}

@@ -31,6 +31,12 @@ export default async function City({ params }) {
         <h1>Alle Gerichte aus {name}</h1>
         <p className="stand">Was {name}s Küchen gerade kochen – jedes Thema mit Grundrezept, Varianten von den Karten und den Restaurants, die sie servieren.</p>
       </div></section>
+      <section className="sec" style={{ paddingTop: 0, paddingBottom: 28 }}><div className="w">
+        <a className="feat" href={`/de/${city}/bayerische-gerichte/`}>
+          <span className="kick">Ausgezählt</span>
+          <strong>Bayerische Gerichte: Was auf {name}s Wirtshauskarten steht →</strong>
+        </a>
+      </div></section>
       <section className="sec" style={{ paddingTop: 0 }}><div className="w">
         <div className="tiles">
           {list.map(t => (

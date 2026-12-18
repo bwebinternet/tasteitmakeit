@@ -75,6 +75,7 @@ jobs:
           python3 fetch_search_terms.py || true
           python3 match_keywords.py
           python3 build_search_index.py
+          python3 build_bavarian.py
           python3 build_dish_pages.py --new-only --max-keywords "$MAX_KW" --max-hits 25 --out "data/pages_$(date +%Y%m%d).json"
 
       - name: Themenseiten erzeugen
@@ -100,7 +101,7 @@ jobs:
         run: |
           git config user.name "tasteitmakeit-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data/site.json pipeline/data public/idx public/img public/pins
+          git add -A data/site.json data/bayern.json pipeline/data public/idx public/img public/pins
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Neue Inhalte $(date +%Y-%m-%d)"
           git pull --rebase
