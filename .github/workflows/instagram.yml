@@ -1,0 +1,48 @@
+name: Instagram posten
+
+on:
+  schedule:
+    - cron: "23 16 * * *"   # täglich 17:23 Uhr (Winterzeit) bzw. 18:23 Uhr (Sommerzeit)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Nur anzeigen, nichts posten"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Token verlängern (wenn GH_PAT hinterlegt)
+        if: ${{ env.IG_ACCESS_TOKEN != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "Kein GH_PAT – Token wird nicht automatisch verlängert."; exit 0; fi
+          NEW=$(python3 pipeline/refresh_ig_token.py) && gh secret set IG_ACCESS_TOKEN --body "$NEW" && echo "IG_ACCESS_TOKEN=$NEW" >> "$GITHUB_ENV"
+      - name: Karussell posten
+        if: ${{ env.IG_ACCESS_TOKEN != '' }}
+        run: python3 pipeline/post_instagram.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+      - name: Protokoll speichern
+        run: |
+          git config user.name "tasteitmakeit-bot"
+          git config user.email "bot@tasteitmakeit.com"
+          git add pipeline/data/ig_posted.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Instagram: gepostet" && git pull --rebase && git push)
