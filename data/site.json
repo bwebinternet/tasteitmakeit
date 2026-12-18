@@ -15975,8 +15975,8 @@
    "kicker": "Gemüse · Saison Oktober bis Februar",
    "title": "Mehr als Beilage: Rotkohl auf Münchner Tellern",
    "seoTitle": "Rotkohl selber machen: Grundrezept und 7 Münchner Varianten",
-   "metaDescription": "Rotkohl nach Grundrezept selbst kochen: so gelingt die Beilage zu Ente und Schweinebraten, dazu sieben Varianten von Münchner Speisekarten.",
-   "standfirst": "Rotkohl, in Bayern meist Blaukraut genannt, gehört im Winter zu Ente, Braten und Gulasch. Unser Grundrezept mit Apfel und Rotwein bildet die Basis für alle sieben Gerichte, die gerade auf Münchner Karten stehen.",
+   "metaDescription": "Rotkohl nach Grundrezept selbst kochen: so gelingt die Beilage zu Ente und Schweinebraten, dazu sechs Varianten von Münchner Speisekarten.",
+   "standfirst": "Rotkohl, in Bayern meist Blaukraut genannt, gehört im Winter zu Ente, Braten und Gulasch. Unser Grundrezept mit Apfel und Rotwein bildet die Basis für alle sechs Gerichte, die gerade auf Münchner Karten stehen.",
    "checkedAt": "2026-12-15",
    "hero": {
     "src": "/img/muenchen/rotkohl/d0.jpg",
@@ -16071,8 +16071,8 @@
      "text": "Warum Essig schon vor dem Schmoren in den Topf gehört und was sonst beim Blaukraut schiefgeht."
     },
     {
-     "headline": "Sieben Gerichte, ein Rotkohl: Was Münchner Küchen daraus machen",
-     "text": "Von Ente bis Sommerrolle: Ein Grundrezept und sieben Teller von Münchner Speisekarten."
+     "headline": "Sechs Gerichte, ein Rotkohl: Was Münchner Küchen daraus machen",
+     "text": "Von Ente bis Pulled Pork: Ein Grundrezept und sechs Teller von Münchner Speisekarten."
     },
     {
      "headline": "Blaukraut wie im Münchner Wirtshaus: Das Grundrezept",
@@ -16566,100 +16566,6 @@
        "Die Schwarte wird knuspriger, wenn sie vor dem Garen trocken ist. Tupfe sie mit Küchenpapier ab und lass den Braten vorher unabgedeckt 1 Stunde im Kühlschrank stehen.",
        "Reste vom Braten schmecken kalt auf Brot mit Senf oder als Gulasch am nächsten Tag. Übrig gebliebene Knödel schneidest du in Scheiben und brätst sie in Butter goldbraun an.",
        "Kartoffelknödel gelingen mit mehligkochenden Kartoffeln am besten. Festkochende Sorten machen den Teig zu feucht und zäh."
-      ]
-     }
-    },
-    {
-     "slug": "frische-sommerrollen",
-     "title": "Frische Sommerrollen",
-     "image": "/img/muenchen/rotkohl/d5.jpg",
-     "restaurants": [
-      {
-       "name": "Levi Asian Fusion Kitchen",
-       "address": "Amalienstraße 53 80799",
-       "lat": 48.1494018,
-       "lon": 11.5777012,
-       "placeId": "ChIJ_2cd7F11nkcRR6FzMGEYseI",
-       "website": "https://www.levilevi.de/",
-       "menuUrl": "https://www.levilevi.de/menu",
-       "menuName": "Frische Sommerrollen",
-       "role": "hauptgericht",
-       "price": null,
-       "seenAt": "2026-12-15",
-       "weekly": false,
-       "booking": {}
-      }
-     ],
-     "recipe": {
-      "intro": "Knackiges Gemüse, zarte Reisnudeln und frische Kräuter in durchsichtigem Reispapier: Diese Sommerrollen sind leicht und eignen sich gut zum Vorbereiten. Das Besondere ist ein säuerlich-süß marinierter Rotkohl, der Farbe und Biss in die Rollen bringt. Das Rezept ist von ähnlichen Gerichten auf Münchner Speisekarten inspiriert, aber eine eigene Zubereitung und kein Originalrezept eines Restaurants.",
-      "prep_minutes": 40,
-      "cook_minutes": 10,
-      "difficulty": "mittel",
-      "ingredients": [
-       {
-        "group": "Marinierter Rotkohl (Herzstück)",
-        "items": [
-         "300 g Rotkohl (etwa ein kleiner Viertelkopf, fest und schwer)",
-         "½ TL feines Salz",
-         "2 EL Reisessig (ersatzweise milder Apfelessig)",
-         "1 EL frisch gepresster Limettensaft",
-         "1 TL Zucker oder Agavendicksaft",
-         "1 TL geröstetes Sesamöl",
-         "1 kleine rote Chilischote, sehr fein gehackt (optional)",
-         "1 TL helle Sesamsamen"
-        ]
-       },
-       {
-        "group": "Sommerrollen",
-        "items": [
-         "12 Reispapierblätter (Ø 22 cm)",
-         "100 g dünne Reisnudeln (Vermicelli)",
-         "2 Karotten",
-         "½ Salatgurke",
-         "1 rote Paprika",
-         "1 reife Mango oder 1 Avocado (optional)",
-         "1 kleiner Kopf Salat (z. B. Romana oder Eisberg), einige Blätter",
-         "1 Bund Minze",
-         "1 Bund Koriander oder Thai-Basilikum",
-         "200 g gebratener Tofu, Garnelen oder Hähnchenstreifen (optional)"
-        ]
-       },
-       {
-        "group": "Erdnuss-Dip",
-        "items": [
-         "3 EL Erdnussmus (ohne Zucker)",
-         "2 EL Sojasauce",
-         "1 EL Limettensaft",
-         "1 EL Honig oder Agavendicksaft",
-         "1 TL Sambal Oelek",
-         "1 kleine Knoblauchzehe, fein gerieben",
-         "4–5 EL warmes Wasser"
-        ]
-       }
-      ],
-      "steps": [
-       "Rotkohl vorbereiten: Die äußeren, welken Blätter entfernen und den Kohl waschen. Den Viertelkopf mit dem Messer keilförmig vom harten Strunk befreien. Der Strunk ist holzig und würde die Rollen später durchstoßen.",
-       "Rotkohl sehr fein schneiden: Die Kohlviertel mit der Schnittfläche auf das Brett legen und mit einem scharfen Messer oder dem Gemüsehobel in etwa 1–2 mm dünne Streifen schneiden. Die Streifen anschließend einmal quer halbieren, damit sie sich später gut in die Rollen legen lassen und nicht herausstehen. Das Schneiden ist der wichtigste Schritt, denn grob geschnittener Rotkohl ist zäh und reißt das Reispapier.",
-       "Salzen und kneten: Den Kohl in eine große Schüssel geben, mit ½ TL Salz bestreuen und etwa 2 Minuten mit den Händen kräftig durchkneten, bis er merklich weicher wird und Saft zieht. Wer Verfärbungen an den Händen vermeiden möchte, nimmt dünne Einmalhandschuhe.",
-       "Marinade zugeben: Reisessig, Limettensaft, Zucker, Sesamöl und optional die Chili zum Kohl geben und alles gut vermengen. Die Säure macht den Rotkohl leuchtend pink-violett. Ohne Säure würde die Farbe eher bläulich-grau wirken.",
-       "Ziehen lassen: Den Rotkohl abgedeckt mindestens 20 Minuten, besser 30 Minuten, bei Raumtemperatur durchziehen lassen. Zwischendurch einmal durchmischen. Dann abschmecken: Er sollte leicht säuerlich, eine Spur süß und mild salzig sein. Bei Bedarf mit einer Prise Zucker oder ein paar Tropfen Limettensaft nachjustieren.",
-       "Rotkohl abtropfen: Kurz vor dem Rollen den Kohl in ein Sieb geben und mit den Händen gut ausdrücken. Das ist wichtig, denn zu viel Flüssigkeit weicht das Reispapier auf und färbt die Rollen rosa. Zum Schluss die Sesamsamen untermischen.",
-       "Nudeln und Gemüse vorbereiten: Die Reisnudeln nach Packungsangabe in heißem Wasser ziehen lassen oder 2–3 Minuten kochen, kalt abschrecken, gut abtropfen und mit der Schere ein paar Mal kürzen. Karotten, Gurke (ohne Kerne), Paprika und Mango in feine, etwa 8 cm lange Streifen schneiden. Salatblätter waschen und trocken schütteln, Kräuter zupfen. Tofu, Garnelen oder Hähnchen bei Bedarf kurz anbraten und abkühlen lassen.",
-       "Dip anrühren: Erdnussmus, Sojasauce, Limettensaft, Honig, Sambal Oelek und Knoblauch verrühren. So viel warmes Wasser einrühren, bis eine cremige, gut löffelbare Sauce entsteht. Abschmecken und bei Bedarf mit Limette oder Sambal anpassen.",
-       "Arbeitsplatz einrichten: Eine große, flache Schale oder einen Teller mit lauwarmem Wasser füllen und ein feuchtes Küchentuch oder Brett als Arbeitsfläche bereitlegen. Alle Zutaten in Reichweite anordnen.",
-       "Reispapier einweichen: Ein Blatt etwa 5–10 Sekunden ins Wasser tauchen, bis es gerade beginnt, weich zu werden. Es wird beim Befüllen von selbst vollständig geschmeidig. Auf die Arbeitsfläche legen.",
-       "Füllen: Im unteren Drittel zuerst ein Salatblatt auflegen, darauf etwas Nudeln, eine kleine Handvoll Rotkohl, Karotte, Gurke, Paprika, optional Mango und Protein sowie einige Kräuter verteilen. Nicht zu viel füllen, sonst reißt das Papier.",
-       "Rollen: Den unteren Rand über die Füllung klappen, die Seiten einschlagen und die Rolle straff, aber nicht zu fest aufrollen. Wer möchte, legt vor dem Einrollen einen Streifen Rotkohl und etwas Kraut an die Außenseite, damit die Farbe durch das Reispapier schimmert. Die fertigen Rollen nebeneinander (nicht übereinander) auf einen Teller legen und mit einem feuchten Tuch abdecken.",
-       "Servieren: Die Rollen schräg halbieren und mit dem Erdnuss-Dip sowie Limettenspalten servieren."
-      ],
-      "tips": [
-       "Rotkohl-Auswahl: Ein fester, schwerer Kopf mit glänzenden, intakten Blättern ist ideal. Er schmeckt roh mild-würzig und bleibt knackig.",
-       "Schnitt-Check: Die Rotkohlstreifen sollten so fein sein, dass sie sich leicht biegen lassen. Mit einem Gemüsehobel gelingt das besonders gleichmäßig. Dabei auf die Finger achten.",
-       "Die Marinade lässt sich variieren: Mit Orangensaft statt Zucker wird sie fruchtiger, mit einer Messerspitze geriebenem Ingwer oder etwas Sojasauce würziger.",
-       "Schnelle Pickle-Variante: 100 ml Wasser mit 3 EL Reisessig, 1 EL Zucker und ½ TL Salz kurz aufkochen, über den Rotkohl gießen und 30 Minuten ziehen lassen. Dann abgießen und ausdrücken. Der Kohl wird dadurch etwas weicher und milder.",
-       "Rotkohl kann bis zu 2 Tage im Voraus mariniert werden. Im Kühlschrank in einem Glas aufbewahren und erst unmittelbar vor dem Rollen abtropfen.",
-       "Die Rollen schmecken am besten frisch. Zum Vorbereiten einzeln in leicht angefeuchtetes Küchenpapier wickeln, in eine Dose legen und höchstens 4 Stunden kühl lagern.",
-       "Für eine glutenfreie Variante Tamari statt Sojasauce verwenden und auf glutenfreie Reispapierblätter und Sambal achten."
       ]
      }
     },

@@ -70,10 +70,18 @@ def make_pin(photo, kicker, title, sub, out):
         d.text((PAD, y), l, font=tf, fill=INK)
         y += lh
     y += 18
-    sf = font("SourceSerif4-Regular.ttf", 34)
-    for l in wrap(d, sub, sf, W - 2 * PAD)[:2]:
+    # Unterzeile darf nicht in die Trennlinie unten laufen: Schrift verkleinern, notfalls nur eine Zeile
+    room = (H - 78 - 26 - 14) - y
+    for size in (34, 30, 27):
+        sf = font("SourceSerif4-Regular.ttf", size)
+        step = round(size * 1.35)
+        sl = wrap(d, sub, sf, W - 2 * PAD)
+        if len(sl) <= 2 and len(sl) * step <= room:
+            break
+    sl = sl[:max(0, min(2, room // step))]
+    for l in sl:
         d.text((PAD, y), l, font=sf, fill=MUTED)
-        y += 46
+        y += step
     # Absender klein unten
     bf, uf = font("Archivo-Condensed-ExtraBold.ttf", 40), font("Archivo-SemiBold.ttf", 26)
     by = H - 78
