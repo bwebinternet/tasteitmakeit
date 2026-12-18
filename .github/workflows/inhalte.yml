@@ -85,7 +85,7 @@ jobs:
         run: if [ -n "$HF_API_KEY" ]; then python3 make_images.py --max 40; else echo "Kein Higgsfield-Schlüssel – Seiten erscheinen vorerst ohne Fotos."; fi
 
       - name: Pinterest-Bilder erzeugen
-        run: python3 make_pins.py
+        run: python3 make_pins.py && python3 make_carousel.py
 
       - name: Native-Ad-Schlagzeilen exportieren
         run: python3 export_native_ads.py
@@ -101,7 +101,7 @@ jobs:
         run: |
           git config user.name "tasteitmakeit-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data/site.json data/bayern.json pipeline/data public/idx public/img public/pins
+          git add -A data/site.json data/bayern.json pipeline/data public/idx public/img public/pins public/ig
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Neue Inhalte $(date +%Y-%m-%d)"
           git pull --rebase
