@@ -2,7 +2,7 @@ name: Statistik holen
 
 on:
   schedule:
-    - cron: "41 5 * * *"   # täglich ca. 6:41 Uhr (Winterzeit)
+    - cron: "41 5 * * *"   # täglich ca. 6:41 Uhr (Winterzeit), 7:41 Uhr (Sommerzeit)
   workflow_dispatch:
   push:
     branches: [main]
