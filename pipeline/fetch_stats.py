@@ -14,6 +14,7 @@ HOST = "tasteitmakeit.com"
 API = "https://api.cloudflare.com/client/v4"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stats", "web.json")
 TOKEN = os.environ.get("CF_ANALYTICS_TOKEN", "")
+ACCOUNT = "a62167c36b8424635d51e6e7c1d1f653"  # Cloudflare-Konto-ID (nicht geheim)
 
 
 def gql(query, variables):
@@ -29,6 +30,8 @@ def gql(query, variables):
 def account_id():
     if os.environ.get("CF_ACCOUNT_ID"):
         return os.environ["CF_ACCOUNT_ID"]
+    if ACCOUNT:
+        return ACCOUNT
     r = requests.get(f"{API}/accounts", headers={"Authorization": f"Bearer {TOKEN}"}, timeout=30).json()
     accs = r.get("result") or []
     if not accs:
