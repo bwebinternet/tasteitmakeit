@@ -1,0 +1,109 @@
+{
+ "updated": "2026-12-19T12:07Z",
+ "host": "tasteitmakeit.com",
+ "days": [
+  {
+   "date": "2026-12-15",
+   "visits": 20,
+   "pageviews": 20
+  },
+  {
+   "date": "2026-12-16",
+   "visits": 50,
+   "pageviews": 60
+  },
+  {
+   "date": "2026-12-17",
+   "visits": 10,
+   "pageviews": 20
+  },
+  {
+   "date": "2026-12-18",
+   "visits": 10,
+   "pageviews": 30
+  },
+  {
+   "date": "2026-12-19",
+   "visits": 10,
+   "pageviews": 10
+  }
+ ],
+ "last30": {
+  "from": "2026-11-19",
+  "to": "2026-12-19",
+  "visits": 100,
+  "pageviews": 140,
+  "pages": [
+   {
+    "requestPath": "/",
+    "visits": 50,
+    "pageviews": 60
+   },
+   {
+    "requestPath": "/de/",
+    "visits": 40,
+    "pageviews": 50
+   },
+   {
+    "requestPath": "/de/suche/",
+    "visits": 0,
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/wirsing/",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/rosenkohl/",
+    "visits": 0,
+    "pageviews": 10
+   }
+  ],
+  "referrers": [
+   {
+    "refererHost": "(direkt)",
+    "visits": 90,
+    "pageviews": 90
+   },
+   {
+    "refererHost": "de.pinterest.com",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "refererHost": "tasteitmakeit.com",
+    "visits": 0,
+    "pageviews": 40
+   }
+  ],
+  "countries": [
+   {
+    "countryName": "US",
+    "visits": 60
+   },
+   {
+    "countryName": "DE",
+    "visits": 20
+   },
+   {
+    "countryName": "GB",
+    "visits": 10
+   },
+   {
+    "countryName": "SG",
+    "visits": 10
+   }
+  ],
+  "devices": [
+   {
+    "deviceType": "desktop",
+    "visits": 60
+   },
+   {
+    "deviceType": "mobile",
+    "visits": 40
+   }
+  ]
+ }
+}
