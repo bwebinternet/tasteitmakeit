@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "path": "public/img/muenchen/hackfleisch-reis/d9.jpg",
+  "aspect": "4:3",
+  "prompt": "Sticky rice with small meatballs in a creamy lentil and quark sauce in a deep bowl, garnished with herbs, modern restaurant plating"
+ },
+ {
+  "path": "public/img/muenchen/hackfleisch-reis/d10.jpg",
+  "aspect": "4:3",
+  "prompt": "Grilled minced meat skewer, kofta style, on fragrant basmati rice with grilled tomato and sumac onions, charred marks, restaurant table"
+ }
+]
