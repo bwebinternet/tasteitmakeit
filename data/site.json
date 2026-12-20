@@ -10863,8 +10863,8 @@
    ],
    "kicker": "Teigwaren · Ganzjährig, besonders Herbst und Winter",
    "title": "Suppe, Schnitzel, Hirsch: Spätzle aus Münchner Küchen",
-   "seoTitle": "Rezepte mit Spätzle: Grundrezept und 7 Münchner Varianten",
-   "metaDescription": "Rezepte mit Spätzle: Das Grundrezept für Eierspätzle zum Nachkochen und sieben Gerichte, die gerade auf Münchner Speisekarten stehen.",
+   "seoTitle": "Rezepte mit Spätzle: Grundrezept, was dazu passt, 7 Ideen",
+   "metaDescription": "Spätzle selber machen und was dazu passt: Grundrezept für Eierspätzle und 7 Gerichte von Münchner Speisekarten, von Käsespätzle bis Hirsch.",
    "standfirst": "Spätzle sind in München mehr als eine Beilage: Sie landen in der Suppe, unter dem Käse oder grün gefärbt neben dem Schnitzel. Wir zeigen den einfachen Eierteig, auf dem alle sieben Gerichte aufbauen, und erklären, wie Münchner Küchen ihn abwandeln.",
    "checkedAt": "2026-12-15",
    "hero": {
@@ -10918,6 +10918,10 @@
     ]
    },
    "faq": [
+    [
+     "Was passt zu Spätzle?",
+     "Klassisch kommen Spätzle zu allem mit viel Soße: Rinderbraten, Rahmgulasch, Zwiebelrostbraten, Rouladen oder Hirschragout. Gut passen auch Schnitzel, Linsen mit Würstchen oder einfach Pilze in Rahm. Käsespätzle isst man am besten mit einem grünen Salat."
+    ],
     [
      "Wie fest muss der Spätzleteig sein?",
      "Der Teig soll zäh und dickflüssig sein und in langen Fäden vom Löffel reißen. Ist er zu fest, werden die Spätzle schwer; ist er zu flüssig, zerfallen sie im Wasser. Mache vorab eine Probe mit einem Löffel Teig und passe Mehl oder Wasser an."
@@ -14715,7 +14719,7 @@
    ],
    "kicker": "Hauptgericht · Ganzjährig",
    "title": "Zehn Bowls, ein Prinzip: Münchner Küchen in der Schale",
-   "seoTitle": "Bowl Rezepte: Grundrezept und 10 Münchner Varianten",
+   "seoTitle": "Bowl Rezepte: Was ist eine Bowl? Grundrezept + 10 Ideen",
    "metaDescription": "Bowl Rezepte zum Nachkochen: Ein Grundrezept mit Reis, Gemüse und Ei, dazu zehn Bowls von Münchner Speisekarten, von Lachs bis Kimchi-Mandu.",
    "standfirst": "Reis oder Nudeln, etwas Gemüse, ein Eiweiß und ein Dressing: Aus diesem einfachen Prinzip entstehen in München Bowls von Lachs über Wagyu bis zu Kimchi-Mandu. Unser Grundrezept zeigt die Basis, auf der sich alle zehn Gerichte nachbauen lassen.",
    "checkedAt": "2026-12-15",
@@ -14775,6 +14779,10 @@
     ]
    },
    "faq": [
+    [
+     "Was ist eine Bowl?",
+     "Eine Bowl ist ein Gericht, das in einer tiefen Schale serviert wird. Die Zutaten liegen dort nebeneinander statt vermischt: eine Basis wie Reis, dazu Gemüse, eine Eiweißquelle und ein Dressing. Vorbilder sind die hawaiianische Poke und asiatische Reisschalen wie Bibimbap oder Donburi."
+    ],
     [
      "Was gehört in eine Bowl?",
      "Eine Bowl besteht aus einer Basis wie Reis, Nudeln oder Getreide, Gemüse, einer Eiweißquelle und einem Dressing. Dazu kommt oft ein knuspriges Topping wie Sesam, Nüsse oder geröstete Zwiebeln."
@@ -15974,8 +15982,8 @@
    ],
    "kicker": "Gemüse · Saison Oktober bis Februar",
    "title": "Mehr als Beilage: Rotkohl auf Münchner Tellern",
-   "seoTitle": "Rotkohl selber machen: Grundrezept und 7 Münchner Varianten",
-   "metaDescription": "Rotkohl nach Grundrezept selbst kochen: so gelingt die Beilage zu Ente und Schweinebraten, dazu sechs Varianten von Münchner Speisekarten.",
+   "seoTitle": "Rotkohl selber machen: klassisches Rezept und 6 Varianten",
+   "metaDescription": "Rotkohl, Rotkraut oder Blaukraut klassisch selber machen: Grundrezept mit Apfel und Rotwein und sechs Varianten von Münchner Speisekarten.",
    "standfirst": "Rotkohl, in Bayern meist Blaukraut genannt, gehört im Winter zu Ente, Braten und Gulasch. Unser Grundrezept mit Apfel und Rotwein bildet die Basis für alle sechs Gerichte, die gerade auf Münchner Karten stehen.",
    "checkedAt": "2026-12-15",
    "hero": {
@@ -15984,7 +15992,7 @@
     "caption": "Rotkohl mit Apfel und Rotwein."
    },
    "base": {
-    "title": "Rotkohl mit Apfel und Rotwein",
+    "title": "Klassischer Rotkohl mit Apfel und Rotwein",
     "intro": "Der Kohl wird fein gehobelt, mit Zwiebel und Apfel angeschwitzt und langsam weich geschmort. Süße, Säure und Gewürze halten sich dabei die Waage, und der Rotkohl schmeckt aufgewärmt am nächsten Tag oft noch runder.",
     "yield": "4 Portionen",
     "prep": 20,
@@ -16036,6 +16044,10 @@
     ]
    },
    "faq": [
+    [
+     "Rotkohl, Rotkraut oder Blaukraut: Was ist der Unterschied?",
+     "Es ist dasselbe Gemüse. Im Norden sagt man meist Rotkohl, im Westen und Südwesten Rotkraut, in Bayern und Österreich Blaukraut. Das klassische Rezept ist überall ähnlich: fein gehobelt, mit Zwiebel, Apfel, Schmalz, Essig, Lorbeer und Nelken langsam geschmort."
+    ],
     [
      "Warum wird Rotkohl beim Kochen blau?",
      "Der Farbstoff im Rotkohl reagiert auf Säure und Basen. Mit Essig oder Apfel bleibt er rot, ohne Säure oder in kalkhaltigem Wasser kippt er ins Bläuliche. Deshalb heißt er in Bayern auch Blaukraut."

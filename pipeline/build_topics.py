@@ -61,6 +61,13 @@ Antworte nur mit JSON:
   "nativeAds": [{{"headline": "max. 70 Zeichen", "text": "max. 100 Zeichen"}}]}}
 5 bis 6 Schritte, 5 bis 7 FAQ, genau 5 nativeAds.
 
+Regeln für „faq“ (Fragen, wie Leute sie bei Google stellen):
+- Die erste FAQ beantwortet die naheliegende Grundfrage: bei Beilagen und Grundzutaten „Was passt zu …?“,
+  bei Begriffen, die nicht jeder kennt, „Was ist …?“, sonst „Wie macht man … selber?“.
+- Gibt es regionale oder gängige andere Namen (Rotkohl/Rotkraut/Blaukraut, Frikadelle/Fleischpflanzerl),
+  nenne sie in Vorspann oder einer FAQ.
+- Wenn das Grundrezept die klassische Variante ist, darf „klassisch“ oder „selber machen“ in seoTitle oder base.title stehen.
+
 Regeln für „title“: Nennt München, Münchner Küchen oder Restaurants (Wirtshaus nur bei bayerischen Gerichten), aber nicht nach Schema
 „X in München: …“ und nie „Was (gerade) auf den Karten steht“. Wechsle die Form ab: Aufzählung
 („Von A bis B: …“), Zahl („Sieben Münchner Teller …“), Gegensatz, Doppelpunkt mit Pointe.
