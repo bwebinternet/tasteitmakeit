@@ -68,7 +68,7 @@ def main():
         days[x["dimensions"]["date"]] = {"date": x["dimensions"]["date"], "visits": x["sum"]["visits"], "pageviews": x["count"]}
     flat = lambda rows, key: [{key: r["dimensions"][key] or "(direkt)", "visits": r["sum"]["visits"], **({"pageviews": r["count"]} if "count" in r else {})} for r in rows]
     out = {
-        "updated": datetime.datetime.utcnow().isoformat(timespec="minutes") + "Z",
+        "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "host": HOST,
         "days": [days[k] for k in sorted(days)],
         "last30": {
