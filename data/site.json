@@ -31761,6 +31761,1949 @@
      }
     }
    ]
+  },
+  {
+   "slug": "tofu",
+   "city": "muenchen",
+   "cityName": "München",
+   "keyword": "tofu rezepte",
+   "variants": [
+    "tofu rezepte"
+   ],
+   "kicker": "Pflanzliches Eiweiß · Ganzjährig",
+   "title": "Seidig, knusprig, fermentiert: Tofu aus Münchner Küchen",
+   "seoTitle": "Tofu-Rezepte: Grundrezept und 10 Münchner Varianten",
+   "metaDescription": "Gebratener Tofu als Grundrezept zum Nachkochen und zehn Gerichte auf Münchner Karten, von Mapo Tofu über Ramen bis Wiener Schnitzel mit Räuchertofu.",
+   "standfirst": "Tofu, auch Sojaquark oder Bohnenquark genannt, nimmt jeden Geschmack an, den man ihm gibt. Wir zeigen ein einfaches Grundrezept mit gebratenem Tofu und zehn Gerichte aus Münchner Küchen, von Mapo Tofu bis Wiener Schnitzel mit Räuchertofu.",
+   "checkedAt": "2026-12-15",
+   "hero": {
+    "src": "/img/muenchen/tofu/d0.jpg",
+    "alt": "Gebratener Tofu mit Knoblauch und Ingwer",
+    "caption": "Gebratener Tofu mit Knoblauch und Ingwer."
+   },
+   "base": {
+    "title": "Gebratener Tofu mit Knoblauch und Ingwer",
+    "intro": "Fester Tofu wird in Stärke gewendet, in der Pfanne goldbraun gebraten und in einer kurzen Sojasauce geschwenkt. Aus dieser Basis lassen sich Suppen, Currys, Nudelgerichte und Rollen bauen.",
+    "yield": "4 Portionen",
+    "prep": 20,
+    "cook": 10,
+    "difficulty": "leicht",
+    "category": "Hauptgericht",
+    "cuisine": "Asiatisch",
+    "ingredients": [
+     "400 g fester Tofu (Natur)",
+     "2 EL Speisestärke",
+     "3 EL neutrales Öl, z. B. Raps- oder Sonnenblumenöl",
+     "3 EL Sojasauce",
+     "1 EL Reisessig oder Zitronensaft",
+     "1 TL Zucker",
+     "2 Knoblauchzehen, fein gehackt",
+     "1 Stück Ingwer (etwa 2 cm), fein gerieben",
+     "2 Frühlingszwiebeln, in Ringen",
+     "1 TL geröstetes Sesamöl",
+     "1 EL Sesam zum Bestreuen",
+     "Salz"
+    ],
+    "steps": [
+     [
+      "Tofu pressen",
+      "Den Tofu aus der Packung nehmen, abtropfen lassen und in ein Geschirrtuch wickeln. Mit einem Brett und einem schweren Topf obenauf etwa 15 Minuten pressen, damit er Wasser verliert."
+     ],
+     [
+      "Würfeln und wenden",
+      "Den Tofu in 2 cm große Würfel schneiden und mit einer Prise Salz mischen. Die Stärke darüber geben und vorsichtig wenden, bis alle Seiten dünn bedeckt sind."
+     ],
+     [
+      "Sauce anrühren",
+      "Sojasauce, Essig, Zucker und 3 EL Wasser in einer kleinen Schüssel verrühren. Knoblauch, Ingwer und Frühlingszwiebeln bereitstellen, denn später geht es schnell."
+     ],
+     [
+      "Knusprig braten",
+      "Das Öl in einer großen Pfanne bei mittlerer bis hoher Hitze erhitzen. Die Tofuwürfel etwa 8 Minuten braten und nur selten wenden, bis sie rundum goldbraun sind."
+     ],
+     [
+      "Aromen zugeben",
+      "Knoblauch und Ingwer kurz mitbraten, höchstens 30 Sekunden. Die Sauce angießen und eine Minute einkochen lassen, bis sie am Tofu haftet."
+     ],
+     [
+      "Anrichten",
+      "Die Pfanne vom Herd nehmen, Sesamöl und Frühlingszwiebeln untermischen und mit Sesam bestreuen. Dazu passt gedämpfter Reis oder eine Schüssel Nudeln."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Was ist Tofu und woraus wird er gemacht?",
+     "Tofu entsteht aus Sojamilch, die mit einem Gerinnungsmittel wie Nigari oder Calciumsulfat zum Stocken gebracht wird. Die Masse wird gepresst, ähnlich wie bei Käse. In Deutschland heißt er auch Sojaquark oder Bohnenquark."
+    ],
+    [
+     "Wie wird Tofu in der Pfanne richtig knusprig?",
+     "Wichtig sind drei Dinge: den Tofu pressen und trocken tupfen, in etwas Stärke wenden und in heißem Öl braten, ohne ihn ständig zu bewegen. Die Sauce kommt erst ganz am Ende in die Pfanne, sonst weicht die Kruste wieder auf."
+    ],
+    [
+     "Muss man Tofu pressen?",
+     "Für gebratenen oder frittierten Tofu lohnt es sich, weil er dann weniger Wasser enthält und besser bräunt. Für Suppen, Currys und Schmorgerichte reicht es, ihn abtropfen zu lassen. Seidentofu wird nicht gepresst."
+    ],
+    [
+     "Welchen Tofu nimmt man wofür?",
+     "Fester Tofu eignet sich zum Braten, Backen und Schmoren. Seidentofu ist weich und passt in Suppen wie Miso-Suppe oder in Sauen wie beim Mapo Tofu. Räuchertofu bringt eigenes Aroma mit und lässt sich gut panieren."
+    ],
+    [
+     "Wie lange hält sich Tofu im Kühlschrank?",
+     "Ungeöffneter Tofu hält bis zum aufgedruckten Datum. Nach dem Öffnen bewahrt man ihn in frischem Wasser im Kühlschrank auf, wechselt es täglich und verbraucht ihn innerhalb weniger Tage. Gebratener Tofu hält sich gut verschlossen etwa zwei Tage."
+    ],
+    [
+     "Wie viel Eiweiß steckt in Tofu?",
+     "Fester Tofu enthält je nach Sorte etwa 12 bis 15 Gramm Eiweiß pro 100 Gramm, Seidentofu deutlich weniger. Die genauen Werte stehen auf der Packung."
+    ]
+   ],
+   "nativeAds": [
+    {
+     "headline": "Warum Tofu oft labbrig bleibt und was 15 Minuten ändern",
+     "text": "Pressen, trocken tupfen, in Stärke wenden: So wird er in der Pfanne knusprig. Mit Grundrezept."
+    },
+    {
+     "headline": "Zehn Tofu-Gerichte von Münchner Karten und ein Grundrezept",
+     "text": "Von Miso-Suppe bis Wiener Schnitzel mit Räuchertofu: Die Gerichte und ein Rezept zum Nachkochen."
+    },
+    {
+     "headline": "Mapo Tofu bis Masala: Was Münchner Küchen mit Tofu kochen",
+     "text": "Zehn Teller aus Münchner Restaurants und eine einfache Basis, mit der Sie zu Hause starten."
+    },
+    {
+     "headline": "Tofu braten: Ein Grundrezept, eine Pfanne, 30 Minuten",
+     "text": "Wenig Zutaten, klare Schritte. Dazu der Tipp, wie der Tofu eine knusprige Kruste bekommt."
+    },
+    {
+     "headline": "Tofu im Wiener Schnitzel? Münchner Küchen probieren es aus",
+     "text": "Paniert, geräuchert oder fermentiert: Überraschende Tofu-Gerichte und ein Grundrezept zum Nachkochen."
+    }
+   ],
+   "dishes": [
+    {
+     "slug": "miso-suppe-mit-tofu",
+     "title": "Miso-Suppe mit Tofu",
+     "image": "/img/muenchen/tofu/d1.jpg",
+     "restaurants": [
+      {
+       "name": "Ha Vy Restaurant",
+       "address": "Münchener Straße 6 82131 Gauting",
+       "lat": 48.0660109,
+       "lon": 11.3817564,
+       "placeId": "ChIJh0-tPULRnUcRzqmWE7TTHbM",
+       "website": "https://havy-restaurant.de/",
+       "menuUrl": "https://havy-restaurant.de/menu/",
+       "menuName": "Miso Suppe (Miso | Seetang | Tofu | Lauchzwiebeln)",
+       "role": "hauptgericht",
+       "price": 6.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Eine klare, wärmende Miso-Suppe, wie man sie ähnlich auf vielen Speisekarten findet, hier als eigenes Rezept für den Alltag. Der Tofu steht im Mittelpunkt: Mit der richtigen Sorte und schonender Zubereitung bleibt er zart und nimmt den Geschmack der Brühe auf. In rund 30 Minuten steht die Suppe auf dem Tisch, vegan und ohne Spezialwerkzeug.",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Dashi-Brühe (Seetang-Basis)",
+        "items": [
+         "1,2 l kaltes Wasser",
+         "10 g Kombu (getrockneter Seetang, ca. 10 x 10 cm Stück)",
+         "1 TL Sojasauce (optional, für mehr Tiefe)"
+        ]
+       },
+       {
+        "group": "Tofu",
+        "items": [
+         "300 g Tofu, am besten Seidentofu oder weicher Tofu (alternativ fester Naturtofu)",
+         "1 Prise Salz für das Wasserbad (optional)",
+         "1 TL neutrales Öl oder Sesamöl (nur für die angebratene Variante)"
+        ]
+       },
+       {
+        "group": "Suppeneinlage und Würze",
+        "items": [
+         "3 TL getrocknete Wakame (ca. 5 g, zweite Seetang-Sorte für die Einlage)",
+         "3 bis 4 EL helle Misopaste (ca. 60 bis 80 g, z. B. Shiro-Miso)",
+         "3 Lauchzwiebeln",
+         "einige Tropfen geröstetes Sesamöl (optional)",
+         "1 TL geröstete Sesamsamen (optional)"
+        ]
+       }
+      ],
+      "steps": [
+       "Dashi ansetzen: Das Kombu-Stück mit einem trockenen Tuch kurz abwischen, nicht waschen, denn die weiße Schicht trägt Geschmack. Mit 1,2 l kaltem Wasser in einen Topf geben und mindestens 20 Minuten ziehen lassen. Bleibt mehr Zeit, wird die Brühe noch aromatischer.",
+       "Wakame einweichen: Die getrocknete Wakame in eine kleine Schüssel mit reichlich kaltem Wasser geben. Nach 5 bis 10 Minuten ist sie aufgequollen und wird etwa verfünffacht. Abgießen, gut ausdrücken und bei Bedarf in mundgerechte Stücke schneiden.",
+       "Tofu vorbereiten, Seidentofu oder weicher Tofu: Die Packung öffnen und das Wasser abgießen. Den Block vorsichtig auf ein Brett gleiten lassen und 5 Minuten abtropfen lassen. Nicht pressen, sonst bricht er. Mit einem scharfen, nassen Messer erst in Scheiben, dann in etwa 1,5 cm große Würfel schneiden.",
+       "Tofu vorbereiten, fester Tofu: Den Block in ein sauberes Küchentuch wickeln, mit einem Brett und einem Topf beschweren und 10 bis 15 Minuten pressen. Dadurch verliert er überschüssige Flüssigkeit und wird bissfester. Danach in 1,5 cm große Würfel schneiden. Er muss nicht angebraten werden, kann aber, wie in den Tipps beschrieben.",
+       "Lauchzwiebeln vorbereiten: Die Wurzelenden abschneiden. Die Zwiebeln in feine Ringe schneiden, das Weiße und Hellgrüne getrennt vom dunklen Grün. Das dunkle Grün kommt später frisch auf die Suppe, das Weiße gibt in der Brühe mehr Aroma ab.",
+       "Dashi erhitzen: Den Topf mit dem Kombu bei mittlerer Hitze langsam erwärmen. Sobald sich am Rand kleine Bläschen bilden (etwa 5 bis 8 Minuten, kurz vor dem Kochen), das Kombu herausnehmen. Kocht es mit, wird die Brühe leicht bitter und schleimig. Die Sojasauce einrühren und das helle Lauchzwiebelgrün zugeben.",
+       "Tofu einlegen: Die Hitze auf niedrig stellen. Die Tofuwürfel mit einem Löffel vorsichtig in die heiße, aber nicht kochende Brühe gleiten lassen. 2 bis 3 Minuten ziehen lassen, bis sie durchgewärmt sind. Nicht rühren, sondern höchstens den Topf leicht schwenken, damit der Tofu ganz bleibt. Sprudelndes Kochen macht ihn porös und bröselig.",
+       "Miso einrühren: Den Topf vom Herd nehmen oder die Hitze ganz herunterschalten. Eine Schöpfkelle heiße Brühe in eine kleine Schüssel geben, die Misopaste zugeben und mit einem Löffel oder kleinen Schneebesen klümpchenfrei glattrühren. Die Mischung zurück in den Topf geben und kurz umrühren. Ab jetzt nicht mehr aufkochen, damit Aroma und Nährstoffe der Paste erhalten bleiben.",
+       "Abschmecken und servieren: Die ausgedrückte Wakame in die Suppe geben und 1 Minute mitziehen lassen. Nach Geschmack mit etwas mehr Miso nachwürzen, denn die Pasten unterscheiden sich stark im Salzgehalt. Die Suppe in vorgewärmte Schalen füllen, dabei auf eine gleichmäßige Verteilung der Tofuwürfel achten. Mit dem dunklen Lauchzwiebelgrün, nach Wunsch Sesamsamen und ein paar Tropfen Sesamöl bestreuen und sofort servieren."
+      ],
+      "tips": [
+       "Tofu-Sorten im Überblick: Seidentofu ist sehr zart und cremig und passt klassisch in Miso-Suppe. Fester Naturtofu ist robuster, bissfester und einfacher zu handhaben, wenn man noch wenig Übung hat. Räuchertofu ist nicht ideal, weil sein Aroma die feine Brühe überlagert.",
+       "Angebratene Tofu-Variante: Gepressten festen Tofu in Würfeln in 1 TL Öl bei mittlerer Hitze 6 bis 8 Minuten rundum goldbraun braten. Erst zum Schluss in die Schalen geben, so bleibt er außen leicht knusprig und die Suppe wirkt herzhafter und sättigender.",
+       "Tofu mit mehr Geschmack: Die Würfel 10 Minuten in einer Mischung aus 1 EL Sojasauce und 1 TL Wasser marinieren, dann abtupfen und wie gewünscht ziehen lassen oder anbraten. Das lohnt sich vor allem bei festem Tofu, der innen sonst eher neutral schmeckt.",
+       "Wassergehalt beachten: Seidentofu enthält viel Wasser. Wer ihn direkt in der Packung schneidet, verliert weniger Substanz. Dazu die Packung an einer Ecke öffnen, das Wasser ablaufen lassen und den Block mit einem Messer in der Verpackung würfeln, dann mit einem Löffel herausheben.",
+       "Miso immer separat anrühren und nicht kochen. Dunkle Pasten (Aka-Miso) schmecken kräftiger und salziger, helle (Shiro-Miso) milder und süßlicher. Eine Mischung aus beiden ergibt eine runde Suppe.",
+       "Aufbewahrung: Reste ohne Wakame im Kühlschrank bis zu 2 Tage lagern und nur sanft erwärmen, nicht kochen. Den Tofu aus der Packung, der nicht verbraucht wurde, in einer Dose mit frischem Wasser bedeckt aufbewahren und innerhalb von 2 Tagen aufbrauchen, das Wasser täglich wechseln.",
+       "Als Hauptgericht: Mit 100 g gekochtem Reis pro Person, ein paar Shiitake-Scheiben oder etwas Spinat wird die Suppe sättigender. Das Gemüse vor dem Tofu in der Brühe 3 bis 5 Minuten garen."
+      ]
+     }
+    },
+    {
+     "slug": "mi-quang-mit-tofu",
+     "title": "Mi Quang mit Tofu",
+     "image": "/img/muenchen/tofu/d2.jpg",
+     "restaurants": [
+      {
+       "name": "HA Vietnamese Cuisine",
+       "address": "Gollierstraße 39 80339 München",
+       "lat": 48.1355576,
+       "lon": 11.5404389,
+       "placeId": "ChIJHwDK1pjZnUcR-3Wfd-bVuXI",
+       "website": "https://www.ha-vietnamesecuisine.de/",
+       "menuUrl": "https://www.ha-vietnamesecuisine.de/wp-content/uploads/2026/11/Wochenkarte-thit-11.2026.pdf",
+       "menuName": "W3. My Quang mit Rahmen Nudeln, Bio Tofu oder Rind, Gemüse, Erdnüssen, Röstzwiebeln, frischen Kräutern und Curry-Kokosmilch-Sauce",
+       "role": "hauptgericht",
+       "price": 12.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Mi Quang ist ein vietnamesisches Nudelgericht mit wenig, dafür kräftiger Sauce, viel frischem Gemüse, Kräutern und Erdnüssen. Ähnliche Varianten mit Tofu stehen auch auf Münchner Speisekarten. Dieses Rezept ist eine eigene, alltagstaugliche Hausküchen-Version, bei der der knusprig marinierte Tofu im Mittelpunkt steht.",
+      "prep_minutes": 40,
+      "cook_minutes": 30,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Knuspriger Kurkuma-Tofu",
+        "items": [
+         "500 g Naturtofu, fest (am besten Bio)",
+         "3 EL helle Sojasauce",
+         "1 TL Kurkuma",
+         "1 TL mildes Currypulver",
+         "1 TL Zucker",
+         "1 Knoblauchzehe, fein gerieben",
+         "1 TL Reisessig oder Limettensaft",
+         "3 EL Speisestärke",
+         "4 EL neutrales Öl zum Braten (z. B. Raps- oder Erdnussöl)"
+        ]
+       },
+       {
+        "group": "Curry-Kokosmilch-Sauce",
+        "items": [
+         "2 EL neutrales Öl",
+         "3 Schalotten, fein gewürfelt",
+         "3 Knoblauchzehen, fein gehackt",
+         "2 cm Ingwer, fein gerieben",
+         "1 Stängel Zitronengras, äußere Blätter entfernt, angedrückt",
+         "2 EL gelbe Currypaste (alternativ 1 EL Currypulver und 1 TL Kurkuma)",
+         "2 Tomaten, gewürfelt",
+         "400 ml Kokosmilch",
+         "300 ml Gemüsebrühe",
+         "2 EL helle Sojasauce",
+         "1 EL brauner Zucker oder Palmzucker",
+         "2 EL Erdnussmus, ungesüßt (optional, macht die Sauce cremiger)",
+         "1 EL Limettensaft",
+         "Salz nach Geschmack"
+        ]
+       },
+       {
+        "group": "Nudeln und Gemüse",
+        "items": [
+         "320 g breite getrocknete Reisnudeln (alternativ 400 g frische Ramen- oder Weizennudeln)",
+         "2 Pak Choi, in Streifen geschnitten",
+         "1 große Karotte, in feinen Streifen",
+         "1 kleine Salatgurke, in dünnen Stiften",
+         "150 g Sojasprossen",
+         "1 Handvoll Blattsalat oder Kopfsalat, in Streifen"
+        ]
+       },
+       {
+        "group": "Toppings und Kräuter",
+        "items": [
+         "80 g geröstete Erdnüsse, grob gehackt",
+         "4 EL Röstzwiebeln",
+         "1 Bund Koriander",
+         "1 Handvoll Minze und/oder Thai-Basilikum",
+         "2 Frühlingszwiebeln, in Ringen",
+         "2 Limetten, in Spalten",
+         "1–2 rote Chilis, in Ringen (optional)",
+         "Chilisauce oder Sambal Oelek zum Nachwürzen",
+         "Sesamcracker oder Reiscracker zum Zerbröseln (optional)"
+        ]
+       }
+      ],
+      "steps": [
+       "Tofu pressen: Den Tofu aus der Packung nehmen und abtropfen lassen. Zwischen mehrere Lagen Küchenpapier oder in ein sauberes Geschirrtuch wickeln und mit einem Schneidebrett und einem schweren Topf oder Büchern beschweren. 20–30 Minuten ruhen lassen. Je mehr Wasser herauskommt, desto knuspriger wird der Tofu und desto besser nimmt er die Marinade auf. Das Küchenpapier zwischendurch einmal wechseln, wenn es durchnässt ist.",
+       "Tofu schneiden: Den gepressten Tofu in etwa 2 cm große Würfel schneiden. Für eine rustikalere Textur kannst du ihn auch mit den Fingern in unregelmäßige Stücke brechen. Die raue Oberfläche wird besonders knusprig und nimmt mehr Sauce auf.",
+       "Tofu marinieren: Sojasauce, Kurkuma, Currypulver, Zucker, geriebenen Knoblauch und Essig in einer Schüssel verrühren. Die Tofuwürfel vorsichtig darin wenden und 15 Minuten ziehen lassen, dabei einmal behutsam durchmischen. Nicht länger als 30 Minuten marinieren, sonst wird der Tofu zu salzig und die Oberfläche zu feucht.",
+       "Tofu panieren: Die Speisestärke über den marinierten Tofu streuen und alles vorsichtig schwenken, bis jedes Stück dünn bedeckt ist. Die Stärke bindet die Restfeuchtigkeit und sorgt für eine zarte, knusprige Kruste. Sollte noch viel Marinade in der Schüssel stehen, die Würfel kurz abtropfen lassen, bevor du die Stärke zugibst.",
+       "Tofu braten: Das Öl in einer großen, beschichteten oder gut eingebrannten Pfanne bei mittlerer bis hoher Hitze erhitzen. Die Tofuwürfel in einer Schicht mit etwas Abstand einlegen, gegebenenfalls in zwei Portionen braten. Die Würfel 2–3 Minuten ungestört braten, bis sie sich leicht lösen lassen. Dann wenden und insgesamt 8–10 Minuten rundum goldbraun und knusprig braten. Auf Küchenpapier abtropfen lassen. Alternativ im Ofen: Würfel mit 2 EL Öl mischen, auf ein Blech mit Backpapier geben und bei 220 °C Ober-/Unterhitze (200 °C Umluft) 25 Minuten backen, nach der Hälfte wenden.",
+       "Sauce ansetzen: In einem weiten Topf 2 EL Öl erhitzen. Schalotten, Knoblauch und Ingwer bei mittlerer Hitze 2–3 Minuten glasig anschwitzen. Zitronengras und Currypaste zugeben und eine Minute rühren, bis es kräftig duftet. Die Tomaten zugeben und 3 Minuten mitgaren, bis sie etwas zerfallen.",
+       "Sauce köcheln lassen: Mit Kokosmilch und Brühe ablöschen. Sojasauce, Zucker und optional das Erdnussmus einrühren. Bei niedriger bis mittlerer Hitze 12–15 Minuten leise köcheln lassen, bis die Sauce leicht eingedickt ist. Sie soll eher sämig als suppig sein, denn bei Mi Quang liegt nur wenig Sauce am Boden der Schüssel. Zitronengras entfernen, mit Limettensaft und Salz abschmecken.",
+       "Nudeln und Gemüse vorbereiten: Die Reisnudeln nach Packungsanweisung garen oder einweichen, abgießen und kurz kalt abspülen, damit sie nicht kleben. Pak Choi 1–2 Minuten im Nudelwasser oder in der Sauce blanchieren beziehungsweise mitgaren, bis er gerade zusammenfällt. Karotte, Gurke, Sojasprossen und Salat roh lassen, das gibt Frische und Biss.",
+       "Anrichten: Die Nudeln auf vier tiefe Schüsseln verteilen. Pak Choi, rohes Gemüse und Salat darauf anrichten. Jeweils 4–5 Schöpflöffel Sauce über die Nudeln geben, sodass sie gut benetzt sind, aber nicht schwimmen. Den knusprigen Tofu erst jetzt obenauf setzen, damit er knusprig bleibt.",
+       "Toppings: Mit Erdnüssen, Röstzwiebeln, Frühlingszwiebeln, Koriander, Minze, Basilikum und nach Wunsch Chili bestreuen. Sesamcracker darüberbröseln. Limettenspalten und Chilisauce dazu servieren. Vor dem Essen alles kräftig vermengen, damit sich Sauce, Kräuter und Crunch verbinden."
+      ],
+      "tips": [
+       "Fester Tofu ist die beste Wahl. Seidentofu zerfällt beim Braten und eignet sich für dieses Gericht nicht.",
+       "Wer wenig Zeit hat, kann den Tofu auch ungepresst verwenden. Dann die Würfel nach dem Schneiden gut trocken tupfen und etwas länger braten.",
+       "Für extra Knusprigkeit den Tofu zum Schluss noch einmal 1 Minute in der heißen, trockenen Pfanne schwenken. So verdampft letzte Feuchtigkeit.",
+       "Der Tofu lässt sich gut vorbereiten: Gebraten hält er sich abgedeckt im Kühlschrank bis zu 2 Tage. Vor dem Servieren 8–10 Minuten bei 200 °C im Ofen aufknuspern.",
+       "Die Sauce wird am nächsten Tag noch aromatischer. Sie lässt sich bis zu 3 Tage im Kühlschrank aufbewahren und wird beim Erwärmen mit einem Schuss Wasser oder Brühe aufgelockert.",
+       "Breite Reisnudeln kommen dem Original am nächsten. Ramen- oder Weizennudeln funktionieren ebenfalls gut und sind in vielen Supermärkten erhältlich.",
+       "Für eine vegane Variante auf Erdnussmus und Brühe ohne tierische Bestandteile achten. Das Rezept ist ansonsten bereits vegan, wenn die Currypaste keine Garnelenpaste enthält. Das lohnt sich auf der Zutatenliste zu prüfen."
+      ]
+     }
+    },
+    {
+     "slug": "mapo-tofu",
+     "title": "Mapo Tofu",
+     "image": "/img/muenchen/tofu/d3.jpg",
+     "restaurants": [
+      {
+       "name": "San Jie Mei",
+       "address": "Belgradstraße 29 80796 München",
+       "lat": 48.1635892,
+       "lon": 11.5743828,
+       "placeId": "ChIJjwFplcR1nkcRwj9e1Q4lH6s",
+       "website": "https://sanjiemei.de",
+       "menuUrl": "https://sanjiemei.de/wp-content/uploads/2026/07/Menu-July-2026.pdf",
+       "menuName": "Mapo Tofu",
+       "role": "hauptgericht",
+       "price": 11.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Dieses Mapo Tofu ist meine alltagstaugliche Hausversion eines Klassikers der Sichuan-Küche, wie man ihn in ähnlicher Form auch auf Münchner Speisekarten findet. Im Mittelpunkt steht der Tofu: Mit der richtigen Sorte, einem kurzen Bad in Salzwasser und schonendem Garen bleibt er zart, aber formstabil und nimmt die scharf-würzige Sauce gut auf. Dazu passt gedämpfter Reis, fertig ist das Gericht in unter einer Stunde.",
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Tofu und Blanchierwasser",
+        "items": [
+         "600 g fester Tofu oder mittelfester Seidentofu (2 Packungen à 300 g)",
+         "1 l Wasser",
+         "1 TL Salz für das Blanchierwasser"
+        ]
+       },
+       {
+        "group": "Würzige Chili-Sauce",
+        "items": [
+         "2 EL neutrales Öl (z. B. Raps- oder Erdnussöl)",
+         "200 g Hackfleisch (Schwein oder Rind) oder 200 g fein gehackte Shiitake-Pilze für die vegetarische Variante",
+         "3 EL Doubanjiang (scharfe Bohnenpaste, im Asialaden erhältlich)",
+         "1 EL fermentierte schwarze Bohnen, grob gehackt (optional)",
+         "4 Knoblauchzehen, fein gehackt",
+         "2 cm Ingwer, fein gehackt",
+         "1 EL Chiliflocken (nach Schärfewunsch 1–2 EL)",
+         "1 TL Sichuanpfeffer, frisch gemörsert",
+         "2 EL Sojasauce",
+         "1 TL Zucker",
+         "300 ml Hühner- oder Gemüsebrühe",
+         "1 EL Reiswein oder trockener Sherry (optional)"
+        ]
+       },
+       {
+        "group": "Zum Binden und Finish",
+        "items": [
+         "1,5 EL Speisestärke",
+         "3 EL kaltes Wasser",
+         "1 TL geröstetes Sesamöl",
+         "4 Frühlingszwiebeln, in feine Ringe geschnitten"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "300 g Jasminreis oder Langkornreis (Rohgewicht)"
+        ]
+       }
+      ],
+      "steps": [
+       "Reis nach Packungsangabe zubereiten und warm halten. So kannst du den Tofu später direkt aus der Pfanne servieren, ohne dass er nachgart.",
+       "Tofu vorbereiten, Teil 1 (Sorte und Abtropfen): Für dieses Gericht eignet sich fester Tofu, der sich gut schneiden lässt, oder mittelfester Seidentofu, der cremiger ist, aber vorsichtiger behandelt werden muss. Tofu aus der Packung nehmen, das Lagerwasser abgießen und die Blöcke auf ein sauberes Geschirrtuch oder Küchenpapier legen. Etwa 10 Minuten abtropfen lassen. Fester Tofu darf zusätzlich leicht beschwert werden, etwa mit einem Brett und einer Dose. Seidentofu bitte nicht pressen, er würde zerbrechen.",
+       "Tofu vorbereiten, Teil 2 (Schneiden): Den Tofu in etwa 2 cm große Würfel schneiden. Nicht kleiner, sonst zerfällt er in der Sauce. Seidentofu schneidest du am besten, indem du den Block flach auf ein Brett legst und mit einem langen, nassen Messer in einem Zug durchziehst. Die Würfel danach nicht mehr in der Hand zerdrücken, sondern mit dem Messerrücken oder einer Palette umsetzen.",
+       "Tofu vorbereiten, Teil 3 (Blanchieren): 1 l Wasser mit 1 TL Salz aufkochen, dann die Hitze reduzieren, bis das Wasser nur noch leicht simmert und keine großen Blasen mehr aufsteigen. Die Tofuwürfel vorsichtig hineingleiten lassen und 4–5 Minuten ziehen lassen. Das Salzwasser festigt die Oberfläche, nimmt dem Tofu den leichten Eigengeschmack und erwärmt ihn schon durch. Dadurch bleibt er später in der Sauce formstabil. Mit einer Schaumkelle herausheben und auf einem Teller oder Sieb abtropfen lassen. Das Wasser dabei nicht weiter kochen lassen, sonst wird der Tofu porös und bekommt Löcher.",
+       "Speisestärke mit 3 EL kaltem Wasser glatt rühren und bereitstellen. Knoblauch, Ingwer und Frühlingszwiebeln vorbereiten, alle Zutaten in Reichweite stellen, denn die Sauce geht danach schnell.",
+       "Öl in einer großen, tiefen Pfanne oder einem Wok bei mittlerer bis hoher Hitze erhitzen. Das Hackfleisch (oder die Pilze) darin 4–5 Minuten krümelig und leicht knusprig anbraten. Nicht zu früh umrühren, dann entstehen mehr Röstaromen. Bei sehr fettem Hack überschüssiges Fett abgießen.",
+       "Hitze auf mittlere Stufe reduzieren. Doubanjiang und, falls verwendet, die schwarzen Bohnen zugeben und 1 Minute unter Rühren anbraten, bis das Öl sich rot färbt. Dann Knoblauch, Ingwer und Chiliflocken zufügen und weitere 30 Sekunden braten, bis es intensiv duftet. Aufpassen, dass nichts verbrennt, sonst wird die Sauce bitter.",
+       "Mit Reiswein ablöschen, Sojasauce, Zucker und Brühe zugeben und alles aufkochen. Die Hitze zurückschalten und die Sauce 5 Minuten leicht köcheln lassen, damit sich die Aromen verbinden.",
+       "Tofu in die Sauce geben (Teil 4: Einlegen und Garen): Die abgetropften Tofuwürfel vorsichtig in die Pfanne gleiten lassen. Nicht mit einem Kochlöffel rühren, sondern die Pfanne leicht schwenken oder den Tofu mit der Rückseite eines großen Löffels behutsam von den Rändern zur Mitte schieben, sodass er von der Sauce umspült wird. Bei schwacher Hitze 5 Minuten sanft ziehen lassen. Der Tofu soll die Sauce aufnehmen, aber nicht kochen.",
+       "Tofu binden (Teil 5: Sauce andicken): Die Stärkemischung noch einmal durchrühren und in zwei bis drei Portionen in die Sauce geben. Jedes Mal vorsichtig mit dem Löffel schieben, nicht rühren, und kurz aufwallen lassen. Die Sauce soll glänzend und leicht sämig sein und am Tofu haften. Wird sie zu dick, mit einem Schuss Brühe oder Wasser lockern.",
+       "Sichuanpfeffer und Sesamöl unterheben, mit einer Prise Salz oder etwas Sojasauce abschmecken. Die Hälfte der Frühlingszwiebeln einrühren, die andere Hälfte zum Garnieren aufbewahren.",
+       "Das Mapo Tofu sofort mit Reis servieren und mit den restlichen Frühlingszwiebeln bestreuen. Wer es noch schärfer mag, gibt Chiliöl dazu."
+      ],
+      "tips": [
+       "Das Blanchieren in Salzwasser lohnt sich besonders bei Seidentofu. Der Tofu wird stabiler, bleibt aber innen zart.",
+       "Tofu nie in die kochende Sauce rühren. Sanftes Schieben und Schwenken verhindert, dass die Würfel zerfallen.",
+       "Doubanjiang ist je nach Marke sehr salzig. Probiere die Sauce deshalb erst nach dem Köcheln und salze oder sojasaucen erst dann nach.",
+       "Sichuanpfeffer schmeckt am besten frisch gemörsert und erst am Ende zugegeben. Er sorgt für das typische prickelnde Gefühl auf der Zunge.",
+       "Für eine vegane Variante die Pilze statt Hackfleisch verwenden, Gemüsebrühe nehmen und auf Reiswein mit tierischen Zusätzen achten. Fermentierte Bohnen und Doubanjiang sind meist ohnehin vegan.",
+       "Reste lassen sich im Kühlschrank bis zu 2 Tage aufbewahren. Zum Aufwärmen bei niedriger Hitze mit einem Schuss Wasser erwärmen und nicht umrühren, sondern nur schwenken. Einfrieren empfehle ich nicht, da Tofu dabei schwammig wird."
+      ]
+     }
+    },
+    {
+     "slug": "nudelsuppe-mit-rindfleisch-oder-tofu",
+     "title": "Nudelsuppe mit Rindfleisch oder Tofu",
+     "image": "/img/muenchen/tofu/d4.jpg",
+     "restaurants": [
+      {
+       "name": "LeDu Happy Dumplings & Noodle",
+       "address": "Altheimer Eck 7 80331 München",
+       "lat": 48.1373657,
+       "lon": 11.5707021,
+       "placeId": "ChIJw9kXsvV1nkcRjkBTFHVPSLU",
+       "website": "https://ledu.restaurant/restaurants/ledu-happy-dumplings-altheimereck/",
+       "menuUrl": "https://ledu.restaurant/wp-content/uploads/led_altheimereck_speiskarte_02_240105_web.pdf",
+       "menuName": "NOODLE SOUP 樂多牛肉湯麵",
+       "role": "hauptgericht",
+       "price": 15.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Eine würzige, klare Nudelsuppe mit Sternanis, Ingwer und Sojasauce, wie man sie in ähnlicher Form auf Münchner Speisekarten findet. Dieses Rezept ist meine eigene Alltagsversion. Der Schwerpunkt liegt auf dem knusprig gebratenen, marinierten Tofu, der auch in der Suppe nicht matschig wird. Wer mag, nimmt stattdessen zart geschnittenes Rindfleisch oder macht beides.",
+      "prep_minutes": 30,
+      "cook_minutes": 40,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Würzbrühe",
+        "items": [
+         "1,6 l Gemüsebrühe (für die Rindfleisch-Variante gern Rinderbrühe)",
+         "400 ml Wasser",
+         "4 getrocknete Shiitake-Pilze",
+         "1 Zwiebel, halbiert",
+         "1 Stück Ingwer (ca. 4 cm), in Scheiben",
+         "3 Knoblauchzehen, angedrückt",
+         "2 Sternanis",
+         "1 kleines Stück Zimtstange (ca. 3 cm)",
+         "1 TL schwarze Pfefferkörner",
+         "3 EL helle Sojasauce",
+         "1 EL dunkle Sojasauce (ersatzweise noch 1 EL helle)",
+         "1 EL Reisessig oder ein Spritzer Limettensaft",
+         "1 TL Zucker",
+         "1 EL Shaoxing-Reiswein (optional)",
+         "Salz nach Bedarf"
+        ]
+       },
+       {
+        "group": "Knuspriger Marinade-Tofu (Hauptvariante)",
+        "items": [
+         "400 g fester Tofu (Natur)",
+         "2 EL helle Sojasauce",
+         "1 TL geröstetes Sesamöl",
+         "1 TL Ahornsirup oder Zucker",
+         "1 Knoblauchzehe, fein gerieben",
+         "1 TL frisch geriebener Ingwer",
+         "1 Prise Fünf-Gewürze-Pulver (optional)",
+         "frisch gemahlener Pfeffer",
+         "2 EL Speisestärke",
+         "3 EL neutrales Öl zum Braten"
+        ]
+       },
+       {
+        "group": "Alternativ oder zusätzlich: Rindfleisch",
+        "items": [
+         "300 g Rinderhüfte, Rumpsteak oder Hohrücken, gut gekühlt",
+         "1 EL helle Sojasauce",
+         "1 TL Speisestärke",
+         "1 TL neutrales Öl",
+         "1 EL Öl zum scharfen Anbraten"
+        ]
+       },
+       {
+        "group": "Nudeln und Gemüse",
+        "items": [
+         "300–350 g Weizennudeln (frische chinesische Nudeln oder Ramen-Nudeln)",
+         "2 Pak Choi, längs geviertelt",
+         "150 g Sojasprossen",
+         "1 Möhre, in dünnen Scheiben",
+         "3 Frühlingszwiebeln, in feinen Ringen"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "1 Handvoll frischer Koriander (optional)",
+         "1 EL geröstete Sesamsamen",
+         "Chiliöl oder Chilisauce nach Geschmack",
+         "Limettenspalten"
+        ]
+       }
+      ],
+      "steps": [
+       "Shiitake einweichen: Die getrockneten Pilze in eine Schüssel legen und mit 300 ml heißem Wasser übergießen. Mindestens 20 Minuten quellen lassen. Das Einweichwasser aufbewahren, es bringt viel Umami in die Brühe, besonders wichtig in der Tofu-Variante ohne Fleisch.",
+       "Tofu pressen: Den Tofu aus der Packung nehmen und abtropfen lassen. In ein sauberes Küchentuch oder mehrere Lagen Küchenpapier wickeln, auf ein Brett legen und mit einem schweren Topf oder einer Pfanne beschweren. 20–30 Minuten pressen. So verliert er Wasser, nimmt die Marinade besser auf und wird beim Braten knusprig statt matschig.",
+       "Brühe ansetzen: Die halbierte Zwiebel mit der Schnittfläche nach unten in einem trockenen Topf bei mittlerer bis hoher Hitze 3–4 Minuten anrösten, bis sie dunkel wird. Das gibt Tiefe. Dann Ingwer, Knoblauch, Sternanis, Zimt und Pfefferkörner kurz mitrösten, bis es duftet (ca. 1 Minute).",
+       "Mit Brühe, Wasser, dem Shiitake-Einweichwasser (ohne den Bodensatz) und den ausgedrückten Pilzen auffüllen. Sojasaucen, Zucker und Reiswein zugeben. Aufkochen, dann die Hitze reduzieren und 25–30 Minuten ganz leicht köcheln lassen, ohne Deckel oder mit einem Spalt. Die Brühe soll klar bleiben.",
+       "Tofu schneiden und marinieren: Den gepressten Tofu in etwa 2 cm große Würfel oder in 1 cm dicke Rechtecke schneiden. Sojasauce, Sesamöl, Ahornsirup, Knoblauch, Ingwer, Fünf-Gewürze-Pulver und Pfeffer in einer Schüssel verrühren. Den Tofu vorsichtig darin wenden und 10–15 Minuten ziehen lassen. Längeres Marinieren (bis 1 Stunde) ist möglich, aber nicht nötig.",
+       "Tofu panieren: Die überschüssige Marinade abtropfen lassen, den Tofu in einer Schüssel mit der Speisestärke vorsichtig schwenken, bis jedes Stück hauchdünn bedeckt ist. Die Stärke bildet beim Braten eine feine, knusprige Kruste und hält die Würfel stabil.",
+       "Tofu braten: Das Öl in einer großen, beschichteten oder gut eingebrannten Pfanne bei mittlerer bis hoher Hitze erhitzen. Die Tofustücke mit etwas Abstand einlegen und die ersten 2–3 Minuten nicht bewegen, damit sich die Kruste löst und nicht kleben bleibt. Dann rundum in 6–8 Minuten goldbraun braten. Auf Küchenpapier abtropfen lassen. Die restliche Marinade zuletzt für 30 Sekunden in die Pfanne geben, kurz einkochen lassen und über den Tofu träufeln oder in die Brühe rühren.",
+       "Optional Rindfleisch vorbereiten: Das Fleisch quer zur Faser in sehr dünne Scheiben schneiden (gut gekühlt gelingt das leichter). Mit Sojasauce, Stärke und 1 TL Öl vermengen und 10 Minuten ruhen lassen. Eine Pfanne sehr heiß werden lassen, 1 EL Öl zugeben und das Fleisch in zwei Portionen jeweils nur 30–60 Sekunden scharf anbraten. Beiseitestellen. Es gart in der heißen Suppe nach.",
+       "Nudeln kochen: In einem separaten Topf reichlich Wasser aufkochen und die Nudeln nach Packungsanweisung bissfest garen. Abgießen und kurz abtropfen lassen. Nicht in der Brühe kochen, sonst wird sie trüb und stärkig, und die Nudeln quellen beim Warten auf.",
+       "Gemüse garen: Die Brühe durch ein Sieb gießen, die Gewürze entsorgen (die Pilze können dünn geschnitten als Einlage dienen). Brühe wieder zum Köcheln bringen, abschmecken und bei Bedarf mit Salz, Sojasauce oder etwas Essig nachwürzen. Möhrenscheiben 2 Minuten, Pak Choi weitere 1–2 Minuten und Sojasprossen die letzten 30 Sekunden in der Brühe garen. Das Gemüse soll noch Biss haben.",
+       "Anrichten: Die Nudeln auf vier tiefe Schüsseln verteilen, Gemüse darauflegen und mit der heißen Brühe übergießen. Den knusprigen Tofu (und/oder das Rindfleisch) obenauf setzen, damit er nicht einweicht. Mit Frühlingszwiebeln, Koriander, Sesam und Chiliöl bestreuen. Limettenspalten dazu reichen und sofort servieren."
+      ],
+      "tips": [
+       "Für die beste Tofu-Textur: Tofu einmal einfrieren, über Nacht im Kühlschrank auftauen und dann pressen. Er wird porös, schwammiger im Biss und saugt Marinade und Brühe noch besser auf.",
+       "Fester Tofu (Natur) ist ideal. Seidentofu ist für diese Suppe zu weich zum Braten. Räuchertofu funktioniert ebenfalls: Dann die Marinade etwas milder halten und weniger Sojasauce nehmen.",
+       "Tofu immer getrennt von der Suppe aufbewahren und erst im letzten Moment in die Schüssel geben. So bleibt die Kruste knusprig. Wer ihn weicher mag, lässt ihn 2–3 Minuten in der Brühe ziehen.",
+       "Ohne viel Fett: Die panierten Tofuwürfel mit 1 EL Öl vermengen und im Backofen bei 220 °C Ober-/Unterhitze oder in der Heißluftfritteuse bei 200 °C etwa 18–22 Minuten backen, zwischendurch einmal wenden.",
+       "Schmorvariante: Gebratenen Tofu zusammen mit 100 ml der Brühe, 1 TL Sojasauce und etwas Chili 5 Minuten in der Pfanne einkochen lassen. Das Ergebnis ist saftig, würzig und leicht glasiert.",
+       "Die Brühe lässt sich bis zu 3 Tage im Voraus kochen oder portionsweise einfrieren. Nudeln, Tofu und Gemüse immer frisch zubereiten.",
+       "Für mehr Schärfe: Chiliöl, Sambal Oelek oder ein paar Scheiben frische Chili direkt in die Schüssel geben, statt die Brühe scharf zu machen. So kann jeder selbst dosieren."
+      ]
+     }
+    },
+    {
+     "slug": "gebratener-tofu-chop-suey",
+     "title": "Gebratener Tofu Chop Suey",
+     "image": "/img/muenchen/tofu/d5.jpg",
+     "restaurants": [
+      {
+       "name": "Wok",
+       "address": "Kreillerstraße 160a 81825 München",
+       "lat": 48.1240024,
+       "lon": 11.6562721,
+       "placeId": "ChIJmUkHLQLgnUcR7OzVqludENk",
+       "website": "https://www.woksushibar-muenchen.de/",
+       "menuUrl": "https://www.woksushibar-muenchen.de/",
+       "menuName": "Gebratener Tofu Chop Suey (vegetarisch)",
+       "role": "hauptgericht",
+       "price": 11.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Knusprig gebratener Tofu trifft auf knackiges Wok-Gemüse und eine glänzende, würzige Sauce. Das ist meine eigene, alltagstaugliche Variante des Klassikers, den man so oder ähnlich auf vielen Speisekarten findet, kein Restaurant-Originalrezept. Mit der Press- und Stärketechnik wird der Tofu außen kross und innen zart, und das Gericht gelingt auch in einer großen Pfanne.",
+      "prep_minutes": 35,
+      "cook_minutes": 20,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Knusprig gebratener Tofu",
+        "items": [
+         "500 g fester Natur-Tofu (z. B. aus dem Bio- oder Asia-Laden)",
+         "2 EL Sojasauce",
+         "1 TL geröstetes Sesamöl",
+         "1 TL Reisessig oder Limettensaft",
+         "1 Prise schwarzer Pfeffer",
+         "3 EL Speisestärke (Mais- oder Kartoffelstärke)",
+         "3 EL neutrales Öl zum Braten (z. B. Raps- oder Erdnussöl)"
+        ]
+       },
+       {
+        "group": "Buntes Wok-Gemüse",
+        "items": [
+         "2 Karotten",
+         "1 rote Paprika",
+         "1 gelbe Paprika",
+         "250 g Champignons",
+         "200 g Zuckerschoten",
+         "2 Pak Choi (oder 1/4 Chinakohl)",
+         "150 g Sojasprossen",
+         "4 Frühlingszwiebeln",
+         "3 Knoblauchzehen",
+         "1 daumengroßes Stück Ingwer",
+         "2 EL neutrales Öl zum Braten"
+        ]
+       },
+       {
+        "group": "Chop-Suey-Sauce",
+        "items": [
+         "250 ml Gemüsebrühe",
+         "4 EL Sojasauce",
+         "2 EL vegetarische Austernsauce (Pilzsauce)",
+         "1 EL Reisessig",
+         "1 TL Zucker oder Agavendicksaft",
+         "1 EL Speisestärke, in 3 EL kaltem Wasser angerührt",
+         "1 TL geröstetes Sesamöl",
+         "Pfeffer nach Geschmack"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "300 g Jasminreis (roh gewogen)",
+         "2 EL geröstete Sesamsamen",
+         "Einige Stängel Koriander oder Thai-Basilikum (optional)",
+         "Chiliflocken oder Sambal Oelek (optional)"
+        ]
+       }
+      ],
+      "steps": [
+       "Tofu vorbereiten und pressen: Den Tofu aus der Packung nehmen und das Wasser abgießen. Den Block in ein sauberes Küchentuch oder in mehrere Lagen Küchenpapier wickeln, auf ein Brett legen und mit einem schweren Topf oder einer Pfanne beschweren. 20 bis 30 Minuten pressen lassen. So verliert der Tofu überschüssiges Wasser, nimmt später Marinade auf und wird beim Braten knusprig statt matschig.",
+       "Tofu schneiden: Den gepressten Tofu in etwa 2 cm große Würfel schneiden. Würfel in dieser Größe haben genug Biss, bekommen eine schöne Kruste und zerfallen im Wok nicht so leicht. Wer es feiner mag, schneidet 1 cm dicke Rechtecke.",
+       "Tofu marinieren: Die Würfel in eine Schüssel geben und mit 2 EL Sojasauce, Sesamöl, Reisessig und Pfeffer vorsichtig mischen. 10 Minuten ziehen lassen. Nicht zu lange marinieren, sonst wird die Oberfläche wieder feucht und die Kruste gelingt schlechter.",
+       "Reis aufsetzen: Den Jasminreis in einem Sieb kalt abspülen, bis das Wasser fast klar ist. Mit der 1,5-fachen Menge Wasser (ca. 450 ml) und einer Prise Salz aufkochen, zugedeckt bei kleinster Hitze etwa 12 Minuten quellen lassen und dann 5 Minuten ohne Hitze ruhen lassen.",
+       "Gemüse vorbereiten: Karotten schälen und in dünne Streifen oder schräge Scheiben schneiden. Paprika in Streifen, Champignons in Scheiben, Zuckerschoten halbieren (nur bei Bedarf Fäden abziehen). Pak Choi in Streifen schneiden und die weißen Stiele von den grünen Blättern trennen. Frühlingszwiebeln in Ringe schneiden, das Weiße und das Grüne getrennt halten. Knoblauch fein hacken, Ingwer schälen und fein reiben. Sojasprossen kurz abspülen und abtropfen lassen.",
+       "Sauce anrühren: Brühe, Sojasauce, Austernsauce, Reisessig, Zucker, Sesamöl und Pfeffer in einer Schüssel verrühren. Die angerührte Stärke separat bereitstellen. Beim Wok-Kochen geht alles schnell, deshalb sollte alles griffbereit stehen.",
+       "Tofu in Stärke wenden: Die marinierten Tofuwürfel in eine Schüssel geben, die 3 EL Speisestärke darüberstreuen und vorsichtig schwenken, bis jeder Würfel dünn und gleichmäßig bedeckt ist. Überschüssige Stärke abklopfen. Die dünne Stärkeschicht ist das Geheimnis für eine knusprige Kruste, die auch in der Sauce nicht sofort weich wird.",
+       "Tofu knusprig braten: Eine große beschichtete Pfanne oder den Wok stark erhitzen und 3 EL Öl zugeben. Die Tofuwürfel in einer Lage einlegen, nicht überfüllen, bei Bedarf in zwei Portionen braten. Bei mittlerer bis hoher Hitze 2 bis 3 Minuten ruhig braten, ohne zu rühren, bis sich eine goldene Kruste gelöst hat. Dann wenden und rundherum insgesamt 6 bis 8 Minuten goldbraun braten. Den Tofu herausnehmen und auf Küchenpapier abtropfen lassen.",
+       "Gemüse anbraten: Im selben Wok 2 EL Öl erhitzen. Zuerst Karotten und die weißen Pak-Choi-Stiele 2 Minuten unter Rühren braten, dann Paprika und Champignons zugeben und weitere 2 bis 3 Minuten braten. Die Hitze bleibt hoch, damit das Gemüse brät und nicht dünstet. Die Champignons sollen etwas Farbe bekommen.",
+       "Aromaten und Rest: Knoblauch, Ingwer und das Weiße der Frühlingszwiebeln zugeben und 30 Sekunden mitbraten, bis es duftet. Zuckerschoten, Pak-Choi-Blätter und Sojasprossen zufügen und 1 Minute unter Rühren braten.",
+       "Sauce binden: Die Sauce in den Wok gießen und kurz aufkochen lassen. Die Stärke nochmals durchrühren (sie setzt sich schnell ab), unter Rühren einlaufen lassen und etwa 1 Minute köcheln, bis die Sauce glänzt und leicht cremig bindet. Mit Sojasauce, Essig oder Pfeffer abschmecken.",
+       "Tofu zurückgeben: Den gebratenen Tofu erst jetzt zum Gemüse geben und nur 30 bis 60 Sekunden vorsichtig schwenken, damit er heiß wird und die Sauce aufnimmt, aber knusprig bleibt. Nicht lange rühren, sonst bricht er.",
+       "Anrichten: Den Reis mit einer Gabel auflockern und auf Teller oder Schalen verteilen. Das Tofu-Chop-Suey darauf oder daneben anrichten, mit dem Grün der Frühlingszwiebeln, Sesam und nach Wunsch Koriander und Chili bestreuen. Sofort servieren."
+      ],
+      "tips": [
+       "Wenn du eine Tofupresse hast, nutze sie. Ohne Presse reicht ein beschwertes Küchentuch. Je trockener der Tofu, desto knuspriger wird er.",
+       "Tiefgekühlter und wieder aufgetauter Tofu hat eine schwammigere, kernigere Textur und nimmt Marinade besonders gut auf. Einfach über Nacht einfrieren, auftauen und gut ausdrücken.",
+       "Seidentofu ist für dieses Gericht ungeeignet. Verwende Natur-Tofu in fester oder extrafester Konsistenz.",
+       "Ist der Tofu beim Braten schwer vom Pfannenboden zu lösen, ist er noch nicht fertig. Eine Kruste löst sich von selbst. Erst dann wenden, am besten mit einem Pfannenwender oder einer Palette.",
+       "Für eine Variante ohne Stärkeüberzug kannst du den Tofu im Ofen bei 220 °C Ober-/Unterhitze etwa 25 Minuten backen und zweimal wenden. Er wird dann weniger knusprig, aber fettärmer.",
+       "Das Gemüse kannst du nach Saison austauschen: Brokkoli, Mangold, Lauch, Mais oder Wasserkastanien passen gut. Hartes Gemüse zuerst, zartes zuletzt in den Wok geben.",
+       "Für eine glutenfreie Version nimmst du Tamari statt Sojasauce und eine glutenfreie Pilzsauce. Die Austernsauce kannst du auch durch etwas mehr Sojasauce und eine Prise Zucker ersetzen.",
+       "Reste lassen sich 1 bis 2 Tage im Kühlschrank aufbewahren. Tofu und Gemüse in einer Pfanne kurz aufwärmen, der Tofu wird dann aber weicher."
+      ]
+     }
+    },
+    {
+     "slug": "kimchi-mit-fermentiertem-tofu",
+     "title": "Kimchi mit fermentiertem Tofu",
+     "image": "/img/muenchen/tofu/d6.jpg",
+     "restaurants": [
+      {
+       "name": "Nióu",
+       "address": "",
+       "lat": 48.1210052,
+       "lon": 11.5425322,
+       "placeId": "ChIJ43JToSXfnUcRh2fOD5z1jmQ",
+       "website": "https://www.niougastro.com/",
+       "menuUrl": "https://www.niougastro.com/menue/",
+       "menuName": "Korea Kimchi/韓國泡菜",
+       "role": "beilage",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Diese Kimchi-Pfanne ist meine alltagstaugliche Hausversion, inspiriert von Gerichten wie Korea Kimchi, die auf Münchner Speisekarten stehen. Sie ist kein Restaurantrezept, sondern eine eigene Interpretation. Knusprig gebratener Tofu wird in fermentiertem Tofu (Furu) mariniert und mit einer cremig-würzigen Furu-Sauce serviert. Dazu gibt es herzhaft-säuerliches Kimchi und Reis.",
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Tofu mit Furu-Marinade",
+        "items": [
+         "500 g fester Naturtofu",
+         "2 Würfel fermentierter Tofu (Furu, rot oder weiß, aus dem Glas)",
+         "1 EL Lake aus dem Furu-Glas (ersatzweise Wasser)",
+         "1 EL helle Sojasauce",
+         "1 TL geröstetes Sesamöl",
+         "1 TL Zucker",
+         "2 EL Speisestärke",
+         "3 EL neutrales Öl zum Braten"
+        ]
+       },
+       {
+        "group": "Furu-Creme zum Servieren",
+        "items": [
+         "3 Würfel fermentierter Tofu (Furu)",
+         "3 EL Kimchi-Saft aus dem Glas (ersatzweise Wasser)",
+         "1 TL Reisessig",
+         "1 TL Honig oder Zucker",
+         "1 TL geröstetes Sesamöl",
+         "1 Prise Gochugaru (koreanische Chiliflocken), optional"
+        ]
+       },
+       {
+        "group": "Kimchi-Pfanne",
+        "items": [
+         "400 g reifes, gut säuerliches Kimchi (Chinakohl), grob gehackt",
+         "100 ml Kimchi-Saft aus dem Glas",
+         "1 mittelgroße Zwiebel, in Streifen",
+         "2 Knoblauchzehen, fein gehackt",
+         "1 daumengroßes Stück Ingwer, fein gerieben",
+         "1 EL Gochugaru (nach Schärfewunsch)",
+         "1 EL Gochujang (koreanische Chilipaste), optional",
+         "1 TL Sojasauce",
+         "1 TL Zucker",
+         "2 EL neutrales Öl",
+         "1 EL geröstetes Sesamöl",
+         "100 ml Wasser"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "300 g Jasminreis oder Sushireis (Rohgewicht)",
+         "3 Frühlingszwiebeln, in feinen Ringen",
+         "1 EL geröstete Sesamsamen",
+         "Optional: 1 Nori-Blatt, in Streifen geschnitten"
+        ]
+       }
+      ],
+      "steps": [
+       "Tofu vorbereiten: Den Tofu aus der Verpackung nehmen und abtropfen lassen. Zwischen mehrere Lagen Küchenpapier oder ein sauberes Geschirrtuch legen, mit einem Brett und einem Gewicht (zum Beispiel einer Konservendose oder einem Topf) beschweren und 20 Minuten pressen. So verliert er Wasser, nimmt die Marinade besser auf und wird später knuspriger.",
+       "Tofu schneiden: Den gepressten Tofu in etwa 2 cm große Würfel oder in 1,5 cm dicke Scheiben schneiden. Würfel lassen sich leichter wenden. Scheiben sehen auf dem Teller eleganter aus und werden außen schön flächig knusprig.",
+       "Furu-Marinade anrühren: Die 2 Würfel Furu in einer Schüssel mit einer Gabel zu einer glatten Paste zerdrücken. Lake, Sojasauce, Sesamöl und Zucker einrühren. Furu ist salzig, kräftig und leicht käsig-umami. Deshalb braucht die Marinade nur wenig Sojasauce. Die Paste sollte streichfähig sein. Ist sie zu fest, einen Schluck Wasser ergänzen.",
+       "Tofu marinieren: Den Tofu vorsichtig in der Marinade wenden, bis alle Seiten bedeckt sind. Mindestens 15 Minuten ziehen lassen, besser 30 Minuten. Wer vorausplant, lässt ihn abgedeckt im Kühlschrank bis zu 12 Stunden marinieren. Länger ist nicht nötig, sonst wird der Tofu sehr salzig.",
+       "Reis aufsetzen: Den Reis wie auf der Packung beschrieben waschen und kochen. Er ist die milde Basis, die Kimchi und Furu ausgleicht.",
+       "Furu-Creme zubereiten: Die 3 Würfel Furu mit Kimchi-Saft, Reisessig, Honig und Sesamöl glatt rühren, am besten mit einem kleinen Schneebesen oder Stabmixer. Die Creme soll etwa die Konsistenz von dickflüssigem Joghurt haben. Bei Bedarf esslöffelweise Wasser zugeben. Mit einer Prise Gochugaru bestreuen und beiseitestellen.",
+       "Tofu knusprig braten: Die Tofustücke leicht abstreifen, aber nicht abwaschen. Dünn in der Speisestärke wenden und überschüssige Stärke abklopfen. Das Öl in einer großen beschichteten Pfanne bei mittlerer bis hoher Hitze erhitzen. Den Tofu mit Abstand einlegen und 3 bis 4 Minuten pro Seite braten, bis er goldbraun ist. Nicht zu früh wenden, sonst löst sich die Kruste. Danach auf Küchenpapier abtropfen lassen. Bei Bedarf in zwei Portionen braten, damit die Pfanne nicht überfüllt ist.",
+       "Kimchi-Pfanne kochen: Die Pfanne kurz auswischen. Das Öl bei mittlerer Hitze erhitzen und die Zwiebel 3 Minuten anbraten. Knoblauch und Ingwer zugeben und 30 Sekunden mitbraten. Kimchi, Gochugaru und optional Gochujang einrühren und 4 bis 5 Minuten braten, bis das Kimchi leicht Farbe nimmt und der Duft intensiver wird.",
+       "Abschmecken: Kimchi-Saft, Wasser, Sojasauce und Zucker zugeben und 8 bis 10 Minuten bei mittlerer Hitze leise köcheln lassen, bis die Flüssigkeit fast eingekocht ist. Das Kimchi wird dadurch weicher und runder im Geschmack. Zum Schluss das Sesamöl einrühren. Erst jetzt abschmecken, denn Kimchi und Furu bringen bereits viel Salz mit. Ist es zu sauer, hilft eine Prise Zucker. Ist es zu scharf, hilft etwas mehr Reis oder Furu-Creme.",
+       "Anrichten: Den Reis in Schalen verteilen. Die Kimchi-Pfanne daneben oder darauf geben und den knusprigen Tofu darauflegen. Die Furu-Creme in Klecksen oder Streifen darübergeben oder separat reichen. Mit Frühlingszwiebeln, Sesam und optional Nori bestreuen. Sofort servieren, solange der Tofu noch knusprig ist."
+      ],
+      "tips": [
+       "Furu gibt es in gut sortierten Asia-Läden, oft im Kühlregal oder bei den Eingemachten. Es ist auch als Doufu Ru oder Sufu bekannt. Rote Furu (mit Reishefe) ist würziger, weiße milder. Beide funktionieren, mit weißer wird die Creme heller und sanfter.",
+       "Furu ist ein Würzmittel, kein Tofu zum Essen in großen Stücken. Dosiere lieber vorsichtig und taste dich heran. Du kannst jederzeit nachwürzen, aber kaum entsalzen.",
+       "Für noch knusprigeren Tofu die Würfel nach dem Marinieren 5 Minuten auf Küchenpapier ruhen lassen. Die Stärke soll nur einen dünnen Film bilden, sonst wird die Kruste teigig.",
+       "Alternative ohne Furu: Tofu 1 bis 2 Tage in einer Mischung aus 2 EL Doenjang oder heller Misopaste, 1 EL Sojasauce, 1 TL Zucker und etwas Wasser im Kühlschrank marinieren. Das ist keine echte Furu-Fermentation, bringt aber ähnlich tiefen Umami-Geschmack. Die Paste vor dem Braten abstreifen.",
+       "Frisches, mildes Kimchi wird besser, wenn du beim Kochen einen halben Teelöffel Zucker und einen Schuss Essig oder Kimchi-Saft zugibst. Sehr reifes Kimchi braucht dagegen kaum Zusätze.",
+       "Zum Aufwärmen die Kimchi-Pfanne separat erhitzen. Tofu im Ofen oder in der Pfanne kurz nachknuspern, die Creme erst danach dazugeben."
+      ]
+     }
+    },
+    {
+     "slug": "sommerrollen-mit-tofu",
+     "title": "Sommerrollen mit Tofu",
+     "image": "/img/muenchen/tofu/d7.jpg",
+     "restaurants": [
+      {
+       "name": "TiVu",
+       "address": "Rumfordstraße 14 80469 München",
+       "lat": 48.1333315,
+       "lon": 11.5772167,
+       "placeId": "ChIJod1XW3jfnUcRu5Jp82m8prU",
+       "website": "https://www.tivu-restaurant.de/",
+       "menuUrl": "https://www.tivu-restaurant.de/_files/ugd/ef0258_60aa0dffb9714018a8e401e24f3ceb65.pdf",
+       "menuName": "SUMMER ROLLS I Tofu, Reisnudeln, Salat mit Hoisin Soße",
+       "role": "hauptgericht",
+       "price": 10,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "aleno": "https://mytools.aleno.me/reservations/v2.0/reservations.html?k=eyJrIjoid2l2dTVrM2lsNm15cnBiOWlwdzZ4bmViajhycnVkaWRpZ280bGZwODBsbzlhNGlweTEiLCJyIjoiUWRzTGRIV1k4NEVFUkd6M0YiLCJzIjoiaHR0cHM6Ly9teXRvb2xzLmFsZW5vLm1lLyJ9"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Frische Sommerrollen mit goldbraun gebratenem Marinade-Tofu, zarten Reisnudeln, knackigem Salat und Kräutern, dazu eine schnelle Hoisin-Dip-Soße. Das Gericht ist von Speisekarten-Klassikern wie „Summer Rolls mit Tofu, Reisnudeln, Salat und Hoisin-Soße“ inspiriert, aber ein eigenes, alltagstaugliches Rezept. Besonders ausführlich erkläre ich den Tofu: pressen, marinieren und braten, damit er außen knusprig und innen saftig wird.",
+      "prep_minutes": 40,
+      "cook_minutes": 15,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Marinierter Tofu (Schwerpunkt)",
+        "items": [
+         "400 g fester Naturtofu (zwei Packungen à 200 g)",
+         "3 EL Sojasauce",
+         "1 EL Reisessig oder Limettensaft",
+         "1 TL geröstetes Sesamöl",
+         "1 TL Ahornsirup oder Zucker",
+         "1 Knoblauchzehe, fein gerieben",
+         "1 TL frischer Ingwer, fein gerieben",
+         "1 EL Speisestärke zum Wenden",
+         "2–3 EL neutrales Öl zum Braten (z. B. Raps- oder Sonnenblumenöl)"
+        ]
+       },
+       {
+        "group": "Füllung",
+        "items": [
+         "12 Reispapierblätter (ca. 22 cm Durchmesser)",
+         "100 g Reisnudeln (Vermicelli, dünn)",
+         "1 Romanasalat-Herz oder 1 kleiner Kopfsalat (ca. 150 g Blätter)",
+         "2 mittelgroße Karotten",
+         "½ Salatgurke",
+         "3 Frühlingszwiebeln",
+         "1 kleines Bund Minze",
+         "1 kleines Bund Koriander oder Thai-Basilikum (wahlweise beides gemischt)"
+        ]
+       },
+       {
+        "group": "Hoisin-Soße zum Dippen",
+        "items": [
+         "4 EL Hoisin-Soße",
+         "1 EL Limettensaft",
+         "1 EL warmes Wasser",
+         "1 TL Sojasauce",
+         "½ TL Sriracha oder Chilisoße (optional)",
+         "2 EL gehackte, geröstete Erdnüsse zum Bestreuen (optional)"
+        ]
+       }
+      ],
+      "steps": [
+       "Tofu pressen (ca. 20–30 Minuten): Den Tofu aus der Packung nehmen und die Flüssigkeit abgießen. Die Blöcke in ein sauberes Küchentuch wickeln, auf ein Brett legen und mit einem zweiten Brett oder Teller beschweren, z. B. mit zwei Konservendosen oder einem schweren Topf. So wird überschüssiges Wasser herausgedrückt. Das ist der wichtigste Schritt für knusprigen Tofu, der die Marinade gut aufnimmt und beim Braten nicht spritzt.",
+       "Währenddessen die Marinade anrühren: Sojasauce, Reisessig, Sesamöl, Ahornsirup, geriebenen Knoblauch und Ingwer in einer flachen Schale verrühren.",
+       "Tofu schneiden: Den gepressten Tofu trocken tupfen und in Stäbchen von etwa 1 cm Dicke und 8–9 cm Länge schneiden. Etwa so lang wie die Rolle breit wird, damit nichts herausschaut. Pro Rolle werden ca. 3 Stäbchen gebraucht, also insgesamt rund 36 Stück.",
+       "Tofu marinieren (15 Minuten): Die Stäbchen vorsichtig in die Marinade legen und wenden. Mindestens 15 Minuten ziehen lassen, gern auch 1–2 Stunden im Kühlschrank. Zwischendurch einmal behutsam wenden, damit alle Seiten Geschmack abbekommen.",
+       "Tofu für die Kruste vorbereiten: Die Stäbchen leicht abtropfen lassen und in einer Schale mit der Speisestärke vorsichtig wenden, bis sie hauchdünn überzogen sind. Die restliche Marinade nicht wegschütten, sie kann später in den Dip oder über die Nudeln.",
+       "Tofu braten (8–10 Minuten): Das Öl in einer großen beschichteten oder gusseisernen Pfanne bei mittlerer bis hoher Hitze erhitzen. Die Tofustäbchen mit etwas Abstand einlegen und pro Seite 2–3 Minuten braten, bis sie goldbraun und an den Kanten knusprig sind. Nicht zu oft wenden, sonst löst sich die Kruste. Eventuell in zwei Portionen braten. Auf Küchenpapier abtropfen und mindestens 5 Minuten abkühlen lassen, denn heißer Tofu macht das Reispapier klebrig und lässt es reißen.",
+       "Alternative aus dem Backofen: Die Stäbchen mit 1 EL Öl vermengen, auf ein mit Backpapier belegtes Blech legen und bei 200 °C Ober-/Unterhitze (180 °C Umluft) 20–25 Minuten backen. Nach der Hälfte der Zeit wenden. Der Tofu wird dann etwas fester und trockener, aber ohne Pfannenfett.",
+       "Nudeln vorbereiten: Die Reisnudeln nach Packungsangabe in heißem Wasser einweichen oder kurz kochen (meist 3–5 Minuten). Abgießen, kalt abspülen, gut abtropfen lassen und mit der Schere ein- bis zweimal kürzen, damit sie sich leichter rollen lassen.",
+       "Gemüse und Kräuter vorbereiten: Karotten und Gurke in feine Streifen schneiden oder hobeln, Frühlingszwiebeln längs in dünne Streifen schneiden. Salat waschen, gut trocknen und die dicken Mittelrippen flach schneiden. Minze und Koriander zupfen.",
+       "Hoisin-Soße anrühren: Hoisin, Limettensaft, Wasser, Sojasauce und nach Wunsch Sriracha glatt rühren. Bei Bedarf mit etwas mehr Wasser verdünnen, bis sie gut dippt. In Schälchen füllen und mit Erdnüssen bestreuen.",
+       "Rollstation einrichten: Eine große flache Schale oder einen Teller mit lauwarmem Wasser füllen, daneben ein feuchtes Küchentuch oder Brett als Unterlage. Alle Zutaten in Reichweite stellen.",
+       "Rollen: Ein Reispapierblatt 5–10 Sekunden ins Wasser tauchen, bis es gerade biegsam ist. Es wird auf der Unterlage von selbst weich. Im unteren Drittel zuerst Salat, dann etwas Nudeln, Karotte, Gurke, Frühlingszwiebel und Kräuter legen. Obenauf 3 Tofustäbchen setzen.",
+       "Das untere Ende des Blatts über die Füllung klappen, die Seiten einschlagen und die Rolle fest aufrollen. Nicht überfüllen, sonst reißt das Papier. Die fertige Rolle mit der Naht nach unten ablegen und die Rollen nicht aneinander stoßen lassen, sonst kleben sie zusammen. Mit den restlichen Zutaten wiederholen, bis 12 Rollen fertig sind.",
+       "Servieren: Die Sommerrollen halbieren oder ganz servieren und mit der Hoisin-Soße zum Dippen reichen. Sofort essen oder bis zum Servieren mit einem feuchten Tuch abdecken."
+      ],
+      "tips": [
+       "Fester Tofu (Naturtofu, „fest“ oder „extra fest“) eignet sich am besten. Seidentofu zerfällt beim Pressen und Braten. Räuchertofu ist eine schnelle Alternative, dann kann das Marinieren kürzer ausfallen.",
+       "Wer Tofu vorbereiten will: Gepresst, mariniert und gebraten hält er sich im Kühlschrank 2–3 Tage. Vor dem Rollen auf Zimmertemperatur bringen oder kurz in der Pfanne aufknuspern.",
+       "Für mehr Knusprigkeit den Tofu nach dem Marinieren wirklich gut abtropfen lassen und die Pfanne vorheizen. Zu viel Flüssigkeit in der Pfanne macht die Kruste weich.",
+       "Das Reispapier nur kurz einweichen. Es soll beim Rollen noch leicht fest sein und zieht in der Füllung nach.",
+       "Für mehr Biss und Geschmack passen gehackte Erdnüsse, Röstzwiebeln, Mango- oder Avocadostreifen in die Füllung.",
+       "Die Rollen schmecken frisch am besten. Zum Aufbewahren (bis ca. 4 Stunden) einzeln in ein feuchtes Küchentuch wickeln oder mit Frischhaltefolie umhüllen, damit sie nicht austrocknen oder verkleben."
+      ]
+     }
+    },
+    {
+     "slug": "ramen-mit-gebratenem-tofu",
+     "title": "Ramen mit gebratenem Tofu",
+     "image": "/img/muenchen/tofu/d8.jpg",
+     "restaurants": [
+      {
+       "name": "Honghong Ramen",
+       "address": "Müllerstraße 51 80469 München",
+       "lat": 48.1319778,
+       "lon": 11.5672907,
+       "placeId": "ChIJQxEIKgDfnUcRbbrJhW8a7OM",
+       "website": "https://www.honghongramen-munchen.de",
+       "menuUrl": "https://www.honghongramen-munchen.de/",
+       "menuName": "Ramen mit Shiitake und gebratenen Tofu (pikant)",
+       "role": "hauptgericht",
+       "price": 13.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Diese Ramen-Schüssel mit knusprigem Tofu, gebratenen Shiitake und würziger Chili-Miso-Brühe ist meine eigene Alltagsversion eines Gerichts, das ähnlich auf vielen Münchner Speisekarten steht. Der Tofu wird gepresst, mariniert, in Stärke gewendet und goldbraun gebraten. So bleibt er auch in der heißen Brühe angenehm knusprig. Die Brühe ist in 30 Minuten fertig und die Schärfe lässt sich einfach anpassen.",
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Knuspriger Tofu",
+        "items": [
+         "500 g fester Tofu (Naturtofu, nicht Seidentofu)",
+         "3 EL Speisestärke (Mais- oder Kartoffelstärke)",
+         "2 EL helle Sojasauce",
+         "1 TL Reisessig",
+         "1 TL geröstetes Sesamöl",
+         "1 Knoblauchzehe, fein gerieben",
+         "1/2 TL Chiliflocken",
+         "1/4 TL Salz",
+         "4 EL neutrales Öl zum Braten (z. B. Raps- oder Sonnenblumenöl)"
+        ]
+       },
+       {
+        "group": "Glasur für den Tofu (zum Schluss)",
+        "items": [
+         "1 EL Sojasauce",
+         "1 TL Ahornsirup oder Zucker",
+         "1 TL Chili-Bohnenpaste (Doubanjiang) oder Sambal Oelek"
+        ]
+       },
+       {
+        "group": "Pikante Miso-Brühe",
+        "items": [
+         "15 g getrocknete Shiitake",
+         "1,6 l heißes Wasser",
+         "2 EL neutrales Öl",
+         "4 Knoblauchzehen, fein gehackt",
+         "1 daumengroßes Stück Ingwer, fein gehackt",
+         "Weiße Teile von 3 Frühlingszwiebeln, in Ringen",
+         "2 EL Chili-Bohnenpaste (Doubanjiang) oder 1 EL Sambal Oelek",
+         "3 EL helle Miso-Paste",
+         "1 EL Tahini (Sesampaste)",
+         "3 EL Sojasauce",
+         "1 EL Reisessig",
+         "1 TL Zucker",
+         "1 Stück Kombu (ca. 5 cm, optional)"
+        ]
+       },
+       {
+        "group": "Shiitake und Gemüse",
+        "items": [
+         "250 g frische Shiitake",
+         "1 EL neutrales Öl",
+         "1 Prise Salz",
+         "2 Pak Choi, längs geviertelt",
+         "Grüne Teile der Frühlingszwiebeln, in feinen Ringen"
+        ]
+       },
+       {
+        "group": "Nudeln und Toppings",
+        "items": [
+         "400 g frische Ramen-Nudeln (oder 320 g getrocknete)",
+         "4 weich gekochte Eier (optional, dann nicht vegan)",
+         "1 EL geröstete Sesamsamen",
+         "1 Blatt Nori, in Streifen (optional)",
+         "Chiliöl nach Geschmack"
+        ]
+       }
+      ],
+      "steps": [
+       "Tofu pressen: Den Tofu aus der Packung nehmen und das Wasser abgießen. Den Block in ein sauberes Küchentuch oder mehrere Lagen Küchenpapier wickeln, auf ein Brett legen und mit einem schweren Topf oder einer Pfanne beschweren. 20 bis 30 Minuten ruhen lassen. Der Tofu verliert dabei Wasser, wird fester und nimmt Marinade besser auf. Außerdem spritzt er später weniger und wird knuspriger.",
+       "Getrocknete Shiitake einweichen: Die Pilze in eine Schüssel geben und mit 1,6 l heißem Wasser übergießen. Während der Tofu presst, mindestens 20 Minuten ziehen lassen. Das Einweichwasser wird die Basis der Brühe, also nicht wegschütten.",
+       "Tofu schneiden: Den gepressten Tofu in 2 cm große Würfel schneiden. Wer es besonders knusprig mag, schneidet ihn in 1 cm dicke Scheiben, denn die haben mehr Oberfläche. Beim Schneiden nicht zerdrücken.",
+       "Tofu marinieren: Sojasauce, Reisessig, Sesamöl, Knoblauch, Chiliflocken und Salz in einer Schüssel verrühren. Den Tofu vorsichtig untermischen und 10 Minuten marinieren. Nicht länger als 20 Minuten, sonst wird er zu salzig und zu feucht für eine knusprige Kruste.",
+       "Tofu in Stärke wenden: Die Speisestärke über den marinierten Tofu streuen und die Schüssel leicht schwenken, bis jedes Stück rundum hauchdünn bedeckt ist. Überschüssige Stärke abklopfen. Ist der Tofu zu nass, sodass die Stärke klumpt, einfach einen weiteren Teelöffel Stärke zugeben. Die Stärke bildet beim Braten die knusprige Hülle.",
+       "Tofu braten: Das Öl in einer großen, beschichteten oder gusseisernen Pfanne bei mittelstarker bis hoher Hitze erhitzen. Es ist heiß genug, wenn ein Tofustück sofort zischt. Die Stücke mit etwas Abstand einlegen, wenn nötig in zwei Portionen braten. Pro Seite 3 bis 4 Minuten braten und dabei möglichst nicht bewegen, bis sich die Kruste löst und goldbraun ist. Dann erst wenden. Insgesamt dauert das etwa 10 bis 12 Minuten. Die fertigen Stücke auf Küchenpapier abtropfen lassen.",
+       "Brühe ansetzen: Die eingeweichten Shiitake aus dem Wasser nehmen, ausdrücken und in dünne Streifen schneiden. Das Einweichwasser durch ein feines Sieb gießen, damit der Sand zurückbleibt. In einem großen Topf 2 EL Öl erhitzen. Knoblauch, Ingwer und die weißen Frühlingszwiebelteile bei mittlerer Hitze 2 Minuten anbraten, bis es duftet. Dann die Chili-Bohnenpaste zugeben und eine weitere Minute braten.",
+       "Brühe würzen: Die geschnittenen Trockenpilze, das Einweichwasser und das Kombu in den Topf geben und alles aufkochen. 15 Minuten leicht köcheln lassen, dann das Kombu entfernen. Miso und Tahini in einer Kelle mit etwas heißer Brühe glatt rühren und in den Topf geben. Sojasauce, Reisessig und Zucker zufügen. Ab jetzt nicht mehr sprudelnd kochen, damit das Miso sein Aroma behält. Abschmecken und bei Bedarf mit Sojasauce oder Chili nachwürzen.",
+       "Frische Shiitake braten: Die Stiele der frischen Pilze entfernen, die Hüte in Scheiben schneiden. In einer Pfanne 1 EL Öl stark erhitzen und die Pilze 4 bis 5 Minuten braten, bis sie Farbe haben. Erst am Ende salzen, damit sie nicht Wasser ziehen und matschig werden.",
+       "Pak Choi und Nudeln garen: In einem großen Topf reichlich Wasser aufkochen. Pak Choi 1 bis 2 Minuten blanchieren und mit einer Zange herausnehmen. Im selben Wasser die Ramen-Nudeln nach Packungsanweisung bissfest garen, in der Regel 2 bis 4 Minuten. Gut abtropfen lassen. Die Nudeln nicht in der Brühe kochen, sonst wird sie trüb und stärkehaltig.",
+       "Tofu glasieren: Kurz vor dem Servieren die Pfanne mit dem Tofu wieder auf mittlere Hitze bringen. Sojasauce, Ahornsirup und Chili-Bohnenpaste verrühren, über den Tofu geben und 30 bis 60 Sekunden schwenken, bis er glänzt und die Glasur haftet. Sofort vom Herd nehmen, sonst brennt der Zucker an.",
+       "Anrichten: Die Nudeln auf vier tiefe Schüsseln verteilen. Die heiße Brühe darübergießen. Tofu, gebratene Shiitake, Pak Choi und halbierte Eier darauf anrichten. Mit grünen Frühlingszwiebeln, Sesam, Nori und nach Wunsch Chiliöl toppen. Sofort essen, damit der Tofu knusprig bleibt."
+      ],
+      "tips": [
+       "Fester Tofu ist ideal. Seidentofu zerfällt beim Braten, Räuchertofu funktioniert ebenfalls, bringt aber ein dominantes Raucharoma mit.",
+       "Wer wenig Zeit hat, kann Tofu auch ohne langes Pressen verwenden. Dann gründlich mit Küchenpapier trockentupfen und die Marinade auf 5 Minuten verkürzen. Die Kruste wird etwas weniger knusprig.",
+       "Tofu ohne Pfanne: Im Ofen bei 220 °C Ober-/Unterhitze etwa 20 bis 25 Minuten backen und einmal wenden. In der Heißluftfritteuse bei 200 °C 12 bis 15 Minuten, zwischendurch schütteln. Mit 1 EL Öl vermengen, dann glasieren.",
+       "Tofu legt man erst in die Schüssel, wenn die Brühe schon darin ist, und serviert sofort. Wer langsam isst, gibt den Tofu am Rand auf eine kleine Beilagenschale oder legt ihn nur halb in die Brühe.",
+       "Für mehr Umami den Tofu in der Marinade mit einem Teelöffel Miso verrühren. Das gibt Tiefe und eine schöne Bräunung.",
+       "Die Schärfe steuert man über die Chili-Bohnenpaste und das Chiliöl am Tisch. Für Kinder oder empfindliche Gaumen die Paste halbieren und Chiliöl separat reichen.",
+       "Meal Prep: Brühe bis zu 3 Tage im Kühlschrank aufbewahren oder einfrieren. Tofu getrennt lagern und vor dem Servieren kurz in der Pfanne oder im Ofen aufknuspern."
+      ]
+     }
+    },
+    {
+     "slug": "tofu-in-masala-currysosse",
+     "title": "Tofu in Masala-Currysoße",
+     "image": "/img/muenchen/tofu/d9.jpg",
+     "restaurants": [
+      {
+       "name": "Indian Cave Munich",
+       "address": "Nikolaistraße 9 80802 München",
+       "lat": 48.1590196,
+       "lon": 11.586599,
+       "placeId": "ChIJqx29PBh1nkcRJcI4_wXb_Os",
+       "website": "https://www.indian-cave-munich.de/",
+       "menuUrl": "https://www.indian-cave-munich.de/upfile/Speisekarte.pdf",
+       "menuName": "Tofu Masala",
+       "role": "hauptgericht",
+       "price": 14.0,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=318519&lang=de-DE"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Tofu Masala steht in ähnlicher Form auf vielen Münchner Speisekarten, zum Beispiel beim Inder. Dieses Rezept ist meine eigene, alltagstaugliche Version für zu Hause und kein Restaurant-Original. Der Tofu wird gepresst, mariniert und knusprig angebraten, damit er in der cremigen, würzigen Tomaten-Kokos-Soße nicht matschig wird.",
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Tofu und Marinade",
+        "items": [
+         "2 Packungen fester Naturtofu à 300 g (insgesamt 600 g)",
+         "1 TL Salz",
+         "½ TL Kurkuma",
+         "1 TL Garam Masala",
+         "1 EL Zitronensaft",
+         "2 EL Speisestärke",
+         "3 EL neutrales Öl zum Braten (z. B. Raps- oder Sonnenblumenöl)"
+        ]
+       },
+       {
+        "group": "Masala-Currysoße",
+        "items": [
+         "2 EL neutrales Öl oder Ghee",
+         "2 mittelgroße Zwiebeln, fein gewürfelt",
+         "3 Knoblauchzehen, fein gehackt",
+         "3 cm frischer Ingwer, fein gerieben",
+         "1 grüne oder rote Chilischote, fein gehackt (nach Geschmack)",
+         "2 EL Tomatenmark",
+         "2 TL gemahlener Koriander",
+         "1 TL gemahlener Kreuzkümmel",
+         "1 TL Paprikapulver edelsüß",
+         "½ TL Kurkuma",
+         "2 TL Garam Masala",
+         "1 Dose gehackte Tomaten (400 g)",
+         "200 ml Kokosmilch",
+         "100 ml Wasser, bei Bedarf mehr",
+         "1 TL Zucker oder Agavendicksaft",
+         "1 TL Salz, nach Geschmack mehr",
+         "1 TL getrocknete Bockshornkleeblätter (Kasuri Methi), optional",
+         "1 EL Zitronen- oder Limettensaft"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "300 g Basmatireis",
+         "1 Handvoll frischer Koriander oder glatte Petersilie",
+         "Optional: Naan, Fladenbrot oder Raita (bei veganer Variante mit Sojajoghurt)"
+        ]
+       }
+      ],
+      "steps": [
+       "Tofu vorbereiten: Die Tofublöcke aus der Packung nehmen und die Flüssigkeit abgießen. Jeden Block in ein sauberes Küchentuch oder mehrere Lagen Küchenpapier wickeln, auf ein Brett legen und mit einem schweren Topf oder einem Buch beschweren. Etwa 20 bis 30 Minuten pressen. So verliert der Tofu überschüssiges Wasser, nimmt die Marinade besser auf und wird beim Braten knuspriger.",
+       "Währenddessen den Reis vorbereiten: Den Basmatireis in einem Sieb unter kaltem Wasser spülen, bis das Wasser fast klar ist. Das entfernt überschüssige Stärke und der Reis wird locker. Den Reis später nach Packungsanleitung garen, meist etwa 1 Teil Reis auf 1,5 bis 2 Teile Wasser, 10 bis 12 Minuten köcheln und 5 Minuten ausquellen lassen.",
+       "Tofu schneiden: Den gepressten Tofu in etwa 2 cm große Würfel schneiden. Die Würfel sollten nicht zu klein sein, sonst zerfallen sie in der Soße. Sie sollten auch nicht zu groß sein, damit sie rundum Farbe bekommen und die Würze aufnehmen.",
+       "Tofu marinieren: Die Würfel in eine große Schüssel geben. Salz, Kurkuma, Garam Masala und Zitronensaft darüberstreuen und vorsichtig vermengen, sodass jeder Würfel Gewürz abbekommt. Die Mischung 10 Minuten ziehen lassen. Danach die Speisestärke darübersieben und behutsam wenden, bis die Würfel rundum leicht bemehlt wirken. Die Stärke bildet beim Braten eine dünne Kruste.",
+       "Tofu knusprig braten: 3 EL Öl in einer großen, beschichteten Pfanne oder Eisenpfanne bei mittelhoher Hitze erhitzen. Die Tofuwürfel in einer Lage einlegen, am besten in zwei Durchgängen, damit sie nicht gedämpft werden. Etwa 3 bis 4 Minuten ohne Rühren braten, bis die Unterseite goldbraun ist und sich leicht löst. Dann wenden und insgesamt 10 bis 12 Minuten rundum goldbraun braten. Den fertigen Tofu auf einen Teller geben und beiseitestellen.",
+       "Soßenbasis ansetzen: In einem breiten Topf oder einer tiefen Pfanne 2 EL Öl oder Ghee bei mittlerer Hitze erhitzen. Die Zwiebeln mit einer Prise Salz 8 bis 10 Minuten goldgelb braten. Sie sollten weich und leicht gebräunt sein, nicht verbrannt. Das gibt der Soße Tiefe und eine natürliche Süße.",
+       "Aromaten und Gewürze: Knoblauch, Ingwer und Chili zu den Zwiebeln geben und 1 Minute unter Rühren braten, bis es duftet. Das Tomatenmark einrühren und 1 bis 2 Minuten mitrösten. Dann Koriander, Kreuzkümmel, Paprika, Kurkuma und 1 TL Garam Masala zugeben und 30 Sekunden rühren. Bei Bedarf 1 bis 2 EL Wasser dazugeben, damit nichts anbrennt.",
+       "Soße kochen: Die gehackten Tomaten und das Wasser zugeben, alles gut verrühren und 10 Minuten bei mittlerer Hitze köcheln lassen. Dann die Kokosmilch einrühren und weitere 5 Minuten leise köcheln lassen. Für eine besonders cremige Soße kann man sie jetzt mit dem Stabmixer kurz pürieren, sie darf aber auch rustikal bleiben.",
+       "Abschmecken: Salz, Zucker und Zitronensaft einrühren. Die Bockshornkleeblätter zwischen den Handflächen zerreiben und dazugeben. Die Soße sollte würzig, leicht säuerlich-fruchtig und rund schmecken. Ist sie zu dick, etwas Wasser zugeben, ist sie zu dünn, ein paar Minuten ohne Deckel einkochen.",
+       "Tofu und Soße zusammenbringen: Den gebratenen Tofu in die Soße geben und vorsichtig unterheben. Mit geschlossenem Deckel bei niedriger Hitze 5 Minuten ziehen lassen. In dieser Zeit nimmt der Tofu Aroma auf und behält trotzdem etwas Biss. Nicht länger kochen, sonst weicht die Kruste auf. Zum Schluss 1 TL Garam Masala einrühren.",
+       "Servieren: Den Tofu Masala mit Basmatireis anrichten und mit gehacktem Koriander oder Petersilie bestreuen. Dazu passen Naan, ein frischer Gurken-Tomaten-Salat oder Raita."
+      ],
+      "tips": [
+       "Tofu-Sorte: Greife zu festem Naturtofu, nicht zu Seidentofu und auch nicht zu Räuchertofu, wenn du ein klassisches Masala-Aroma möchtest. Seidentofu zerfällt in der Soße. Räuchertofu funktioniert zwar, überdeckt aber die Gewürze.",
+       "Pressen ohne Tofupresse: Zwei Teller und zwei Konservendosen oder ein gefüllter Topf reichen völlig aus. Wenn es schnell gehen muss, kannst du den Tofu auch schon in Würfel schneiden und 10 Minuten zwischen Küchenpapier ausdrücken.",
+       "Extra-Textur durch Einfrieren: Du kannst den Tofu vorab in der Verpackung einfrieren, über Nacht im Kühlschrank auftauen und dann ausdrücken. Er wird dadurch schwammiger, nimmt Marinade und Soße noch besser auf und bekommt mehr Biss. Das ist ideal, wenn du Tofu-Einsteiger-Skepsis begegnen willst.",
+       "Knusprig statt matschig: Brate den Tofu nicht zu eng, sonst entsteht Dampf. Lass ihn zu Beginn ruhig liegen, bis er sich selbst vom Pfannenboden löst. Dann klebt er nicht und die Kruste reißt nicht auf.",
+       "Backofen-Variante: Die marinierten, bestärkten Würfel mit 2 EL Öl vermengen, auf einem Blech mit Backpapier verteilen und bei 220 °C Ober-/Unterhitze etwa 20 bis 25 Minuten backen, einmal wenden. Das braucht weniger Fett und weniger Aufmerksamkeit.",
+       "Schärfe steuern: Für milde Soße die Chili weglassen oder entkernen. Wer es schärfer mag, gibt am Ende eine Prise Cayennepfeffer oder etwas Chiliflocken dazu.",
+       "Vorbereiten und aufwärmen: Die Soße lässt sich gut einen Tag vorher kochen. Den knusprigen Tofu aber getrennt aufbewahren und erst kurz vor dem Servieren in der heißen Soße ziehen lassen. Reste halten sich im Kühlschrank 2 bis 3 Tage.",
+       "Gemüse ergänzen: Für mehr Gemüse eignen sich Spinat, Erbsen, Paprika oder Blumenkohl. Gib sie etwa 5 bis 8 Minuten vor dem Tofu in die Soße, je nach Garzeit."
+      ]
+     }
+    },
+    {
+     "slug": "wiener-schnitzel-mit-raeuchertofu",
+     "title": "Wiener Schnitzel mit Räuchertofu",
+     "image": "/img/muenchen/tofu/d10.jpg",
+     "restaurants": [
+      {
+       "name": "bodhi",
+       "address": "Ursulastraße 3 80802 München",
+       "lat": 48.1613731,
+       "lon": 11.5906158,
+       "placeId": "ChIJaSD9R2V1nkcRkixZsptEkzA",
+       "website": "https://www.bodhivegan.de/",
+       "menuUrl": "https://www.bodhivegan.de/?page_id=37844",
+       "menuName": "Schnitzel „Wiener Art“ mit Kartoffel-Gurkensalat mit Räuchertofu, Ketchup, Preiselbeeren, Zitrone, Salatbouquet",
+       "role": "hauptgericht",
+       "price": 24.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Ein Klassiker mit Twist: Das Schnitzel nach Wiener Art kommt goldbraun und soufflierend aus der Pfanne, dazu gibt es einen lauwarmen Kartoffel-Gurkensalat mit knusprig gebratenem Räuchertofu. Inspiriert von Münchner Speisekarten, aber komplett frei und alltagstauglich nachgekocht, mit Ketchup, Preiselbeeren, Zitrone und einem kleinen Blattsalat.",
+      "prep_minutes": 35,
+      "cook_minutes": 40,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Schnitzel nach Wiener Art",
+        "items": [
+         "4 Schweineschnitzel aus der Oberschale (je ca. 150–180 g)",
+         "Salz und frisch gemahlener Pfeffer",
+         "80 g Mehl",
+         "3 Eier (Größe M)",
+         "1 EL Milch oder Sahne",
+         "120 g feine Semmelbrösel",
+         "ca. 250 g Butterschmalz oder hoch erhitzbares Pflanzenfett zum Ausbacken"
+        ]
+       },
+       {
+        "group": "Kartoffel-Gurkensalat",
+        "items": [
+         "800 g festkochende Kartoffeln",
+         "1 Salatgurke (ca. 400 g)",
+         "1 kleine rote Zwiebel",
+         "200 ml heiße Gemüsebrühe",
+         "3 EL Weißweinessig",
+         "1 TL mittelscharfer Senf",
+         "4 EL Rapsöl",
+         "1 TL Zucker",
+         "Salz und Pfeffer",
+         "1 kleines Bund Dill",
+         "1 kleines Bund Schnittlauch"
+        ]
+       },
+       {
+        "group": "Räuchertofu, mariniert und knusprig gebraten",
+        "items": [
+         "2 Packungen Räuchertofu (je 200 g, also 400 g)",
+         "2 EL Sojasauce",
+         "1 TL Ahornsirup oder Honig",
+         "1 TL Paprikapulver edelsüß",
+         "1 TL Senf",
+         "1 EL Wasser",
+         "frisch gemahlener Pfeffer",
+         "2 EL Speisestärke",
+         "3 EL Rapsöl zum Braten"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "100 g gemischte Blattsalate (Salatbouquet)",
+         "1 EL Essig, 2 EL Öl, 1 Prise Salz und Zucker für das Dressing",
+         "4 EL Preiselbeeren aus dem Glas",
+         "Ketchup nach Geschmack",
+         "1 Bio-Zitrone in Spalten"
+        ]
+       }
+      ],
+      "steps": [
+       "Kartoffeln waschen und in der Schale in reichlich Salzwasser je nach Größe 20–25 Minuten gar kochen. Sie sind fertig, wenn ein Messer ohne Widerstand hineingleitet. In der Zwischenzeit alle weiteren Vorbereitungen treffen.",
+       "Tofu vorbereiten, Teil 1 – pressen: Den Räuchertofu aus der Packung nehmen und abtropfen lassen. Zwischen zwei Lagen Küchenpapier oder ein sauberes Geschirrtuch legen, ein Schneidebrett darauflegen und mit einem Topf oder Buch beschweren. 15 Minuten ruhen lassen. So verliert der Tofu überschüssige Flüssigkeit und wird beim Braten deutlich knuspriger und nimmt die Marinade besser auf.",
+       "Tofu vorbereiten, Teil 2 – schneiden: Den gepressten Tofu in ca. 1 cm große Würfel oder in 1 cm dicke Stifte schneiden. Gleichmäßige Stücke garantieren, dass alles gleichzeitig bräunt. Würfel eignen sich gut als Salat-Topping, Stifte wirken eher wie Croûtons.",
+       "Tofu vorbereiten, Teil 3 – marinieren: Sojasauce, Ahornsirup, Paprikapulver, Senf, Wasser und etwas Pfeffer in einer Schüssel verrühren. Die Tofustücke vorsichtig unterheben und mindestens 10 Minuten (gern bis zu 30 Minuten) ziehen lassen. Salz ist nicht nötig, weil Räuchertofu und Sojasauce bereits würzig sind.",
+       "Salatsauce ansetzen: Zwiebel fein würfeln. Heiße Gemüsebrühe mit Essig, Senf, Zucker, 1 TL Salz und etwas Pfeffer in einer großen Schüssel verrühren. Zwiebelwürfel zugeben. Das Öl erst später unterrühren.",
+       "Kartoffeln noch warm pellen (am besten mit einer Gabel festhalten und die Schale abziehen) und in ca. 3 mm dicke Scheiben in die Schüssel mit der Brühe-Essig-Mischung schneiden. Vorsichtig wenden, damit die Scheiben nicht zerfallen. Das Öl unterheben und den Salat mindestens 20 Minuten durchziehen lassen. Er soll cremig-saftig sein. Falls er zu trocken wirkt, noch einen Schuss warme Brühe zugeben.",
+       "Gurke waschen, nach Belieben schälen oder teilweise schälen und in dünne Scheiben hobeln. Mit ½ TL Salz vermengen, 10 Minuten stehen lassen, dann leicht ausdrücken. Dill und Schnittlauch hacken. Gurke und Kräuter erst kurz vor dem Servieren unter den Kartoffelsalat heben, damit die Gurke knackig bleibt.",
+       "Schnitzel vorbereiten: Fleisch zwischen Frischhaltefolie oder in einem Gefrierbeutel mit einem Plattiereisen oder Topfboden gleichmäßig auf ca. 5–6 mm flach klopfen. Von beiden Seiten mit Salz und Pfeffer würzen. Das Fleisch nicht in die Brösel drücken, sondern sie später nur locker andrücken.",
+       "Panierstraße aufbauen: Mehl auf einen flachen Teller geben. Eier mit Milch und einer Prise Salz in einem tiefen Teller verquirlen. Semmelbrösel auf einen dritten Teller geben. Schnitzel erst im Mehl wenden und überschüssiges Mehl abklopfen, dann durch das Ei ziehen und abtropfen lassen, zuletzt locker in den Bröseln wenden. Nicht festdrücken, damit die Panade später Wellen schlägt und sich vom Fleisch löst.",
+       "Tofu braten: Die marinierten Tofustücke mit der Speisestärke vermengen, bis sie rundum leicht bepudert sind. Überschüssige Marinade nicht ausgießen, sondern in der Schüssel lassen. Rapsöl in einer beschichteten oder gut eingebrannten Pfanne bei mittlerer bis hoher Hitze erhitzen. Tofu in einer Lage einlegen, ohne dass die Stücke sich stark überlappen, und 6–8 Minuten braten. Nur gelegentlich wenden, damit sich eine Kruste bilden kann. Zum Schluss die Hitze reduzieren, die restliche Marinade in die Pfanne geben und 30–60 Sekunden unter Rühren einkochen lassen, bis der Tofu glänzt und leicht karamellisiert. Auf einem Teller beiseitestellen. Er bleibt eine Weile knusprig und lässt sich im 80 °C warmen Ofen warmhalten.",
+       "Schnitzel ausbacken: Butterschmalz in einer großen Pfanne (oder zwei Pfannen) ca. 1 cm hoch erhitzen, auf etwa 160–170 °C. Ein Brösel muss sofort munter brutzeln. Schnitzel einlegen und 2–3 Minuten backen. Dabei die Pfanne leicht schwenken und etwas heißes Fett über die Panade schöpfen. Wenden und weitere 2 Minuten goldbraun backen. Auf Küchenpapier abtropfen lassen und bei Bedarf im 80 °C warmen Ofen warmhalten.",
+       "Blattsalate waschen, trockenschleudern und kurz vor dem Servieren mit Essig, Öl, Salz und Zucker anmachen. Kartoffel-Gurkensalat abschmecken, ggf. nachwürzen. Den Räuchertofu entweder direkt auf den Salat geben oder separat dazu reichen.",
+       "Anrichten: Je ein Schnitzel auf einen Teller legen, eine Zitronenspalte danebenlegen. Daneben eine Portion Kartoffel-Gurkensalat mit einer Handvoll knusprigem Räuchertofu häufen. Preiselbeeren und Ketchup separat dazu servieren und das Salatbouquet an den Tellerrand legen."
+      ],
+      "tips": [
+       "Für besonders feste Tofustücke: Den Räuchertofu vorab einfrieren und über Nacht im Kühlschrank auftauen. Danach ausdrücken wie einen Schwamm. Die Textur wird dadurch poröser, nimmt Marinade stärker auf und wird beim Braten knuspriger.",
+       "Wenn der Tofu nicht knusprig wird, liegt es meist an zu viel Feuchtigkeit oder zu voller Pfanne. Lieber in zwei Portionen braten und die Stücke erst wenden, wenn sie sich leicht vom Pfannenboden lösen.",
+       "Die Marinade kann man variieren: ein Spritzer Zitronensaft für Frische, eine Prise Chili für Schärfe oder etwas Knoblauchpulver für mehr Würze. Wer Räuchertofu mild mag, nimmt Natur-Tofu und ergänzt ½ TL Rauchsalz.",
+       "Der Tofu schmeckt auch kalt gut. Man kann ihn am Vortag braten, im Kühlschrank lagern und vor dem Servieren kurz in einer trockenen Pfanne oder im Ofen bei 180 °C 5 Minuten aufknuspern.",
+       "Vegetarische Variante: Statt Fleisch 8 Scheiben Räuchertofu (je ca. 1 cm dick, 2 Packungen à 200 g) 15 Minuten pressen, in Sojasauce und Zitronensaft marinieren und wie Schnitzel panieren (Mehl, Pflanzendrink mit 1 EL Stärke, Semmelbrösel). In reichlich Öl 2–3 Minuten pro Seite ausbacken. Für die Tofu-Schnitzel entfällt der Tofu im Salat oder wird halbiert.",
+       "Kartoffelsalat schmeckt am besten lauwarm. Wer ihn vorbereitet, lässt Gurke und Kräuter weg und gibt sie erst kurz vor dem Essen dazu.",
+       "Für eine soufflierte Panade: genug Fett verwenden, die Pfanne nicht überfüllen und die Schnitzel nach dem Panieren nicht warten lassen."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nudelgerichte",
+   "city": "muenchen",
+   "cityName": "München",
+   "keyword": "nudelgerichte",
+   "variants": [
+    "nudelgerichte",
+    "schnelle nudelgerichte"
+   ],
+   "kicker": "Nudeln · Ganzjährig",
+   "title": "Italien, Asien, Spanien: Nudelteller aus Münchner Küchen",
+   "seoTitle": "Nudelgerichte: schnelles Grundrezept und 7 Münchner Ideen",
+   "metaDescription": "Nudelgerichte schnell selbst gemacht: Grundrezept mit Knoblauch und Tomaten zum Nachkochen, dazu sieben Nudelteller von Münchner Speisekarten.",
+   "standfirst": "Spaghetti, Glasnudeln, Fideuà: Auf Münchner Karten stehen Nudeln aus Italien, Asien und Spanien, mal mit Tomaten, mal nur mit Öl oder Gemüse. Unser Grundrezept mit Knoblauch, Olivenöl und Tomaten zeigt, wie viel sich mit ein paar Handgriffen verändern lässt.",
+   "checkedAt": "2026-12-15",
+   "hero": {
+    "src": "/img/muenchen/nudelgerichte/d0.jpg",
+    "alt": "Nudeln mit Knoblauch und Tomaten: das Grundrezept für schnelle Nudelgerichte",
+    "caption": "Nudeln mit Knoblauch und Tomaten: das Grundrezept für schnelle Nudelgerichte."
+   },
+   "base": {
+    "title": "Nudeln mit Knoblauch und Tomaten: das Grundrezept für schnelle Nudelgerichte",
+    "intro": "Knoblauch, gutes Olivenöl und eine einfache Tomatensauce reichen für einen Teller, der in 30 Minuten auf dem Tisch steht. Lässt man die Tomaten weg oder gibt Chili, Gemüse oder andere Nudeln dazu, entstehen daraus viele der Gerichte dieser Seite.",
+    "yield": "4 Portionen",
+    "prep": 10,
+    "cook": 20,
+    "difficulty": "leicht",
+    "category": "Hauptgericht",
+    "cuisine": "Italienisch",
+    "ingredients": [
+     "400 g Spaghetti",
+     "Salz für das Nudelwasser (etwa 10 g pro Liter)",
+     "4 EL Olivenöl",
+     "3 Knoblauchzehen, in dünnen Scheiben",
+     "1 Prise Chiliflocken (nach Geschmack)",
+     "1 Dose stückige Tomaten (400 g)",
+     "1 Prise Zucker",
+     "1 kleines Bund Basilikum oder Petersilie",
+     "frisch gemahlener Pfeffer",
+     "Parmesan oder Pecorino zum Servieren (optional)"
+    ],
+    "steps": [
+     [
+      "Nudeln kochen",
+      "Reichlich Wasser aufkochen und kräftig salzen. Die Spaghetti eine Minute kürzer kochen, als auf der Packung steht, und vor dem Abgießen eine Tasse Nudelwasser abschöpfen."
+     ],
+     [
+      "Knoblauch anbraten",
+      "Das Olivenöl in einer großen Pfanne bei mittlerer Hitze erwärmen. Knoblauch und Chili darin 1 bis 2 Minuten garen, bis der Knoblauch hellgelb ist; er darf nicht braun werden, sonst schmeckt er bitter."
+     ],
+     [
+      "Tomaten einkochen",
+      "Die Tomaten, eine Prise Salz und den Zucker zugeben. Bei mittlerer Hitze 8 bis 10 Minuten köcheln, bis die Sauce etwas dicker ist."
+     ],
+     [
+      "Nudeln in der Sauce schwenken",
+      "Die abgetropften Nudeln in die Pfanne geben und mit einem Schöpflöffel Nudelwasser ein bis zwei Minuten schwenken. Die Stärke im Wasser bindet die Sauce an die Nudeln."
+     ],
+     [
+      "Abschmecken",
+      "Mit Salz und Pfeffer würzen und bei Bedarf noch einen Schuss Nudelwasser zugeben. Die Sauce soll locker die Nudeln umhüllen, nicht am Pfannenboden stehen."
+     ],
+     [
+      "Anrichten",
+      "Die Kräuter grob zupfen oder hacken, über die Nudeln geben und nach Wunsch Käse darüberreiben. Sofort servieren, solange die Sauce noch cremig ist."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Wie macht man schnelle Nudelgerichte selber?",
+     "Für ein schnelles Nudelgericht braucht man vor allem gut gesalzenes Nudelwasser und eine Sauce, die in der Zeit entsteht, in der die Nudeln garen. Knoblauch und Olivenöl, Tomaten oder angebratenes Gemüse genügen als Basis. Die Nudeln kommen kurz vor dem Ende der Garzeit in die Pfanne und werden mit etwas Nudelwasser gebunden."
+    ],
+    [
+     "Wie viel Nudeln rechnet man pro Person?",
+     "Als Hauptgericht sind etwa 100 g trockene Nudeln pro Person üblich, bei großem Hunger bis 125 g. Als Vorspeise oder mit viel Gemüse reichen 70 bis 80 g. Bei Glasnudeln und Reisnudeln genügen oft 60 bis 80 g, weil sie beim Einweichen stark aufquellen."
+    ],
+    [
+     "Warum sollte man Nudelwasser aufheben?",
+     "Das Wasser enthält Stärke und Salz. Ein paar Löffel davon machen eine Sauce aus Öl oder Tomaten cremiger und lassen sie besser an den Nudeln haften. Besonders bei Aglio e Olio ist das der Unterschied zwischen einem öligen und einem gut gebundenen Teller."
+    ],
+    [
+     "Welche Nudeln passen zu welcher Sauce?",
+     "Lange, glatte Nudeln wie Spaghetti oder Bandnudeln passen zu Ölsaucen und glatten Tomatensaucen. Röhrenförmige Sorten wie Penne halten dickere und schärfere Saucen gut fest. Für Brühe, Pfannengerichte und Gemüse mit viel Flüssigkeit sind kurze oder sehr dünne Nudeln wie bei der Fideuà praktisch."
+    ],
+    [
+     "Was ist Fideuà?",
+     "Fideuà ist ein spanisches Gericht aus der Gegend um Valencia, das der Paella ähnelt. Statt Reis werden kurze, dünne Nudeln in Fischfond gegart, meist mit Meeresfrüchten und Knoblauch. Dazu wird häufig Aioli gereicht."
+    ],
+    [
+     "Was ist Mien-Xao?",
+     "Mien-Xao ist ein vietnamesisches Pfannengericht aus Glasnudeln, die aus Mungbohnenstärke bestehen. Sie werden eingeweicht und dann mit Gemüse, Ei oder Fleisch und Sojasauce gebraten. Die Nudeln bleiben dabei glasig und leicht bissfest."
+    ],
+    [
+     "Sagt man Nudeln oder Pasta?",
+     "Beide Wörter meinen im Alltag dasselbe. Pasta bezeichnet meist italienische Teigwaren wie Spaghetti oder Penne, Nudeln ist der allgemeine deutsche Begriff und schließt auch asiatische Sorten wie Glasnudeln mit ein. In Bayern und Österreich spricht man außerdem von Nudelgerichten, wenn Nudeln mit Sauce, aus der Pfanne oder aus dem Ofen gemeint sind."
+    ]
+   ],
+   "nativeAds": [
+    {
+     "headline": "Nudelwasser wegschütten? Warum die Sauce dann oft zu dünn bleibt",
+     "text": "Ein Löffel davon bindet die Sauce. So gelingt das Grundrezept für Nudeln mit Tomaten."
+    },
+    {
+     "headline": "Sieben Nudelgerichte, die in München gerade auf der Karte stehen",
+     "text": "Von Aglio e Olio bis Fideuà, mit einem Grundrezept zum Nachkochen."
+    },
+    {
+     "headline": "Mien-Xao und Fideuà: Nudeln aus Münchner Küchen, die man kennen sollte",
+     "text": "Zwei Gerichte aus Vietnam und Spanien, erklärt und eingeordnet."
+    },
+    {
+     "headline": "Nudeln mit Tomatensauce in 30 Minuten: ein Rezept, viele Abwandlungen",
+     "text": "Knoblauch, Öl, Tomaten: aus einer Basis werden mehrere Gerichte."
+    },
+    {
+     "headline": "Aglio e Olio, Arrabbiata, Napoli: Der Unterschied liegt in drei Zutaten",
+     "text": "Wie wenig es braucht, damit aus einer Sauce ein anderes Nudelgericht wird."
+    }
+   ],
+   "dishes": [
+    {
+     "slug": "spaghetti-aglio-e-olio",
+     "title": "Spaghetti Aglio e Olio",
+     "image": "/img/muenchen/nudelgerichte/d1.jpg",
+     "restaurants": [
+      {
+       "name": "Da Noi",
+       "address": "Bodenseestraße 14 81241 München",
+       "lat": 48.1471376,
+       "lon": 11.4571743,
+       "placeId": "ChIJdw8-oUN3nkcRlJNAVqBe3GM",
+       "website": "https://www.danoi-pasing.de/",
+       "menuUrl": "https://www.danoi-pasing.de/menu",
+       "menuName": "Spaghetti Aglio e Olio",
+       "role": "hauptgericht",
+       "price": 6.8,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Tre Scalini",
+       "address": "Josef-Frankl-Straße 56 80995 München",
+       "lat": 48.21532,
+       "lon": 11.5305242,
+       "placeId": "ChIJAdxv0NV2nkcR_u6T8QXH-DE",
+       "website": "https://www.trescalini.de/",
+       "menuUrl": "https://www.trescalini.de/_files/ugd/b0489d_3a512f5260b24b73a10bf4233a67d1ee.pdf",
+       "menuName": "Spaghetti aglio e olio – mit Knoblauch, Öl und Peperoncino (scharf)",
+       "role": "hauptgericht",
+       "price": 8.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Antica Osteria",
+       "address": "Nimmerfallstraße 48 81245 München",
+       "lat": 48.1493311,
+       "lon": 11.4690703,
+       "placeId": "ChIJ1wVCQuF3nkcRTDOkt6D1OfU",
+       "website": "https://osteria-antica.de/",
+       "menuUrl": "https://osteria-antica.de/mittagsmenu/",
+       "menuName": "Spaghetti aglio Olio e Peperoncino",
+       "role": "hauptgericht",
+       "price": 9.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Spaghetti Aglio e Olio stehen in ähnlicher Form auf vielen Münchner Speisekarten, zum Beispiel bei italienischen Restaurants wie dem Da Noi. Dieses Rezept ist meine eigene, alltagstaugliche Version für zu Hause. Mit wenigen Zutaten, der richtigen Nudeltechnik und etwas Nudelwasser wird daraus ein cremig-aromatisches Gericht in rund 25 Minuten.",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Für die Nudeln",
+        "items": [
+         "400 g Spaghetti (am besten bronzegezogen, mit rauer Oberfläche)",
+         "4 Liter Wasser",
+         "ca. 30 g grobes Meersalz (etwa 2 gehäufte EL)"
+        ]
+       },
+       {
+        "group": "Für die Knoblauch-Öl-Sauce",
+        "items": [
+         "5 Knoblauchzehen (ca. 25 g)",
+         "80 ml gutes natives Olivenöl extra",
+         "2 frische Peperoncini oder 1 bis 1,5 TL Chiliflocken",
+         "ca. 150 bis 250 ml Nudelwasser (beim Abgießen aufgefangen)",
+         "1 kleines Bund glatte Petersilie (ca. 15 g)",
+         "frisch gemahlener schwarzer Pfeffer",
+         "Salz nach Bedarf"
+        ]
+       },
+       {
+        "group": "Zum Servieren (optional)",
+        "items": [
+         "frisch geriebener Pecorino oder Parmesan",
+         "1 Spritzer Zitronensaft",
+         "etwas Olivenöl zum Beträufeln"
+        ]
+       }
+      ],
+      "steps": [
+       "Alles vorbereiten (Mise en place): Bei diesem Gericht geht es am Ende schnell, deshalb sollten Knoblauch, Peperoncini und Petersilie fertig sein, bevor die Nudeln ins Wasser kommen. Knoblauch schälen und in dünne Scheiben schneiden (nicht pressen, sonst verbrennt er schnell und wird bitter). Peperoncini in feine Ringe schneiden, für weniger Schärfe vorher die Kerne entfernen. Petersilienblätter grob hacken. Teller zum Vorwärmen bereitstellen, zum Beispiel kurz mit heißem Wasser ausspülen.",
+       "Nudelwasser aufsetzen: 4 Liter Wasser in einem großen, hohen Topf zum Kochen bringen. Die große Wassermenge ist wichtig, damit die Spaghetti frei schwimmen können und nicht verkleben. Das Wasser sollte sprudelnd kochen, bevor die Nudeln hineinkommen.",
+       "Richtig salzen: Sobald das Wasser kocht, das Salz hineingeben. Es soll deutlich salzig schmecken, fast wie leichtes Meerwasser. Das sind etwa 7 bis 10 g Salz pro Liter. Die Nudeln nehmen nur einen Teil davon auf, und die Sauce selbst ist kaum gesalzen. Öl gehört nicht ins Nudelwasser: Es schwimmt oben und macht die Nudeln später nicht weniger klebrig, sondern verhindert nur, dass die Sauce gut haftet.",
+       "Spaghetti einlegen: Die Spaghetti ins kochende Wasser geben und mit dem Kochlöffel behutsam ins Wasser drücken, sobald sie weich werden. Nicht brechen, die Länge gehört zum Gericht. In den ersten 2 Minuten öfter umrühren, denn in dieser Zeit ist die Stärke an der Oberfläche am klebrigsten und die Nudeln neigen zum Zusammenkleben. Danach reicht gelegentliches Rühren.",
+       "Garzeit richtig wählen: Die Packungsangabe (meist 9 bis 11 Minuten) dient als Orientierung. Für dieses Rezept die Nudeln etwa 2 Minuten kürzer kochen, also noch deutlich bissfest. Sie garen später in der Pfanne in der Sauce fertig und nehmen dabei Aroma auf. Eine Spaghetti herausfischen und durchbeißen: In der Mitte darf noch ein dünner, heller, fester Kern zu sehen sein.",
+       "Sauce starten, während die Nudeln kochen: Etwa 5 Minuten, bevor die Nudeln fertig sind, das Olivenöl mit den Knoblauchscheiben in eine große, weite Pfanne geben. Erst dann die Pfanne auf mittlere bis niedrige Hitze stellen. Im kalten Öl gibt der Knoblauch sein Aroma langsam ab und brennt nicht an. Etwa 3 bis 4 Minuten sanft braten, bis die Scheiben zart goldgelb sind und das Öl leise blubbert. Der Knoblauch darf nicht braun werden, sonst schmeckt er bitter. Wird er zu schnell dunkel, die Pfanne kurz vom Herd ziehen.",
+       "Schärfe zugeben: Peperoncini oder Chiliflocken in den letzten 30 bis 60 Sekunden zum Knoblauch geben und kurz mitziehen lassen. So verteilt sich die Schärfe im Öl. Dann die Pfanne vom Herd nehmen, falls die Nudeln noch nicht fertig sind.",
+       "Nudelwasser auffangen: Bevor die Nudeln abgegossen werden, mit einer Tasse oder Kelle etwa 250 ml Nudelwasser abschöpfen. Es ist durch die Stärke leicht trüb und das wichtigste Bindemittel der Sauce. Die Spaghetti nicht abschrecken und nicht in einem Sieb abtropfen lassen, sondern mit einer Nudelzange oder einem Spinnenlöffel direkt aus dem Topf in die Pfanne heben. So bleibt etwas Kochwasser an den Nudeln.",
+       "Emulsion bilden: Die Pfanne mit dem Knoblauchöl wieder auf mittlere Hitze stellen, etwa 100 ml Nudelwasser dazugießen (Vorsicht, es spritzt kurz) und die Spaghetti hineingeben. Jetzt 1 bis 2 Minuten kräftig schwenken oder mit der Zange wenden. Das Wasser verbindet sich dabei mit dem Öl zu einer leicht cremigen Sauce, die an den Nudeln haftet, statt als Ölpfütze unten zu liegen.",
+       "Konsistenz einstellen: Wirkt die Sauce zu trocken oder die Nudeln kleben, esslöffelweise weiteres Nudelwasser zugeben und weiterschwenken. Ziel sind glänzende, saftige Spaghetti, bei denen kein loses Öl mehr in der Pfanne steht. Zum Schluss abschmecken: erst jetzt bei Bedarf mit etwas Salz und frischem Pfeffer nachwürzen. Die Nudeln sollten jetzt perfekt al dente sein.",
+       "Fertigstellen und servieren: Pfanne vom Herd nehmen, die Petersilie unterheben und nach Wunsch einen kleinen Spritzer Zitronensaft zugeben. Die Spaghetti sofort auf den vorgewärmten Tellern anrichten, am besten mit einer Drehbewegung der Zange zu einem Nest. Mit etwas Olivenöl beträufeln und, wenn gewünscht, mit wenig Pecorino oder Parmesan bestreuen. Aglio e Olio wird sofort gegessen, denn die Nudeln saugen die Sauce schnell auf."
+      ],
+      "tips": [
+       "Das Timing ist das Wichtigste bei diesem Gericht: Die Sauce wird in der Zeit gemacht, in der die Nudeln kochen. Die Spaghetti sollten nie lange im Topf warten, sondern direkt in die Pfanne wandern.",
+       "Der Knoblauch ist der heikelste Punkt. Dünne Scheiben bringen mildes, süßliches Aroma. Fein gehackter Knoblauch wird viel schneller dunkel. Wer es intensiver mag, quetscht 1 Zehe leicht an und gibt sie im Ganzen mit ins Öl. Sie wird später entfernt.",
+       "Bronzegezogene Spaghetti haben eine rauere Oberfläche, an der Öl und Nudelwasser besser haften. Das macht die Sauce spürbar cremiger als bei sehr glatten Nudeln.",
+       "Das Nudelwasser darf nicht zu salzig sein, da es später in die Sauce gelangt und reduziert wird. Als Faustregel gilt: lieber 7 g pro Liter als zu viel, besonders wenn Parmesan oder Pecorino dazukommen.",
+       "Für eine herzhaftere Variante 3 bis 4 Sardellenfilets im Öl zerfließen lassen (dann vorsichtig salzen) oder zum Schluss geröstete Semmelbrösel darüberstreuen, wie es in Süditalien üblich ist.",
+       "Reste schmecken aufgewärmt nicht mehr so cremig. Falls doch etwas übrig bleibt, in der Pfanne mit einem Schuss Wasser und etwas Olivenöl kurz erwärmen."
+      ]
+     }
+    },
+    {
+     "slug": "gebratene-nudeln-mit-gemuese",
+     "title": "Gebratene Nudeln mit Gemüse",
+     "image": "/img/muenchen/nudelgerichte/d2.jpg",
+     "restaurants": [
+      {
+       "name": "HA Vietnamese Cuisine",
+       "address": "Gollierstraße 39 80339 München",
+       "lat": 48.1355576,
+       "lon": 11.5404389,
+       "placeId": "ChIJHwDK1pjZnUcR-3Wfd-bVuXI",
+       "website": "https://www.ha-vietnamesecuisine.de/",
+       "menuUrl": "https://www.ha-vietnamesecuisine.de/wp-content/uploads/2026/11/Wochenkarte-thit-11.2026.pdf",
+       "menuName": "My Xao",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      },
+      {
+       "name": "Thai Binh Asia",
+       "address": "Schleißheimer Straße 303 80809 München",
+       "lat": 48.1836777,
+       "lon": 11.566322,
+       "placeId": "ChIJfXop4Md3nkcRIDaqxmbaWys",
+       "website": "https://thaibinhkueche.de",
+       "menuUrl": "https://thaibinhkueche.de/uploads/Speisekarte.pdf",
+       "menuName": "Mi Xao mit Beilage: Gebratene Eiernudeln, Saisongemüse, Pfeffer",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Gebratene Weizennudeln mit Gemüse, auf vietnamesischen Speisekarten oft als Mì xào zu finden, stehen auch in München bei vielen Asia-Lokalen auf der Karte, zum Beispiel als My Xao. Dies ist ein eigenes, alltagstaugliches Rezept, kein Originalrezept eines Restaurants. Der Schlüssel zu guten Bratnudeln liegt in der Nudelvorbereitung: richtig gegart, gut abgetropft und scharf angebraten bleiben sie bissfest, locker und schmecken leicht geröstet.",
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Nudeln",
+        "items": [
+         "350 g getrocknete asiatische Weizennudeln (Mie-Nudeln, ersatzweise ca. 600 g frische gelbe Nudeln)",
+         "ca. 4 l Wasser zum Kochen",
+         "1 TL neutrales Öl zum Vermengen der gekochten Nudeln",
+         "1 TL Sesamöl zum Vermengen der gekochten Nudeln"
+        ]
+       },
+       {
+        "group": "Gemüse und Aromaten",
+        "items": [
+         "2 Karotten (ca. 250 g)",
+         "1 rote Paprika",
+         "200 g Brokkoli",
+         "2 Pak Choi (ca. 300 g)",
+         "200 g Champignons",
+         "1 rote Zwiebel",
+         "3 Knoblauchzehen",
+         "2 cm frischer Ingwer",
+         "4 Frühlingszwiebeln",
+         "150 g Sojasprossen (optional)"
+        ]
+       },
+       {
+        "group": "Eiweiß (nach Wunsch)",
+        "items": [
+         "250 g fester Tofu, in Würfeln, oder 300 g Hähnchenbrust in dünnen Streifen",
+         "1 EL Sojasauce zum Marinieren",
+         "1 TL Speisestärke zum Marinieren"
+        ]
+       },
+       {
+        "group": "Sauce",
+        "items": [
+         "4 EL helle Sojasauce",
+         "1 EL dunkle Sojasauce (für die Farbe; ersatzweise mehr helle)",
+         "2 EL Austernsauce (vegetarisch: Pilz-Austernsauce)",
+         "1 TL Zucker",
+         "1 EL Sesamöl",
+         "100 ml Gemüsebrühe oder Wasser",
+         "1 TL Speisestärke",
+         "frisch gemahlener schwarzer Pfeffer"
+        ]
+       },
+       {
+        "group": "Zum Braten und Servieren",
+        "items": [
+         "4–5 EL Erdnuss- oder Rapsöl, aufgeteilt",
+         "1 Handvoll Koriander oder Thai-Basilikum",
+         "2 EL geröstete Erdnüsse oder Röstzwiebeln",
+         "1 Limette, in Spalten",
+         "Chilisauce oder Sambal Oelek nach Geschmack"
+        ]
+       }
+      ],
+      "steps": [
+       "Alles vorbereiten (Mise en place): Bratnudeln gelingen in wenigen Minuten bei hoher Hitze, deshalb muss vorher alles geschnitten und bereitgestellt sein. Karotten schräg in dünne Scheiben schneiden, Paprika in Streifen, Brokkoli in kleine Röschen, Champignons in Scheiben. Pak Choi längs vierteln, dabei Strunk und Blätter trennen. Zwiebel in Spalten schneiden, Knoblauch und Ingwer fein hacken, Frühlingszwiebeln in Ringe schneiden (Weißes und Grünes getrennt halten).",
+       "Sauce anrühren: Helle und dunkle Sojasauce, Austernsauce, Zucker, Sesamöl, Brühe, Speisestärke und etwas Pfeffer in einer Schüssel glatt verrühren. Die Stärke bindet später die Sauce leicht, sodass sie an den Nudeln haftet und nicht am Pfannenboden verkocht. Vor dem Verwenden noch einmal umrühren, da sich die Stärke absetzt.",
+       "Eiweiß vorbereiten: Tofuwürfel gut trocken tupfen oder Hähnchenstreifen mit 1 EL Sojasauce und 1 TL Speisestärke vermengen und 10 Minuten ziehen lassen. Beides separat anbraten, damit es Farbe bekommt und nicht im Gemüse gart.",
+       "Nudelwasser aufsetzen: Mindestens 4 l Wasser in einem großen Topf zum Kochen bringen. Viel Wasser verhindert, dass die Nudeln verkleben. Salz ist meist nicht nötig, da Sojasauce und Austernsauce später ausreichend würzen. Bei sehr zurückhaltender Sauce kann eine kleine Prise Salz ins Wasser.",
+       "Nudeln garen, aber nicht ganz weich: Die getrockneten Weizennudeln ins sprudelnde Wasser geben und sofort mit Gabel oder Stäbchen auflockern. Die Packungsangabe um 1–2 Minuten unterschreiten, meist sind das etwa 3–4 Minuten. Die Nudeln sollen außen weich, innen aber noch deutlich bissfest sein. Sie garen beim Braten nach und würden sonst matschig. Frische gelbe Nudeln brauchen nur 1–2 Minuten, einfach nach Packung kurz überbrühen und auflockern.",
+       "Nudeln abschrecken und abtropfen lassen: Die Nudeln in ein großes Sieb gießen und kurz mit kaltem Wasser abspülen. So stoppt der Garprozess und überschüssige Stärke, die später für Klumpen sorgt, wird abgespült. Danach mindestens 5 Minuten gründlich abtropfen lassen, zwischendurch das Sieb schütteln. Je trockener die Nudeln sind, desto besser bräunen sie.",
+       "Nudeln einölen: Die abgetropften Nudeln in eine große Schüssel geben und mit 1 TL neutralem Öl und 1 TL Sesamöl locker mit zwei Gabeln oder sauberen Händen vermengen. Der dünne Ölfilm verhindert, dass die Nudeln aneinanderkleben. Wer Zeit hat, lässt sie 10–15 Minuten offen stehen, sie trocknen dann an der Oberfläche leicht an und werden beim Braten besser.",
+       "Pfanne oder Wok richtig heiß machen: Einen großen Wok oder eine möglichst große, schwere Pfanne stark erhitzen, bis sie leicht raucht. Dann 2 EL Öl zugeben und schwenken. Ohne starke Hitze dämpfen die Nudeln, statt zu braten.",
+       "Nudeln in Portionen anbraten: Die Nudeln nicht auf einmal in die Pfanne geben, sondern in zwei Portionen braten. Eine Hälfte flach verteilen und 1–2 Minuten ohne Rühren liegen lassen, damit sich Röstaromen und goldbraune Stellen bilden. Dann wenden und weitere 1–2 Minuten braten. Die Nudeln herausnehmen und die zweite Hälfte ebenso braten, dafür bei Bedarf etwas Öl nachgeben. Zu viele Nudeln auf einmal kühlen die Pfanne ab und werden weich und klebrig.",
+       "Eiweiß anbraten: Im leeren, wieder heißen Wok 1 EL Öl erhitzen. Tofu oder Hähnchen darin 3–5 Minuten kräftig anbraten, bis es Farbe hat und durchgegart ist. Herausnehmen und zu den Nudeln stellen.",
+       "Gemüse in der richtigen Reihenfolge braten: Noch einmal 1 EL Öl in den Wok geben. Zuerst Karotten, Brokkoli und Zwiebel 2–3 Minuten unter ständigem Rühren braten, da sie am längsten brauchen. Dann Paprika, Champignons und Pak-Choi-Strunk zugeben und weitere 2 Minuten braten. Zum Schluss Knoblauch, Ingwer, das Weiße der Frühlingszwiebeln, Pak-Choi-Blätter und Sprossen für 30–60 Sekunden mitbraten, damit sie nicht verbrennen. Das Gemüse soll knackig bleiben.",
+       "Alles zusammenbringen: Nudeln und Eiweiß zurück in den Wok geben. Die Sauce noch einmal verrühren und über alles gießen. Unter häufigem Wenden und Heben (nicht zu stark rühren, damit die Nudeln nicht brechen) 1–2 Minuten braten, bis die Sauce leicht bindet und die Nudeln gleichmäßig gefärbt sind. Mit Pfeffer, etwas Sojasauce oder einem Spritzer Limette abschmecken.",
+       "Servieren: Das Grün der Frühlingszwiebeln, Koriander oder Thai-Basilikum und Erdnüsse oder Röstzwiebeln darüberstreuen. Sofort mit Limettenspalten und Chilisauce servieren, solange die Nudeln heiß und leicht knusprig sind."
+      ],
+      "tips": [
+       "Die Pfanne ist entscheidend: Ohne Wok eignet sich eine große, schwere Pfanne (Eisen oder beschichtet mit hohem Rand). Lieber in zwei Durchgängen braten, als eine überfüllte Pfanne zu haben.",
+       "Nudeln lassen sich gut am Vortag vorbereiten: Gekocht, abgespült, eingeölt und abgedeckt im Kühlschrank aufbewahrt, sind sie am nächsten Tag etwas fester und braten besonders gut.",
+       "Bei klebrigen Nudeln hilft es, sie kurz mit heißem Wasser durchzuspülen, gründlich abtropfen zu lassen und dann mit etwas Öl zu lockern.",
+       "Für mehr Röstaroma die Nudeln beim ersten Anbraten wirklich 1–2 Minuten ungestört liegen lassen, bevor man sie wendet.",
+       "Gemüse nach Saison tauschen: Zuckerschoten, Chinakohl, Lauch, Zucchini oder Mangold funktionieren ebenfalls. Hartes Gemüse zuerst, zartes Blattgemüse zuletzt in den Wok geben.",
+       "Vegan gelingt das Gericht mit Tofu, pflanzlicher Pilz-Austernsauce und ohne Fischsauce. Ein Schuss Fischsauce (1 TL) sorgt sonst für zusätzliche Würze.",
+       "Reste lassen sich am nächsten Tag in der heißen Pfanne mit einem Schuss Wasser aufwärmen. Die Mikrowelle macht die Nudeln eher weich."
+      ]
+     }
+    },
+    {
+     "slug": "penne-arrabbiata",
+     "title": "Penne Arrabbiata",
+     "image": "/img/muenchen/nudelgerichte/d3.jpg",
+     "restaurants": [
+      {
+       "name": "La Cambusa",
+       "address": "Cosimastraße 4 81927 München",
+       "lat": 48.1549888,
+       "lon": 11.6301722,
+       "placeId": "ChIJ83RSohZ1nkcReWkRg3gFIFU",
+       "website": "https://www.cambusa.de",
+       "menuUrl": "https://cambusa.de/menus/",
+       "menuName": "Penne Arrabbiata",
+       "role": "hauptgericht",
+       "price": 12.95,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Penne Arrabbiata ist ein römischer Nudelklassiker mit wenigen Zutaten: Tomaten, Knoblauch, Chili und gutes Olivenöl. Dieses Rezept ist eine eigene, alltagstaugliche Version, wie man sie ähnlich auch auf Münchner Speisekarten findet. Den größten Unterschied macht die Nudelzubereitung: genug Salzwasser, echtes al dente und das Fertigziehen in der Sauce.",
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Für die Nudeln",
+        "items": [
+         "400 g Penne rigate (Hartweizengrieß, möglichst bronzegezogen)",
+         "4 Liter Wasser",
+         "30–40 g grobes Meersalz (ca. 2–3 EL)"
+        ]
+       },
+       {
+        "group": "Für die Arrabbiata-Sauce",
+        "items": [
+         "4 EL gutes Olivenöl extra vergine",
+         "4 Knoblauchzehen",
+         "1–2 frische rote Chilischoten oder 1–2 TL Chiliflocken (nach gewünschter Schärfe)",
+         "1 EL Tomatenmark",
+         "800 g stückige Tomaten (2 Dosen à 400 g) oder geschälte Tomaten",
+         "1 Prise Zucker (nur falls die Tomaten sehr säuerlich sind)",
+         "Salz und frisch gemahlener schwarzer Pfeffer",
+         "1 kleine Handvoll frische Petersilie oder Basilikum"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "40 g Pecorino Romano oder Parmesan, fein gerieben",
+         "etwas Olivenöl zum Beträufeln",
+         "nach Belieben ein paar Chiliflocken extra"
+        ]
+       }
+      ],
+      "steps": [
+       "Vorbereiten: Knoblauch schälen und in dünne Scheiben schneiden. Frische Chilis längs aufschneiden, nach Wunsch entkernen (das mildert die Schärfe) und fein hacken. Petersilie oder Basilikum grob hacken. Käse reiben. Alles bereitstellen, denn die Sauce und die Nudeln müssen am Ende zeitgleich fertig sein.",
+       "Nudelwasser aufsetzen: Einen großen Topf mit 4 Litern Wasser zum Kochen bringen. Penne brauchen viel Platz, damit sie nicht verkleben und gleichmäßig garen. Faustregel: 1 Liter Wasser pro 100 g Nudeln. Den Topf nicht ganz bis zum Rand füllen, damit er nicht überkocht.",
+       "Sauce starten: Während das Wasser heizt, das Olivenöl in einer großen, tiefen Pfanne bei mittlerer bis niedriger Hitze erwärmen. Knoblauch und Chili hineingeben und 1–2 Minuten sanft anschwitzen, bis es duftet. Der Knoblauch darf nur hellgelb werden. Wird er braun, schmeckt die Sauce bitter, dann lieber neu beginnen.",
+       "Tomatenmark und Tomaten: Das Tomatenmark zugeben und 1 Minute unter Rühren mitrösten, das gibt Tiefe. Dann die Tomaten dazugeben, mit ½ TL Salz und etwas Pfeffer würzen und aufkochen. Die Hitze reduzieren und die Sauce ohne Deckel 12–15 Minuten leise köcheln lassen. Sie soll cremig-dicklich werden. Gelegentlich umrühren und bei Bedarf mit einem Schluck Wasser lockern.",
+       "Nudelwasser salzen: Sobald das Wasser sprudelnd kocht, das Salz hineingeben. Es schäumt kurz auf, das ist normal. Das Wasser soll deutlich salzig schmecken, fast wie eine milde Suppe. Die Nudeln selbst bekommen nur hier Salz und Würze von innen. Später lässt sich das nicht nachholen.",
+       "Penne kochen: Die Penne in das sprudelnde Wasser geben und sofort kräftig umrühren, damit nichts am Topfboden oder aneinander klebt. In den ersten 2 Minuten öfter rühren, danach gelegentlich. Weder Öl ins Wasser geben noch den Deckel dauerhaft auflegen. Die Garzeit auf der Packung prüfen und die Nudeln 1–2 Minuten früher aus dem Wasser nehmen, meist nach 9–10 Minuten.",
+       "Al dente testen: Eine Penne herausfischen, durchbeißen und den Kern betrachten. Al dente heißt: außen weich, innen noch ein kleiner, heller, fester Punkt, der Biss hat. Die Nudeln garen in der Sauce noch nach, deshalb müssen sie jetzt leicht zu fest sein.",
+       "Nudelwasser aufheben: Bevor du abgießt, 1 Tasse (ca. 200 ml) Nudelwasser abschöpfen. Es enthält Stärke und Salz und bindet die Sauce später, sodass sie an den Nudeln haftet, statt auf dem Teller abzulaufen.",
+       "Abgießen, nicht abschrecken: Die Penne in einem Sieb gut abtropfen lassen, aber nicht mit kaltem Wasser abspülen. Die Stärke auf der Oberfläche hilft der Sauce zu haften. Die Nudeln sofort weiterverarbeiten und nicht im Sieb stehen lassen.",
+       "In der Sauce fertigziehen: Die abgetropften Penne direkt in die Pfanne zur Sauce geben. Bei mittlerer Hitze 1–2 Minuten schwenken und wenden, dabei nach und nach 3–5 EL Nudelwasser zugeben. Die Sauce wird glänzend, leicht sämig und umhüllt die Nudeln gleichmäßig. Ist sie zu dick, noch etwas Nudelwasser zugeben, ist sie zu dünn, kurz weiter schwenken.",
+       "Abschmecken: Mit Salz, Pfeffer und bei Bedarf einer Prise Zucker abschmecken. Wer es schärfer mag, gibt jetzt noch Chiliflocken dazu. Die Hälfte der Kräuter unterheben.",
+       "Anrichten: Die Penne sofort auf vorgewärmte Teller oder in tiefe Schalen geben, mit restlichen Kräutern, Käse und einem Faden Olivenöl toppen. Arrabbiata wird heiß gegessen, da die Nudeln sonst weiter nachziehen und die Sauce einzieht."
+      ],
+      "tips": [
+       "Nudelmenge: Für 4 Personen als Hauptgericht rechnest du 100 g Penne pro Person. Bei großem Hunger 120 g, als Vorspeise 70–80 g.",
+       "Nudelwahl: Penne rigate (mit Rillen) nehmen die Sauce besser auf als glatte Penne lisce. Bronzegezogene Nudeln haben eine raue Oberfläche, an der die Sauce besonders gut haftet.",
+       "Salzmenge: Etwa 7–10 g Salz pro Liter Wasser sind ein guter Richtwert. Weniger Salz macht die Nudeln fad, auch wenn die Sauce kräftig gewürzt ist.",
+       "Timing: Die Sauce darf ruhig ein paar Minuten warten, die Nudeln nicht. Stelle den Nudeltimer so, dass die Sauce schon fertig ist, wenn du abgießt.",
+       "Schärfe steuern: Chili entwickelt Schärfe auch durch Ziehzeit. Lieber vorsichtig dosieren, am Ende nachwürzen und die Kerne nur bei Bedarf mitverwenden.",
+       "Kein Käse bei Fisch-Fans? Arrabbiata wird in Italien meist mit Pecorino serviert, nicht mit Parmesan. Beides funktioniert, Pecorino ist würziger und salziger.",
+       "Aufwärmen: Reste am besten mit einem Schuss Wasser in der Pfanne erhitzen. In der Mikrowelle werden die Nudeln leicht weich und trocken. Bis zu 2 Tage im Kühlschrank haltbar.",
+       "Variationen: Mit gebratenen Pancettawürfeln, Oliven oder Kapern wird die Sauce herzhafter. Für eine vegane Version den Käse weglassen und mit Hefeflocken oder Semmelbröseln in Olivenöl toppen."
+      ]
+     }
+    },
+    {
+     "slug": "mien-xao-gebratene-glasnudeln",
+     "title": "Mien-Xao (gebratene Glasnudeln)",
+     "image": "/img/muenchen/nudelgerichte/d4.jpg",
+     "restaurants": [
+      {
+       "name": "Halong Bay",
+       "address": "Pasinger Straße 34 82152 Planegg",
+       "lat": 48.1071314,
+       "lon": 11.4244473,
+       "placeId": "ChIJlWz3KnnXnUcRxYpDG-L2Piw",
+       "website": "https://www.halongbay-vietfood.de/",
+       "menuUrl": "https://halongbay-vietfood.de/",
+       "menuName": "104. Mien-Xao (aus Mungbohnen) (scharf)",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Mien-Xao sind gebratene Glasnudeln aus Mungbohnenstärke, die man auch auf Münchner Speisekarten oft als scharfes Nudelgericht findet. Dieses Rezept ist eine eigene, alltagstaugliche Version für zu Hause: knackiges Gemüse, zartes Hähnchen oder Tofu und glasige Nudeln, die nicht klumpen. Besonders ausführlich erkläre ich den Umgang mit den Nudeln, denn daran entscheidet sich, ob das Gericht gelingt.",
+      "prep_minutes": 30,
+      "cook_minutes": 15,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Nudeln",
+        "items": [
+         "250 g Glasnudeln aus Mungbohnenstärke (trocken, auf der Packung sollte Mungbohnenstärke stehen)",
+         "1 l heißes Wasser zum Einweichen (ca. 70–80 °C, nicht sprudelnd kochend)",
+         "1 EL Sojasauce hell (zum Vermengen der Nudeln)",
+         "1 TL neutrales Öl (zum Vermengen der Nudeln)"
+        ]
+       },
+       {
+        "group": "Hähnchen oder Tofu",
+        "items": [
+         "400 g Hähnchenbrust oder -oberkeule ohne Haut, in dünnen Streifen (vegetarisch: 300 g fester Tofu in Würfeln)",
+         "1 EL Sojasauce hell",
+         "1 TL Speisestärke",
+         "1 EL neutrales Öl zum Anbraten"
+        ]
+       },
+       {
+        "group": "Gemüse und Aromaten",
+        "items": [
+         "10 g getrocknete Mu-Err-Pilze (Wolkenohrpilze), ersatzweise 150 g Champignons in Scheiben",
+         "2 mittelgroße Karotten, in feinen Streifen",
+         "1/4 Spitzkohl oder Weißkohl (ca. 250 g), in feinen Streifen",
+         "1 rote Paprika, in dünnen Streifen",
+         "4 Frühlingszwiebeln, weiße und grüne Teile getrennt in Ringen",
+         "3 Knoblauchzehen, fein gehackt",
+         "1 daumengroßes Stück Ingwer, fein gerieben oder gehackt",
+         "2 Handvoll Sojasprossen (ca. 150 g)",
+         "2 Eier (optional)",
+         "3 EL neutrales Öl zum Braten, z. B. Raps- oder Erdnussöl"
+        ]
+       },
+       {
+        "group": "Sauce",
+        "items": [
+         "4 EL Sojasauce hell",
+         "1 EL dunkle Sojasauce (für Farbe, optional)",
+         "2 EL Austernsauce (vegetarisch: Pilz-Austernsauce)",
+         "1 TL Zucker",
+         "2 TL geröstetes Sesamöl",
+         "100 ml Gemüse- oder Hühnerbrühe",
+         "1–2 TL Sambal Oelek oder 1–2 frische rote Chilis in Ringen (für die Schärfe)",
+         "Pfeffer aus der Mühle"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "1 kleine Handvoll Koriander oder Thai-Basilikum",
+         "1 Limette, in Spalten",
+         "2 EL gehackte geröstete Erdnüsse (optional)"
+        ]
+       }
+      ],
+      "steps": [
+       "Mu-Err-Pilze in eine Schüssel geben und mit reichlich warmem Wasser bedecken. Etwa 20 Minuten quellen lassen, bis sie weich sind. Abgießen, harte Stielansätze entfernen und die Pilze in schmale Streifen schneiden. Bei Champignons entfällt dieser Schritt.",
+       "Nudeln vorbereiten, Teil 1 – Einweichen: Die trockenen Glasnudeln in eine große hitzefeste Schüssel legen und mit ca. 70–80 °C heißem Wasser übergießen. Das Wasser sollte nicht sprudelnd kochen, sonst werden die Nudeln außen schnell zu weich und innen bleiben sie hart. Die Nudeln vollständig untertauchen und je nach Dicke 8–15 Minuten ziehen lassen. Zwischendurch mit Stäbchen oder einer Gabel lockern.",
+       "Nudeln vorbereiten, Teil 2 – Garprobe: Nach etwa 8 Minuten eine Nudel probieren. Sie sollte glasig, elastisch und noch leicht bissfest sein, ähnlich wie Pasta al dente. Sie dürfen nicht ganz weich sein, denn sie ziehen im Wok noch Sauce und Dampf und garen weiter. Sind sie noch hart, weitere 2–3 Minuten ziehen lassen. Sehr dicke Nudeln können alternativ 2–3 Minuten in kochendem Wasser gekocht werden.",
+       "Nudeln vorbereiten, Teil 3 – Abgießen und schneiden: Die Nudeln in ein Sieb abgießen und kurz kalt abspülen. Das stoppt das Garen und spült überschüssige Stärke ab. Gut abtropfen lassen und mit einer Küchenschere ein- bis zweimal durchschneiden (auf ca. 20 cm Länge). Das macht das Wenden im Wok leichter und verhindert riesige Nudelknäuel.",
+       "Nudeln vorbereiten, Teil 4 – Kleben verhindern: Die abgetropften Nudeln mit 1 EL heller Sojasauce und 1 TL Öl in der Schüssel locker vermengen. Das Öl umhüllt die Nudeln, die Sojasauce würzt sie schon von innen. So kleben sie später kaum. Bis zum Braten abgedeckt beiseitestellen.",
+       "Hähnchenstreifen (oder Tofu) mit 1 EL Sojasauce und der Speisestärke mischen und 10 Minuten marinieren. Währenddessen alle Zutaten für die Sauce in einer kleinen Schüssel verrühren, bis sich der Zucker gelöst hat. Gemüse schneiden und in Schüsseln bereitstellen, denn das Braten geht später schnell.",
+       "Einen großen Wok oder eine sehr große, schwere Pfanne stark erhitzen. 1 EL Öl zugeben und das Fleisch (oder den Tofu) bei hoher Hitze 3–4 Minuten rundum goldbraun braten. Herausnehmen und beiseitestellen. Falls Eier verwendet werden: 1 TL Öl in den Wok geben, die verquirlten Eier stocken lassen, grob zerteilen und ebenfalls herausnehmen.",
+       "Weitere 2 EL Öl in den Wok geben. Knoblauch, Ingwer, die weißen Teile der Frühlingszwiebeln und Chili 20–30 Sekunden anbraten, bis es duftet, aber nichts verbrennt. Karotten und Mu-Err (oder Champignons) zugeben und 2 Minuten rühren. Dann Kohl und Paprika dazugeben und weitere 2–3 Minuten braten. Das Gemüse soll bissfest bleiben.",
+       "Nudeln braten, Teil 1: Die vorbereiteten Nudeln auf das Gemüse geben. Den Wok nicht überfüllen. Bei 250 g trockenen Nudeln ist das mit einem großen Wok gut machbar, in einer Pfanne arbeitest du besser in zwei Portionen. Die Nudeln mit Zangen oder zwei Küchenspateln anheben und locker unterheben, nicht fest drücken oder rühren, sonst brechen sie und werden matschig.",
+       "Nudeln braten, Teil 2 – Sauce zugeben: Die Hälfte der Sauce am Wokrand entlang gießen, damit sie heiß wird und leicht karamellisiert. Dann gleich unterheben. Nach 1 Minute den Rest zugeben. Weitere 2–3 Minuten wenden, bis die Nudeln die Flüssigkeit aufgenommen haben, glänzen und eine gleichmäßige Farbe haben. Wirken sie zu trocken, 2–3 EL Wasser oder Brühe nachgießen. Sind sie zu nass, kurz bei starker Hitze ohne Deckel weiterbraten.",
+       "Hähnchen (oder Tofu), Ei, Sojasprossen und die grünen Teile der Frühlingszwiebeln zurück in den Wok geben und 1 Minute mitbraten, bis alles heiß ist. Die Sprossen sollen knackig bleiben. Mit Pfeffer, eventuell etwas mehr Sojasauce oder Sambal abschmecken.",
+       "Sofort servieren, solange die Nudeln heiß und geschmeidig sind. Mit Koriander oder Thai-Basilikum, Erdnüssen und Limettenspalten anrichten. Ein Spritzer Limette bringt Frische und balanciert die Schärfe und Süße."
+      ],
+      "tips": [
+       "Auf Mungbohnenstärke achten: Glasnudeln aus Mungbohnen bleiben beim Braten elastisch und glasig. Nudeln aus Kartoffel- oder Süßkartoffelstärke sind anders in Biss und Garzeit, hier die Packungsangabe beachten.",
+       "Lieber etwas zu fest als zu weich einweichen. Zu weiche Nudeln werden im Wok schnell breiig, zu feste lassen sich mit einem Schuss Brühe beim Braten noch retten.",
+       "Bei großer Hitze und in kleinen Mengen braten. Zu viele Nudeln auf einmal dämpfen eher, als dass sie braten, und kleben dann zusammen.",
+       "Sauce nur nach und nach zugeben. Glasnudeln nehmen sehr viel Flüssigkeit auf. Ist die Sauce komplett eingezogen und die Nudeln sind noch fest, kann man mit Brühe nachhelfen.",
+       "Alles vor dem Braten schneiden und bereitstellen (Mise en place). Der eigentliche Bratvorgang dauert nur wenige Minuten.",
+       "Für eine mildere Variante die Chili weglassen und Sambal Oelek einzeln am Tisch reichen. Für mehr Schärfe frische Chili mitbraten.",
+       "Reste lassen sich im Kühlschrank bis zu 2 Tage aufbewahren. Zum Aufwärmen in einer Pfanne mit einem Schluck Wasser erhitzen, damit die Nudeln wieder geschmeidig werden."
+      ]
+     }
+    },
+    {
+     "slug": "fideua-mit-meeresfruechten",
+     "title": "Fideuà mit Meeresfrüchten",
+     "image": "/img/muenchen/nudelgerichte/d5.jpg",
+     "restaurants": [
+      {
+       "name": "Bar Tapas",
+       "address": "Amalienstraße 97 80799 München",
+       "lat": 48.1520502,
+       "lon": 11.5794503,
+       "placeId": "ChIJoYdK3up1nkcRaUoDDTc20fQ",
+       "website": "https://www.bar-tapas.com/",
+       "menuUrl": "https://www.bar-tapas.com/menu",
+       "menuName": "FIDEUA CATALANA – katalanisches Nudelgericht mit Seeteufel, Garnelen und Aioli",
+       "role": "hauptgericht",
+       "price": 28.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Fideuà ist das Nudelgegenstück zur Paella: Kurze, dünne Nudeln werden in Olivenöl geröstet und in einem kräftigen Fond aus Garnelenschalen gegart, bis sie die gesamte Flüssigkeit aufgesogen haben. Dieses Rezept ist meine alltagstaugliche Version mit Seeteufel, Garnelen und hausgemachter Aioli, die ohne Spezialpfanne gelingt. Es ist ein eigenes Rezept in Anlehnung an das Gericht, das man auch auf Speisekarten spanischer Lokale findet.",
+      "prep_minutes": 30,
+      "cook_minutes": 40,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Fideuà (Nudeln und Fisch)",
+        "items": [
+         "350 g dünne Nudeln: Fideos, Fadennudeln oder Capellini, in 2–3 cm lange Stücke gebrochen",
+         "400 g Seeteufelfilet, in 3 cm große Stücke geschnitten",
+         "12 rohe Garnelen mit Schale und Kopf (ca. 400 g), alternativ 8 große Garnelen ohne Kopf",
+         "5 EL Olivenöl, aufgeteilt",
+         "1 Zwiebel, sehr fein gewürfelt",
+         "3 Knoblauchzehen, fein gehackt",
+         "1 rote Paprika, fein gewürfelt",
+         "2 reife Tomaten, auf der Reibe gerieben (Schalen entsorgen), oder 200 g passierte Tomaten",
+         "1 TL Pimentón de la Vera (geräuchertes Paprikapulver, mild)",
+         "1 Prise Safranfäden (ca. 0,2 g), in 2 EL warmem Wasser eingeweicht",
+         "100 ml trockener Weißwein",
+         "Salz und frisch gemahlener Pfeffer",
+         "2 EL gehackte glatte Petersilie",
+         "1 Zitrone, in Spalten geschnitten"
+        ]
+       },
+       {
+        "group": "Fond",
+        "items": [
+         "Köpfe und Schalen der Garnelen",
+         "1 EL Olivenöl",
+         "1 EL Tomatenmark",
+         "900 ml Fischfond (aus dem Glas oder selbst gemacht)",
+         "1 Lorbeerblatt",
+         "1 Stück Zitronenschale (unbehandelt)"
+        ]
+       },
+       {
+        "group": "Schnelle Aioli",
+        "items": [
+         "1 sehr frisches Eigelb (Zimmertemperatur)",
+         "2 kleine Knoblauchzehen, zu Mus zerdrückt",
+         "1 Prise Salz",
+         "1 TL Zitronensaft",
+         "150 ml mildes Öl, z. B. 100 ml Sonnenblumenöl und 50 ml Olivenöl gemischt"
+        ]
+       }
+      ],
+      "steps": [
+       "Garnelen vorbereiten: Köpfe abdrehen, Schalen abziehen und beides beiseitestellen. Bei Bedarf den Darm am Rücken entfernen. Das Garnelenfleisch mit Salz und Pfeffer würzen und kalt stellen. Den Seeteufel ebenfalls trocken tupfen, würzen und kalt stellen.",
+       "Fond kochen: 1 EL Olivenöl in einem Topf erhitzen. Garnelenköpfe und -schalen darin 3–4 Minuten kräftig anrösten und mit einem Löffel leicht andrücken. Tomatenmark kurz mitrösten, mit dem Fischfond aufgießen, Lorbeer und Zitronenschale zugeben. 15 Minuten leicht köcheln lassen, dann durch ein feines Sieb gießen und die Schalen gut ausdrücken. Der Fond sollte kräftig schmecken und leicht gesalzen sein. Er muss später heiß bleiben, damit die Nudeln gleichmäßig garen.",
+       "Nudeln vorbereiten (wichtigster Schritt): Fideos gibt es in Deutschland selten. Nimm deshalb Fadennudeln, Suppennudeln oder Capellini und brich sie in 2–3 cm lange Stücke. Die Nudeln dürfen auf keinen Fall vorgekocht werden. Sie garen später roh im Fond und nehmen dabei den Geschmack auf.",
+       "Nudeln rösten: Eine große, breite Pfanne (ca. 32–36 cm, am besten ofenfest) mit 3 EL Olivenöl erhitzen. Die Nudeln bei mittlerer Hitze 3–5 Minuten unter häufigem Wenden rösten, bis sie gleichmäßig goldbraun sind und nussig duften. Die Nudeln färben sich schnell, also nicht aus den Augen lassen. Zu dunkle Stellen schmecken bitter, zu helle Nudeln werden später weich und pappig. Die Nudeln auf einen Teller geben und beiseitestellen.",
+       "Sofrito ansetzen: In derselben Pfanne 1 EL Öl erhitzen. Zwiebel und Paprika bei mittlerer Hitze 5 Minuten weich dünsten, dann den Knoblauch 1 Minute mitgaren. Die geriebenen Tomaten zugeben und 6–8 Minuten einkochen, bis die Masse dick und dunkler ist und das Öl sich am Rand absetzt. Pimentón einrühren (nicht lange braten, sonst wird er bitter), mit Wein ablöschen und fast vollständig einkochen lassen.",
+       "Fideuà aufsetzen: Die gerösteten Nudeln in die Pfanne geben und im Sofrito wenden, bis alle Nudeln überzogen sind. Den Safran samt Einweichwasser in den heißen Fond rühren. Den Fond (ca. 800 ml, den Rest warm halten) auf einmal angießen und die Nudeln gleichmäßig verteilen. Die Nudelschicht sollte nicht höher als 1,5–2 cm sein. Einmal umrühren und abschmecken, der Fond darf jetzt etwas kräftig gesalzen sein, denn die Nudeln nehmen viel Salz auf.",
+       "Garen ohne Rühren: Die Fideuà bei mittlerer bis starker Hitze 4 Minuten kochen lassen. Dann den Seeteufel in die Nudeln drücken, die Garnelen darauf verteilen und die Hitze reduzieren. Weitere 5–6 Minuten garen, bis die Nudeln fast alle Flüssigkeit aufgenommen haben, die Garnelen rosa und der Seeteufel gerade durchgegart sind. Ab jetzt nicht mehr rühren. Falls die Nudeln noch zu fest sind, einen Schuss heißen Fond nachgießen und 1–2 Minuten weiterköcheln.",
+       "Socarrat (Röstkruste): In den letzten 1–2 Minuten die Hitze erhöhen, bis es am Boden leise knistert und es leicht röstig riecht. Alternativ die Pfanne 5 Minuten bei 220 °C Oberhitze in den Ofen schieben, dann werden die Nudelspitzen oben knusprig. Die Kruste soll goldbraun, aber nicht verbrannt sein. Danach die Pfanne vom Herd nehmen, mit einem Tuch abdecken und 5 Minuten ruhen lassen. In dieser Zeit verteilt sich die letzte Feuchtigkeit.",
+       "Aioli rühren: Eigelb, Knoblauchmus, Salz und Zitronensaft in einer Schüssel verrühren. Das Öl zuerst tropfenweise, dann in dünnem Strahl einrühren, bis eine dicke, glänzende Creme entsteht. Falls sie zu fest wird, einen Teelöffel lauwarmes Wasser einrühren. Abschmecken und bis zum Servieren kalt stellen.",
+       "Servieren: Die Fideuà mit Petersilie bestreuen, die Zitronenspalten dazulegen und direkt in der Pfanne auf den Tisch stellen. Die Aioli separat reichen, damit jeder sie nach Belieben auf die Nudeln geben kann."
+      ],
+      "tips": [
+       "Die richtige Nudel: Original sind Fideos Nr. 2 oder Nr. 3, also kurze, dünne Nudelstücke. Gut ersetzbar sind Fadennudeln, Suppennudeln oder Capellini, die du selbst brichst. Spaghetti sind zu dick und werden ungleichmäßig gar.",
+       "Röstgrad kontrollieren: Je dunkler die Nudeln geröstet sind, desto kräftiger wird das Aroma. Bleibe aber bei goldbraun. Die Nudeln im Ofen bei 200 °C 6–8 Minuten zu rösten funktioniert auch und ist gleichmäßiger, weil sie nicht ständig gewendet werden müssen.",
+       "Das Verhältnis: Als Faustregel gelten etwa 2,3 Teile Fond auf 1 Teil Nudeln nach Gewicht (hier 350 g Nudeln auf ca. 800 ml Fond). Die Nudeln sollen am Ende saftig, aber nicht suppig sein. Besser etwas heißen Fond nachgießen als zu viel auf einmal zugeben.",
+       "Ohne Rühren: Wer rührt, löst Stärke aus den Nudeln und die Fideuà wird klebrig wie Risotto. Einfach verteilen und in Ruhe garen lassen.",
+       "Pfannengröße: Je breiter die Pfanne, desto dünner die Nudelschicht und desto mehr Röstkruste entsteht. Ist deine Pfanne zu klein, gare in zwei Portionen oder in einer Auflaufform im Ofen nach.",
+       "Ersatz für Seeteufel: Kabeljau, Seelachs oder Dorade eignen sich ebenfalls. Weniger feste Fische erst in den letzten 3–4 Minuten zugeben. Muscheln oder Tintenfischringe lassen sich zusammen mit dem Seeteufel zugeben.",
+       "Aioli-Sicherheit: Für die Aioli rohes Eigelb verwenden, also nur ganz frische Eier nehmen und die Aioli zügig verbrauchen. Für Kinder, Schwangere oder Senioren kann man sie aus 3 EL Mayonnaise, 1–2 zerdrückten Knoblauchzehen und etwas Zitronensaft anrühren."
+      ]
+     }
+    },
+    {
+     "slug": "vegetarische-bandnudeln-mit-fruehlingszwiebeloel",
+     "title": "Vegetarische Bandnudeln mit Frühlingszwiebelöl",
+     "image": "/img/muenchen/nudelgerichte/d6.jpg",
+     "restaurants": [
+      {
+       "name": "Bia & Ban",
+       "address": "Augustenstraße 16 80333 München",
+       "lat": 48.1454788,
+       "lon": 11.5607424,
+       "placeId": "ChIJay21W6x1nkcRcsfwUtsaCQM",
+       "website": "https://www.biaban.de",
+       "menuUrl": "https://www.biaban.de/menu.html",
+       "menuName": "葱油香菜素拌面",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Breite, kernig gekochte Bandnudeln werden mit knusprig gebratenem Frühlingszwiebelöl, einer würzigen Sojasauce und reichlich frischem Koriander vermengt. Das Gericht ist an die beliebten chinesischen Mischnudeln angelehnt, wie man sie auf Münchner Speisekarten findet, und lässt sich mit wenigen Zutaten an einem Abend unter der Woche kochen. Dieses Rezept ist eine eigene Alltagsversion und nicht das Originalrezept eines Restaurants.",
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Nudeln und Kochwasser",
+        "items": [
+         "400 g breite Bandnudeln (asiatische Weizenbandnudeln, getrocknet oder frisch; alternativ Pappardelle oder Tagliatelle)",
+         "4 Liter Wasser",
+         "1 EL Salz (bei asiatischen Nudeln nur 1/2 EL, die Sauce ist schon salzig)"
+        ]
+       },
+       {
+        "group": "Frühlingszwiebelöl",
+        "items": [
+         "8 Frühlingszwiebeln (ca. 400 g)",
+         "120 ml neutrales Öl (z. B. Rapsöl oder Sonnenblumenöl)",
+         "3 dünne Scheiben frischer Ingwer",
+         "1 Prise Zucker"
+        ]
+       },
+       {
+        "group": "Sauce",
+        "items": [
+         "4 EL helle Sojasauce",
+         "1 EL dunkle Sojasauce (für Farbe und leichte Süße; ersatzweise 1 weiterer EL helle Sojasauce plus 1/2 TL Zucker)",
+         "1 EL Reisessig oder milder Schwarzer Essig",
+         "1 TL Zucker",
+         "1 TL geröstetes Sesamöl",
+         "2 Knoblauchzehen, fein gerieben",
+         "100 ml heißes Nudelwasser (vom Kochen aufheben)"
+        ]
+       },
+       {
+        "group": "Koriander und Beilagen",
+        "items": [
+         "1 großer Bund frischer Koriander (ca. 40 g)",
+         "1 kleine Salatgurke, in dünne Streifen geschnitten",
+         "2 EL geröstete Sesamsamen",
+         "2 Pak Choi, geviertelt (optional, als Gemüse)",
+         "Chiliöl oder Chiliflocken nach Geschmack"
+        ]
+       }
+      ],
+      "steps": [
+       "Alles vorbereiten (Mise en place): Bei diesem Gericht geht es am Ende schnell, deshalb vorher alles bereitstellen. Frühlingszwiebeln waschen und gut trocken tupfen, denn Wasser lässt das Öl spritzen. Die weißen und hellgrünen Teile in 3 cm lange Stücke schneiden, die dunkelgrünen Teile in feine Ringe. Koriander grob hacken (zarte Stiele mitverwenden), Gurke in Streifen schneiden, Pak Choi vierteln.",
+       "Sauce anrühren: Helle und dunkle Sojasauce, Essig, Zucker, Sesamöl und geriebenen Knoblauch in eine große, hitzefeste Schüssel geben und verrühren. In dieser Schüssel werden später die Nudeln vermengt, sie sollte also groß genug sein.",
+       "Nudelwasser aufsetzen: 4 Liter Wasser in einem großen Topf zum Kochen bringen. Viel Wasser ist der wichtigste Punkt bei breiten Nudeln. So fällt die Temperatur nach dem Einlegen nicht stark ab, und die Bänder kleben nicht zusammen. Salz erst kurz vor dem Einlegen der Nudeln zugeben.",
+       "Frühlingszwiebelöl herstellen: Öl, Ingwerscheiben und die weißen und hellgrünen Frühlingszwiebelstücke in eine kalte Pfanne oder einen kleinen Topf geben. Bei mittlerer bis niedriger Hitze langsam erhitzen. Nach 3 bis 4 Minuten beginnt es leise zu brutzeln. Dann 8 bis 10 Minuten weiterköcheln lassen und gelegentlich rühren, bis die Zwiebeln goldbraun und leicht knusprig sind. Zuletzt die grünen Ringe und die Prise Zucker zugeben und noch 1 Minute mitziehen lassen. Das Öl darf duften, aber nicht dunkelbraun oder bitter werden. Ingwer entfernen und die Pfanne vom Herd nehmen.",
+       "Nudeln kochen: Sobald das Wasser sprudelt, Salz zugeben und die Nudeln einlegen. Sofort mit einer Gabel oder Zange vorsichtig lösen, damit die Bänder nicht verkleben. Getrocknete Bandnudeln brauchen je nach Dicke 7 bis 10 Minuten, frische 2 bis 4 Minuten. Zwei Minuten vor Ende der Packungsangabe probieren. Die Nudeln sollen bissfest sein und innen noch einen minimalen Widerstand haben, denn sie garen in der heißen Sauce noch kurz nach.",
+       "Pak Choi mitgaren (optional): Die Pak-Choi-Viertel in den letzten 1 bis 2 Minuten zu den Nudeln ins Wasser geben. Sie sollen leuchtend grün und noch knackig sein. Mit einer Schaumkelle herausheben und gut abtropfen lassen.",
+       "Nudelwasser auffangen und abgießen: Vor dem Abgießen etwa 150 ml Kochwasser in einer Tasse aufheben. Das Wasser enthält Stärke und macht die Sauce später seidig und bindend. Nudeln in einem Sieb gut abtropfen lassen. Nicht abschrecken, denn warme Nudeln nehmen die Sauce und das Öl viel besser auf. Nur wenn sie länger stehen müssen, kurz mit etwas Öl lockern.",
+       "Nudeln vermengen: Die heißen Nudeln sofort in die Schüssel mit der Sauce geben. 100 ml heißes Nudelwasser zugießen und alles mit zwei Gabeln oder Küchenzangen kräftig wenden, bis jede Nudel glänzend überzogen ist. Wirkt es zu trocken oder klebt es, nach und nach noch einen Schuss Nudelwasser zugeben. Die Konsistenz stimmt, wenn die Sauce leicht cremig an den Bändern haftet und sich nicht am Boden sammelt.",
+       "Öl darübergeben: Das noch heiße Frühlingszwiebelöl samt knusprigen Zwiebeln über die Nudeln gießen und nochmals gut durchmischen. Die Hitze lässt die Aromen von Zwiebel und Knoblauch sofort aufblühen. Abschmecken und bei Bedarf mit etwas Sojasauce (Salz), Essig (Frische) oder einer Prise Zucker (Rundung) nachjustieren.",
+       "Anrichten: Die Hälfte des Korianders unter die Nudeln heben. Auf vier tiefe Teller oder Schalen verteilen und mit Pak Choi, Gurkenstreifen, dem restlichen Koriander und Sesam belegen. Chiliöl separat reichen. Sofort servieren, solange die Nudeln heiß sind."
+      ],
+      "tips": [
+       "Nudelwahl: Am nächsten an die Vorbilder kommen frische oder getrocknete breite Weizennudeln aus dem Asialaden. Gut funktionieren auch Pappardelle oder Tagliatelle. Wer es vegan möchte, nimmt eifreie Nudeln, denn viele italienische Bandnudeln enthalten Ei.",
+       "Wassermenge und Salz: Rechne mit etwa 1 Liter Wasser pro 100 g Nudeln. Bei italienischen Nudeln darf das Wasser gut gesalzen sein, bei asiatischen reicht die Hälfte, weil Sojasauce viel Salz mitbringt.",
+       "Bissfestigkeit: Breite Nudeln wirken schnell weich, wenn sie in der warmen Sauce liegen. Koche sie lieber 1 Minute kürzer als angegeben und probiere früh, denn sie garen beim Vermengen noch nach.",
+       "Nicht abspülen: Kaltes Abspülen entfernt die Stärke, die Sauce und Öl an den Nudeln haften lässt. Nur für ein kaltes Nudelgericht lohnt sich das Abschrecken.",
+       "Ölhitze kontrollieren: Beginne mit kaltem Öl und niedriger bis mittlerer Hitze. So geben die Frühlingszwiebeln ihr Aroma langsam ab und verbrennen nicht. Sobald sie braun und knusprig sind, vom Herd nehmen, da sie im heißen Öl nachbräunen.",
+       "Vorbereiten: Das Frühlingszwiebelöl hält sich im Kühlschrank in einem sauberen Glas etwa 5 Tage. Vor dem Gebrauch kurz erwärmen. Die Sauce lässt sich ebenfalls vorbereiten, die Nudeln sollten aber frisch gekocht werden.",
+       "Mehr Biss und Gemüse: Brate Austernpilze, Shiitake oder Tofuwürfel separat knusprig und gib sie als Topping dazu. Für mehr Schärfe passen Chiliöl, Sichuanpfeffer oder fein gehackte frische Chili.",
+       "Koriander-Alternativen: Wer Koriander nicht mag, kann glatte Petersilie oder Thai-Basilikum verwenden. Das Gericht schmeckt dann anders, bleibt aber frisch."
+      ]
+     }
+    },
+    {
+     "slug": "spaghetti-napoli",
+     "title": "Spaghetti Napoli",
+     "image": "/img/muenchen/nudelgerichte/d7.jpg",
+     "restaurants": [
+      {
+       "name": "Da Giovanni",
+       "address": "",
+       "lat": 48.0954211,
+       "lon": 11.4776431,
+       "placeId": "ChIJjzl3FqjZnUcRXCtCQAe9_Ug",
+       "website": "https://dagiovanni-fuerstenried.de",
+       "menuUrl": "https://dagiovanni-fuerstenried.de/wp-content/uploads/go-x/u/b196153b-bd03-4d61-91ea-20d2d6181803/Speisekarte_Da-Giovanni_27.03.pdf",
+       "menuName": "Spaghetti Napoli mit Tomatensauce",
+       "role": "hauptgericht",
+       "price": 9.0,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Spaghetti Napoli gehören zu den Klassikern, die man in München auf vielen italienischen Speisekarten findet. Dieses Rezept ist meine alltagstaugliche Hausversion: eine schnelle, fruchtige Tomatensauce aus Dosentomaten und Nudeln, die richtig al dente gekocht und in der Sauce fertig gezogen werden. Mit der genauen Anleitung zum Nudelkochen gelingt das Gericht zuverlässig und schmeckt wie vom Italiener um die Ecke.",
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Tomatensauce",
+        "items": [
+         "3 EL Olivenöl",
+         "1 große Zwiebel (ca. 150 g), fein gewürfelt",
+         "2 Knoblauchzehen, fein gehackt",
+         "1 EL Tomatenmark",
+         "2 Dosen stückige Tomaten (je 400 g)",
+         "1 TL getrockneter Oregano",
+         "1 Lorbeerblatt (optional)",
+         "1 TL Salz, nach Geschmack mehr",
+         "frisch gemahlener schwarzer Pfeffer",
+         "1 bis 2 Prisen Zucker, nur falls die Tomaten sehr säuerlich sind",
+         "1 kleiner Bund frischer Basilikum"
+        ]
+       },
+       {
+        "group": "Nudeln",
+        "items": [
+         "400 g Spaghetti (Hartweizengrieß, am besten bronzegezogen)",
+         "4 Liter Wasser",
+         "40 g grobes Salz (ca. 2 gehäufte EL, also 10 g pro Liter Wasser)"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "60 g Parmesan oder Grana Padano, frisch gerieben",
+         "1 EL gutes Olivenöl zum Beträufeln",
+         "einige Basilikumblätter zum Garnieren"
+        ]
+       }
+      ],
+      "steps": [
+       "Alles vorbereiten: Zwiebel fein würfeln, Knoblauch fein hacken, Basilikum zupfen und den Käse reiben. Die Sauce ist schnell fertig, die Nudeln brauchen dann Ihre volle Aufmerksamkeit. Deshalb sollte alles bereitstehen, bevor Sie anfangen.",
+       "Nudelwasser aufsetzen: 4 Liter Wasser in einem großen, hohen Topf zugedeckt zum Kochen bringen. Für 400 g Spaghetti brauchen Sie viel Wasser, damit die Nudeln frei schwimmen können und nicht verkleben. Der Deckel spart Zeit und Energie. Starten Sie das Wasser am besten zuerst, dann ist es heiß, wenn die Sauce vorankommt.",
+       "Sauce ansetzen: In einer großen, weiten Pfanne oder einem Topf das Olivenöl bei mittlerer Hitze erwärmen. Die Zwiebel darin 4 bis 5 Minuten unter gelegentlichem Rühren glasig und weich dünsten, ohne dass sie Farbe nimmt. Dann den Knoblauch dazugeben und nur 30 bis 60 Sekunden mitgaren, bis er duftet. Brauner Knoblauch schmeckt bitter.",
+       "Tomatenmark rösten: Das Tomatenmark einrühren und 1 Minute unter Rühren anbraten. Dadurch verliert es seine Säure und die Sauce bekommt mehr Tiefe.",
+       "Tomaten zugeben und köcheln: Die stückigen Tomaten, Oregano, Lorbeerblatt, 1 TL Salz und etwas Pfeffer zugeben und alles aufkochen. Dann die Hitze reduzieren und die Sauce offen 15 bis 18 Minuten sanft köcheln lassen. Dabei gelegentlich umrühren. Die Sauce soll leicht eindicken, aber noch saftig bleiben, weil sie später mit den Nudeln und etwas Nudelwasser gebunden wird.",
+       "Nudelwasser salzen: Wenn das Wasser sprudelnd kocht, das Salz hineingeben. Es schäumt kurz auf. Die Menge von ca. 10 g pro Liter wirkt viel, aber das meiste Salz bleibt im Wasser. Die Nudeln selbst würzen Sie so von innen. Ungesalzenes Nudelwasser macht auch die beste Sauce flach.",
+       "Spaghetti kochen: Die Spaghetti ins sprudelnde Wasser geben. Mit dem Kochlöffel am Topfrand nach unten drücken, bis sie ganz im Wasser versinken. In den ersten 2 Minuten mehrmals gründlich umrühren, damit sie nicht zusammenkleben. Das Wasser soll danach weiter lebhaft sprudeln, aber nicht überkochen. Meist hilft es, den Deckel schräg aufzulegen oder ganz wegzulassen.",
+       "Garzeit richtig bestimmen: Lesen Sie die Garzeit auf der Packung, zum Beispiel 10 Minuten, und probieren Sie die Nudeln 1 bis 2 Minuten vorher. Al dente heißt: Der Biss ist noch fest, und im Querschnitt sehen Sie in der Mitte höchstens einen sehr feinen, helleren Punkt. Da die Spaghetti gleich in der Sauce weitergaren, ziehen Sie sie lieber etwas früher ab als zu spät.",
+       "Nudelwasser aufheben: Bevor Sie abgießen, 1 Tasse (ca. 200 ml) vom trüben, stärkehaltigen Nudelwasser abschöpfen und beiseitestellen. Dieses Wasser ist Ihr Bindemittel: Es macht die Sauce cremig und lässt sie an den Nudeln haften.",
+       "Abgießen, nicht abschrecken: Die Spaghetti in ein Sieb abgießen und nur kurz abtropfen lassen. Auf keinen Fall mit kaltem Wasser abspülen. Sonst wird die Stärke abgewaschen, die Oberfläche glatt, und die Sauce rutscht ab. Auch nicht zu lange stehen lassen, denn sonst kleben die Nudeln zusammen.",
+       "Sauce abschmecken: Das Lorbeerblatt entfernen. Die Sauce mit Salz, Pfeffer und nur bei Bedarf einer Prise Zucker abschmecken. Die Hälfte des Basilikums grob zerzupfen und unterrühren. Ein Teil des Basilikums kommt später frisch obendrauf.",
+       "Nudeln in der Sauce schwenken: Die abgetropften Spaghetti direkt in die heiße Sauce geben, mit einer Zange oder Gabel gut vermengen und bei mittlerer Hitze 1 bis 2 Minuten schwenken. Nach und nach 3 bis 5 EL Nudelwasser zugeben, bis die Sauce seidig glänzt und gleichmäßig an den Spaghetti haftet. Ist sie zu dick, noch einen Schuss Wasser zugeben. Ist sie zu flüssig, noch kurz weiterschwenken. So nehmen die Nudeln Geschmack auf und das Gericht wird eine Einheit statt Nudeln mit Sauce obendrauf.",
+       "Anrichten und servieren: Die Spaghetti sofort auf vorgewärmte Teller geben. Mit einer Gabel und einem Löffel zu Nestern eindrehen. Mit Parmesan bestreuen, mit etwas Olivenöl beträufeln und mit frischem Basilikum garnieren. Sofort essen, denn Pasta wird schnell zäh und die Sauce zieht ein."
+      ],
+      "tips": [
+       "Wassermenge und Salz sind die wichtigsten Stellschrauben beim Nudelkochen: pro 100 g Pasta etwa 1 Liter Wasser und 10 g Salz pro Liter. Das Wasser sollte nach dem Salzen wieder richtig sprudeln, bevor die Nudeln hineinkommen.",
+       "Kein Öl ins Nudelwasser geben. Es verhindert das Verkleben nicht zuverlässig und legt sich als Film auf die Nudeln, an dem die Sauce schlechter haftet. Besser: gut umrühren und ausreichend Wasser verwenden.",
+       "Spaghetti nicht brechen. Die langen Nudeln mit einem Ende ins Wasser stellen und sobald sie weich werden, mit dem Löffel hineindrücken.",
+       "Pasta und Sauce sollten gleichzeitig fertig sein. Stellen Sie die Nudeln erst ins Wasser, wenn die Sauce ihre Köchelzeit fast hinter sich hat. Die Sauce lässt sich notfalls auf kleiner Flamme warm halten, die Nudeln nicht.",
+       "Für mehr Tiefe können Sie eine Karotte fein reiben und mit der Zwiebel andünsten. Sie rundet die Säure ab, ohne dass Sie Zucker brauchen.",
+       "Frische Tomaten gehen im Sommer auch: 1 kg reife Tomaten kreuzweise einschneiden, kurz überbrühen, häuten, würfeln und etwa 10 Minuten länger köcheln.",
+       "Reste der Sauce lassen sich 3 bis 4 Tage im Kühlschrank aufbewahren oder portionsweise einfrieren. Fertig gemischte Pasta wärmen Sie am besten in der Pfanne mit einem Schuss Wasser auf."
+      ]
+     }
+    }
+   ]
   }
  ]
 }
