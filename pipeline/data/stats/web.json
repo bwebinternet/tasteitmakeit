@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:31Z",
+ "updated": "2026-12-22T12:58Z",
  "host": "tasteitmakeit.com",
  "days": [
   {
@@ -36,25 +36,80 @@
    "date": "2026-12-21",
    "visits": 90,
    "pageviews": 90
+  },
+  {
+   "date": "2026-12-22",
+   "visits": 10,
+   "pageviews": 10
   }
  ],
  "last30": {
-  "from": "2026-11-21",
-  "to": "2026-12-21",
-  "visits": 200,
-  "pageviews": 240,
+  "from": "2026-11-22",
+  "to": "2026-12-22",
+  "visits": 210,
+  "pageviews": 250,
   "pages": [
+   {
+    "requestPath": "/de/",
+    "visits": 70,
+    "pageviews": 80
+   },
+   {
+    "requestPath": "/",
+    "visits": 50,
+    "pageviews": 60
+   },
+   {
+    "requestPath": "/de/muenchen/rosenkohl/",
+    "visits": 10,
+    "pageviews": 20
+   },
+   {
+    "requestPath": "/de/muenchen/ramen/",
+    "visits": 20,
+    "pageviews": 20
+   },
+   {
+    "requestPath": "/de/muenchen/hackfleisch-reis/",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/risotto/",
+    "visits": 10,
+    "pageviews": 10
+   },
    {
     "requestPath": "/de/suche/",
     "visits": 0,
-    "pageviews": 100
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/schweinefilet/",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/wirsing/",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/reis-gemuese-pfanne/",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/ueber-uns/",
+    "visits": 10,
+    "pageviews": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direkt)",
-    "visits": 190,
-    "pageviews": 190
+    "visits": 200,
+    "pageviews": 200
    },
    {
     "refererHost": "de.pinterest.com",
@@ -78,7 +133,7 @@
    },
    {
     "countryName": "DE",
-    "visits": 20
+    "visits": 30
    },
    {
     "countryName": "GB",
@@ -89,6 +144,15 @@
     "visits": 10
    }
   ],
-  "devices": []
+  "devices": [
+   {
+    "deviceType": "desktop",
+    "visits": 150
+   },
+   {
+    "deviceType": "mobile",
+    "visits": 60
+   }
+  ]
  }
 }
