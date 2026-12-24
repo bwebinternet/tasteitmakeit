@@ -2,42 +2,42 @@
  {
   "keyword": "plätzchen rezepte",
   "type": "top",
-  "value": 86,
+  "value": 81,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "plätzchen",
   "type": "top",
-  "value": 84,
+  "value": 81,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "rezepte weihnachten",
   "type": "top",
-  "value": 68,
+  "value": 69,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "schnelle rezepte",
   "type": "top",
-  "value": 65,
+  "value": 63,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "weihnachtsplätzchen",
   "type": "top",
-  "value": 63,
+  "value": 60,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "weihnachtsplätzchen rezepte",
   "type": "top",
-  "value": 62,
+  "value": 58,
   "parent": "rezepte",
   "level": 1
  },
@@ -51,12 +51,19 @@
  {
   "keyword": "kuchen rezepte",
   "type": "top",
+  "value": 46,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "kuchen",
+  "type": "top",
   "value": 45,
   "parent": "rezepte",
   "level": 1
  },
  {
-  "keyword": "einfache rezepte",
+  "keyword": "rosenkohl rezepte",
   "type": "top",
   "value": 41,
   "parent": "rezepte",
@@ -70,21 +77,21 @@
   "level": 1
  },
  {
-  "keyword": "rosenkohl rezepte",
+  "keyword": "hier und heute rezepte",
   "type": "top",
-  "value": 40,
+  "value": 39,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "einfache rezepte",
+  "type": "top",
+  "value": 39,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "hier und heute",
-  "type": "top",
-  "value": 38,
-  "parent": "rezepte",
-  "level": 1
- },
- {
-  "keyword": "hier und heute rezepte",
   "type": "top",
   "value": 38,
   "parent": "rezepte",
@@ -98,9 +105,9 @@
   "level": 1
  },
  {
-  "keyword": "wdr rezepte",
+  "keyword": "rezepte küchenschlacht",
   "type": "top",
-  "value": 36,
+  "value": 38,
   "parent": "rezepte",
   "level": 1
  },
@@ -112,28 +119,21 @@
   "level": 1
  },
  {
-  "keyword": "rezepte vegetarisch",
+  "keyword": "wdr rezepte",
   "type": "top",
-  "value": 33,
+  "value": 34,
   "parent": "rezepte",
   "level": 1
  },
  {
-  "keyword": "küchenschlacht rezepte",
+  "keyword": "rezepte vegetarisch",
   "type": "top",
-  "value": 33,
+  "value": 32,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "kekse rezepte",
-  "type": "top",
-  "value": 31,
-  "parent": "rezepte",
-  "level": 1
- },
- {
-  "keyword": "hackfleisch rezepte",
   "type": "top",
   "value": 30,
   "parent": "rezepte",
@@ -142,19 +142,12 @@
  {
   "keyword": "weihnachtsplätzchen rezepte von oma",
   "type": "rising",
-  "value": 700,
+  "value": 850,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "weihnachtskuchen rezepte",
-  "type": "rising",
-  "value": 600,
-  "parent": "rezepte",
-  "level": 1
- },
- {
-  "keyword": "weihnachtstorten rezepte",
   "type": "rising",
   "value": 450,
   "parent": "rezepte",
@@ -168,9 +161,16 @@
   "level": 1
  },
  {
-  "keyword": "rotkraut rezepte klassisch",
+  "keyword": "weihnachtstorten rezepte",
   "type": "rising",
   "value": 350,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "rotkraut rezepte klassisch",
+  "type": "rising",
+  "value": 300,
   "parent": "rezepte",
   "level": 1
  },
@@ -189,21 +189,7 @@
   "level": 1
  },
  {
-  "keyword": "weihnachtsbraten rezepte",
-  "type": "rising",
-  "value": 300,
-  "parent": "rezepte",
-  "level": 1
- },
- {
-  "keyword": "ausgefallene plätzchen rezepte",
-  "type": "rising",
-  "value": 250,
-  "parent": "rezepte",
-  "level": 1
- },
- {
-  "keyword": "weihnachtsessen rezepte",
+  "keyword": "hierundheute.de rezepte",
   "type": "rising",
   "value": 250,
   "parent": "rezepte",
@@ -212,6 +198,27 @@
  {
   "keyword": "leckere plätzchen rezepte",
   "type": "rising",
+  "value": 250,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "weihnachtsessen rezepte",
+  "type": "rising",
+  "value": 200,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "weihnachtsbraten rezepte",
+  "type": "rising",
+  "value": 200,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "die küchenschlacht rezepte",
+  "type": "rising",
   "value": 200,
   "parent": "rezepte",
   "level": 1
@@ -219,42 +226,56 @@
  {
   "keyword": "glutenfreie plätzchen rezepte",
   "type": "rising",
-  "value": 190,
+  "value": 200,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "rinderfilet rezepte",
   "type": "rising",
+  "value": 190,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "ausgefallene plätzchen rezepte",
+  "type": "rising",
   "value": 180,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "die küchenschlacht heute rezepte",
+  "type": "rising",
+  "value": 150,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "keks rezepte",
   "type": "rising",
-  "value": 170,
-  "parent": "rezepte",
-  "level": 1
- },
- {
-  "keyword": "spitzbuben rezept",
-  "type": "rising",
-  "value": 160,
+  "value": 150,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "weihnachtskekse rezepte",
   "type": "rising",
-  "value": 130,
+  "value": 140,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "tiramisu rezept",
+  "type": "rising",
+  "value": 140,
   "parent": "rezepte",
   "level": 1
  },
  {
   "keyword": "servicezeit rezepte heute",
   "type": "rising",
-  "value": 120,
+  "value": 130,
   "parent": "rezepte",
   "level": 1
  },
@@ -266,70 +287,63 @@
   "level": 1
  },
  {
-  "keyword": "tiramisu rezept",
-  "type": "rising",
-  "value": 120,
-  "parent": "rezepte",
-  "level": 1
- },
- {
-  "keyword": "landfrauen plätzchen rezepte",
-  "type": "rising",
-  "value": 120,
-  "parent": "rezepte",
-  "level": 1
- },
- {
   "keyword": "ninja creami rezepte",
   "type": "rising",
-  "value": 110,
+  "value": 120,
   "parent": "rezepte",
   "level": 1
  },
  {
-  "keyword": "rezept plätzchen",
+  "keyword": "engelsaugen rezept",
+  "type": "rising",
+  "value": 120,
+  "parent": "rezepte",
+  "level": 1
+ },
+ {
+  "keyword": "plätzchen rezept",
   "type": "top",
   "value": 100,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "plätzchen weihnachten rezepte",
+  "keyword": "plätzchen weihnachten",
   "type": "top",
-  "value": 45,
+  "value": 42,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "plätzchen weihnachten",
+  "keyword": "plätzchen weihnachten rezepte",
   "type": "top",
-  "value": 43,
+  "value": 41,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte für plätzchen",
   "type": "top",
-  "value": 37,
+  "value": 36,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "plätzchen backen rezepte",
   "type": "top",
-  "value": 22,
+  "value": 21,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "plätzchen backen",
   "type": "top",
-  "value": 20,
+  "value": 21,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "einfache rezepte plätzchen",
+  "keyword": "einfache plätzchen rezepte",
   "type": "top",
   "value": 18,
   "parent": "plätzchen rezepte",
@@ -338,12 +352,19 @@
  {
   "keyword": "einfache plätzchen",
   "type": "top",
-  "value": 18,
+  "value": 17,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "omas plätzchen rezepte",
+  "type": "top",
+  "value": 17,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "leckere plätzchen",
   "type": "top",
   "value": 16,
   "parent": "plätzchen rezepte",
@@ -352,196 +373,203 @@
  {
   "keyword": "kekse",
   "type": "top",
-  "value": 16,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "leckere plätzchen",
-  "type": "top",
   "value": 15,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "vanillekipferl rezept",
+  "keyword": "landfrauen plätzchen rezepte",
   "type": "top",
   "value": 14,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "plätzchen rezepte schoko",
+  "keyword": "rezept vanillekipferl",
   "type": "top",
   "value": 13,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "dr oetker",
+  "keyword": "dr oetker plätzchen rezepte",
   "type": "top",
-  "value": 12,
+  "value": 11,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "dr oetker plätzchen",
+  "keyword": "schnelle plätzchen rezepte",
   "type": "top",
-  "value": 12,
+  "value": 11,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle plätzchen",
+  "type": "top",
+  "value": 11,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "plätzchen rezepte mit marmelade",
+  "type": "rising",
+  "value": 205700,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "plätzchen mit marmelade",
+  "type": "rising",
+  "value": 155800,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "butter plätzchen",
+  "type": "rising",
+  "value": 130500,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache schnelle plätzchen rezepte",
+  "type": "rising",
+  "value": 111000,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "plätzchen für diabetiker rezepte",
+  "type": "rising",
+  "value": 102050,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte mit eigelb",
   "type": "rising",
-  "value": 126900,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "ausstechplätzchen",
-  "type": "rising",
-  "value": 119700,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "zimtschnecken plätzchen",
-  "type": "rising",
-  "value": 116850,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "wdr plätzchen rezepte",
-  "type": "rising",
-  "value": 97550,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "nussecken plätzchen",
-  "type": "rising",
-  "value": 92350,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "plätzchen rezepte vegan",
-  "type": "rising",
-  "value": 87300,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "nuss plätzchen",
-  "type": "rising",
-  "value": 76600,
+  "value": 92700,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "zuckerfreie plätzchen",
   "type": "rising",
-  "value": 71300,
+  "value": 85250,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "toffifee plätzchen",
+  "keyword": "zimtschnecken plätzchen",
   "type": "rising",
-  "value": 70550,
+  "value": 80200,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "sallys welt rezepte",
+  "keyword": "mürbeteig plätzchen rezept",
   "type": "rising",
-  "value": 68950,
+  "value": 63700,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "ddr plätzchen rezepte",
+  "type": "rising",
+  "value": 63400,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "kokosmakronen rezept",
+  "type": "rising",
+  "value": 63000,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "ausstechplätzchen",
+  "type": "rising",
+  "value": 58700,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr plätzchen rezepte",
+  "type": "rising",
+  "value": 58300,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "klassische plätzchen rezepte",
+  "type": "rising",
+  "value": 57000,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "cookies rezept",
   "type": "rising",
-  "value": 68500,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "eiweiss rezepte",
-  "type": "rising",
-  "value": 67100,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "beste plätzchen rezept",
-  "type": "rising",
-  "value": 55900,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "dr. oetker plätzchen rezepte",
-  "type": "rising",
-  "value": 49300,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "plätzchen rezepte ausgefallen",
-  "type": "rising",
-  "value": 48100,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "leckere plätzchen rezepte weihnachten",
-  "type": "rising",
-  "value": 46650,
+  "value": 53550,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "marmeladen plätzchen",
   "type": "rising",
-  "value": 46600,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "linzer plätzchen rezept",
-  "type": "rising",
-  "value": 45550,
-  "parent": "plätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "omas beste plätzchen rezepte",
-  "type": "rising",
-  "value": 41450,
+  "value": 46550,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "zuckerfreie plätzchen rezepte",
   "type": "rising",
-  "value": 40450,
+  "value": 45850,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "außergewöhnliche plätzchen rezepte",
+  "type": "rising",
+  "value": 42200,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "haferflockenplätzchen",
   "type": "rising",
-  "value": 38550,
+  "value": 41700,
   "parent": "plätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "schokoplätzchen",
+  "keyword": "sallys welt rezepte",
   "type": "rising",
-  "value": 37850,
+  "value": 38600,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "plätzchen rezepte ausgefallen",
+  "type": "rising",
+  "value": 38500,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "leichte plätzchen rezepte",
+  "type": "rising",
+  "value": 37650,
+  "parent": "plätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "omas beste plätzchen rezepte",
+  "type": "rising",
+  "value": 33350,
   "parent": "plätzchen rezepte",
   "level": 2
  },
@@ -553,13 +581,6 @@
   "level": 2
  },
  {
-  "keyword": "rezepte plätzchen weihnachten",
-  "type": "top",
-  "value": 71,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
   "keyword": "rezepte zu weihnachten",
   "type": "top",
   "value": 71,
@@ -567,86 +588,86 @@
   "level": 2
  },
  {
-  "keyword": "dessert",
+  "keyword": "rezepte plätzchen weihnachten",
   "type": "top",
-  "value": 31,
+  "value": 71,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "dessert weihnachten",
+  "keyword": "rezepte dessert weihnachten",
   "type": "top",
-  "value": 30,
+  "value": 34,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "dessert",
+  "type": "top",
+  "value": 34,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "weihnachten dessert",
+  "type": "top",
+  "value": 33,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "dessert rezepte",
   "type": "top",
-  "value": 30,
+  "value": 33,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "weihnachten dessert rezepte",
+  "keyword": "nachtisch weihnachten",
   "type": "top",
-  "value": 30,
+  "value": 24,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "kuchen weihnachten",
   "type": "top",
-  "value": 22,
+  "value": 24,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "kuchen",
+  "keyword": "rezepte nachtisch weihnachten",
   "type": "top",
-  "value": 22,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "nachtisch rezepte weihnachten",
-  "type": "top",
-  "value": 22,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "vorspeise weihnachten",
-  "type": "top",
-  "value": 22,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "weihnachten nachtisch",
-  "type": "top",
-  "value": 22,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "nachtisch",
-  "type": "top",
-  "value": 21,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "kuchen rezepte weihnachten",
-  "type": "top",
-  "value": 20,
+  "value": 23,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "nachtisch rezepte",
   "type": "top",
-  "value": 20,
+  "value": 23,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "nachtisch",
+  "type": "top",
+  "value": 22,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "essen weihnachten",
+  "type": "top",
+  "value": 21,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "vorspeise weihnachten",
+  "type": "top",
+  "value": 19,
   "parent": "rezepte weihnachten",
   "level": 2
  },
@@ -658,13 +679,6 @@
   "level": 2
  },
  {
-  "keyword": "essen weihnachten",
-  "type": "top",
-  "value": 17,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
   "keyword": "backen weihnachten rezepte",
   "type": "top",
   "value": 17,
@@ -672,205 +686,261 @@
   "level": 2
  },
  {
-  "keyword": "fingerfood",
+  "keyword": "kekse rezepte weihnachten",
+  "type": "top",
+  "value": 16,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "lachs rezepte weihnachten",
   "type": "rising",
-  "value": 267950,
+  "value": 241950,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "lachs rezepte",
+  "type": "rising",
+  "value": 216900,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "fingerfood weihnachten",
   "type": "rising",
-  "value": 230250,
+  "value": 215400,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "fingerfood rezepte",
+  "keyword": "fingerfood",
   "type": "rising",
-  "value": 223050,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "blätterteig rezepte weihnachten",
-  "type": "rising",
-  "value": 216800,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "vegetarische rezepte weihnachten",
-  "type": "rising",
-  "value": 212850,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "vegetarische rezepte",
-  "type": "rising",
-  "value": 212800,
+  "value": 213700,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "leckere rezepte weihnachten",
   "type": "rising",
-  "value": 174000,
+  "value": 206700,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "vegan weihnachten rezepte",
+  "keyword": "fingerfood rezepte",
   "type": "rising",
-  "value": 167100,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "salat rezepte",
-  "type": "rising",
-  "value": 162150,
+  "value": 171250,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "salat rezepte weihnachten",
   "type": "rising",
-  "value": 149000,
+  "value": 167000,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "salat weihnachten",
+  "keyword": "vegan weihnachten rezepte",
   "type": "rising",
-  "value": 125300,
+  "value": 154000,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "torten rezepte",
+  "keyword": "blechkuchen rezepte",
   "type": "rising",
-  "value": 123850,
+  "value": 153550,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "salat rezepte",
+  "type": "rising",
+  "value": 152950,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "keks rezepte weihnachten",
+  "type": "rising",
+  "value": 152250,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "suppen rezepte",
+  "type": "rising",
+  "value": 151000,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "essen zu weihnachten",
+  "type": "rising",
+  "value": 150000,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "fisch rezepte",
   "type": "rising",
-  "value": 114000,
+  "value": 144750,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "wdr rezepte weihnachten",
+  "keyword": "blechkuchen weihnachten",
   "type": "rising",
-  "value": 106100,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "gebäckpresse rezepte weihnachten",
-  "type": "rising",
-  "value": 104750,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "tiramisu weihnachten",
-  "type": "rising",
-  "value": 104200,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "edeka rezepte weihnachten",
-  "type": "rising",
-  "value": 103550,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "tiramisu",
-  "type": "rising",
-  "value": 100550,
-  "parent": "rezepte weihnachten",
-  "level": 2
- },
- {
-  "keyword": "torte weihnachten",
-  "type": "rising",
-  "value": 99750,
+  "value": 141450,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
   "keyword": "raclette rezepte weihnachten",
   "type": "rising",
-  "value": 94400,
+  "value": 134850,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "desserts weihnachten rezepte",
+  "keyword": "wdr rezepte weihnachten",
   "type": "rising",
-  "value": 94150,
+  "value": 129750,
   "parent": "rezepte weihnachten",
   "level": 2
  },
  {
-  "keyword": "rezept",
+  "keyword": "fisch rezepte weihnachten",
+  "type": "rising",
+  "value": 129300,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "weihnachten fisch rezepte",
+  "type": "rising",
+  "value": 122750,
+  "parent": "rezepte weihnachten",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle einfache rezepte",
   "type": "top",
   "value": 100,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "einfache schnelle rezepte",
-  "type": "top",
-  "value": 78,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
   "keyword": "schnelle gerichte",
   "type": "top",
-  "value": 56,
+  "value": 67,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelle rezepte abendessen",
+  "keyword": "schnelle abendessen rezepte",
   "type": "top",
-  "value": 55,
+  "value": 64,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "gesunde schnelle rezepte",
   "type": "top",
-  "value": 51,
+  "value": 57,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "gesunde rezepte",
   "type": "top",
-  "value": 51,
+  "value": 57,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "schnelle rezepte mittagessen",
   "type": "top",
-  "value": 47,
+  "value": 53,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte mittagessen",
   "type": "top",
-  "value": 47,
+  "value": 53,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "leckere schnelle rezepte",
+  "type": "top",
+  "value": 44,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "blätterteig",
+  "type": "top",
+  "value": 37,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle blätterteig rezepte",
+  "type": "top",
+  "value": 37,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle essen rezepte",
+  "type": "top",
+  "value": 36,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle kuchen",
+  "type": "top",
+  "value": 35,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle kuchen rezepte",
+  "type": "top",
+  "value": 33,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "pasta rezepte",
+  "type": "top",
+  "value": 32,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "hensslers schnelle nummer",
+  "type": "top",
+  "value": 31,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "leckere rezepte",
+  "type": "top",
+  "value": 31,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "hensslers schnelle nummer rezepte",
+  "type": "top",
+  "value": 31,
   "parent": "schnelle rezepte",
   "level": 2
  },
@@ -882,196 +952,112 @@
   "level": 2
  },
  {
-  "keyword": "schnelle blätterteig rezepte",
-  "type": "top",
-  "value": 30,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle essen rezepte",
-  "type": "top",
-  "value": 30,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle plätzchen rezepte",
-  "type": "top",
-  "value": 29,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle plätzchen",
-  "type": "top",
-  "value": 29,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle leckere rezepte",
-  "type": "top",
-  "value": 27,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "blätterteig",
-  "type": "top",
-  "value": 26,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle rezepte vegetarisch",
-  "type": "top",
-  "value": 25,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "leckere rezepte",
-  "type": "top",
-  "value": 25,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache schnelle plätzchen rezepte",
+  "keyword": "schnelle vegetarische gerichte",
   "type": "rising",
-  "value": 168150,
+  "value": 78050,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelle low carb rezepte",
+  "keyword": "schnelle rezepte für weihnachten",
   "type": "rising",
-  "value": 82950,
+  "value": 53800,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "vegetarische gerichte",
+  "keyword": "schnelle rezepte mit fleisch",
   "type": "rising",
-  "value": 56800,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle abendbrot rezepte",
-  "type": "rising",
-  "value": 20000,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle weihnachtsessen",
-  "type": "rising",
-  "value": 19850,
+  "value": 34600,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "schnelle weihnachtsessen rezepte",
   "type": "rising",
-  "value": 19300,
+  "value": 19550,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "schnelle rezepte mit frischen champignons",
   "type": "rising",
-  "value": 15850,
+  "value": 17400,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelle kalorienarme rezepte",
+  "keyword": "schnelle gesunde gerichte",
   "type": "rising",
-  "value": 15800,
+  "value": 16300,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle abendbrot rezepte",
+  "type": "rising",
+  "value": 15850,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "schnelle pasta rezepte wenig zutaten",
   "type": "rising",
-  "value": 15350,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle leckere plätzchen rezepte",
-  "type": "rising",
-  "value": 11150,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle rezepte für heiligabend",
-  "type": "rising",
-  "value": 10800,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "hackfleisch gerichte",
-  "type": "rising",
-  "value": 10650,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle hackfleisch rezepte ofen",
-  "type": "rising",
-  "value": 9900,
+  "value": 14250,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "schnelles mittagessen",
   "type": "rising",
-  "value": 9500,
+  "value": 11800,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelle nutella rezepte",
+  "keyword": "schnelle rezepte mit frischem blattspinat",
   "type": "rising",
-  "value": 9200,
+  "value": 10650,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle und günstige rezepte",
+  "type": "rising",
+  "value": 10000,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle hackfleisch rezepte ofen",
+  "type": "rising",
+  "value": 9950,
+  "parent": "schnelle rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle rezepte für heiligabend",
+  "type": "rising",
+  "value": 9350,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
   "keyword": "nudelgerichte",
   "type": "rising",
-  "value": 8950,
+  "value": 8850,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelle nachspeisen rezepte",
+  "keyword": "schnelle leckere plätzchen rezepte",
   "type": "rising",
-  "value": 8900,
+  "value": 8750,
   "parent": "schnelle rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelle keks rezepte",
-  "type": "rising",
-  "value": 8900,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "air fryer rezepte",
-  "type": "rising",
-  "value": 8650,
-  "parent": "schnelle rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsplätzchen rezept",
+  "keyword": "rezept weihnachtsplätzchen",
   "type": "top",
   "value": 100,
   "parent": "weihnachtsplätzchen rezepte",
@@ -1080,33 +1066,19 @@
  {
   "keyword": "weihnachtsplätzchen alte rezepte",
   "type": "top",
-  "value": 51,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "plätzchen rezept",
-  "type": "top",
-  "value": 31,
+  "value": 49,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte für weihnachtsplätzchen",
   "type": "top",
-  "value": 29,
+  "value": 30,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "rezept vanillekipferl",
-  "type": "top",
-  "value": 21,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsplätzchen backen",
+  "keyword": "vanillekipferl rezept",
   "type": "top",
   "value": 18,
   "parent": "weihnachtsplätzchen rezepte",
@@ -1115,161 +1087,154 @@
  {
   "keyword": "weihnachtsplätzchen backen rezepte",
   "type": "top",
-  "value": 17,
+  "value": 15,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "butterplätzchen",
   "type": "top",
-  "value": 12,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsplätzchen zum ausstechen",
-  "type": "top",
-  "value": 12,
+  "value": 13,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "einfache weihnachtsplätzchen",
   "type": "top",
+  "value": 13,
+  "parent": "weihnachtsplätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "weihnachtsplätzchen backen",
+  "type": "top",
   "value": 12,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "engelsaugen",
-  "type": "top",
-  "value": 11,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsplätzchen einfache rezepte",
-  "type": "top",
-  "value": 11,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsplätzchen rezepte zum ausstechen",
-  "type": "top",
-  "value": 11,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "kokosmakronen",
   "type": "top",
-  "value": 11,
+  "value": 12,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "die besten weihnachtsplätzchen rezepte",
-  "type": "rising",
-  "value": 149050,
+  "keyword": "einfache weihnachtsplätzchen rezepte",
+  "type": "top",
+  "value": 10,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "weihnachtsplätzchen ohne zucker",
-  "type": "rising",
-  "value": 133600,
+  "keyword": "weihnachtskekse",
+  "type": "top",
+  "value": 9,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "weihnachtsplätzchen schokolade",
-  "type": "rising",
-  "value": 126400,
+  "keyword": "dr oetker",
+  "type": "top",
+  "value": 9,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "dr oetker rezepte",
-  "type": "rising",
-  "value": 125150,
+  "keyword": "weihnachtsplätzchen rezepte zum ausstechen",
+  "type": "top",
+  "value": 8,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "beste weihnachtsplätzchen rezepte",
-  "type": "rising",
-  "value": 117250,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "kokosmakronen rezept",
-  "type": "rising",
-  "value": 92050,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "klassische weihnachtsplätzchen rezepte",
-  "type": "rising",
-  "value": 66050,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "glutenfreie weihnachtsplätzchen",
-  "type": "rising",
-  "value": 57650,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsplätzchen ohne ei",
-  "type": "rising",
-  "value": 53550,
+  "keyword": "dr oetker weihnachtsplätzchen",
+  "type": "top",
+  "value": 8,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "glutenfreie weihnachtsplätzchen rezepte",
-  "type": "rising",
-  "value": 48450,
-  "parent": "weihnachtsplätzchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "wir in bayern rezepte",
-  "type": "rising",
-  "value": 37350,
+  "type": "top",
+  "value": 6,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "omas weihnachtsplätzchen rezepte",
   "type": "rising",
-  "value": 32150,
+  "value": 96350,
+  "parent": "weihnachtsplätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "plätzchenteig",
+  "type": "rising",
+  "value": 73050,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
   "keyword": "weihnachtsplätzchen mit marmelade",
   "type": "rising",
-  "value": 31300,
+  "value": 63600,
   "parent": "weihnachtsplätzchen rezepte",
   "level": 2
  },
  {
-  "keyword": "kekse rezept",
+  "keyword": "weihnachtsplätzchen ohne ei",
   "type": "rising",
-  "value": 60,
+  "value": 48900,
   "parent": "weihnachtsplätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "klassische weihnachtsplätzchen rezepte",
+  "type": "rising",
+  "value": 47250,
+  "parent": "weihnachtsplätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "vegane weihnachtsplätzchen rezepte",
+  "type": "rising",
+  "value": 28650,
+  "parent": "weihnachtsplätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "mürbeteig plätzchen",
+  "type": "rising",
+  "value": 18350,
+  "parent": "weihnachtsplätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schokoplätzchen",
+  "type": "rising",
+  "value": 14150,
+  "parent": "weihnachtsplätzchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "essen trinken rezepte",
+  "type": "top",
+  "value": 100,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "essen und trinken rezepte",
+  "type": "top",
+  "value": 95,
+  "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "essen und trinken",
   "type": "top",
-  "value": 100,
+  "value": 95,
   "parent": "essen rezepte",
   "level": 2
  },
@@ -1281,7 +1246,7 @@
   "level": 2
  },
  {
-  "keyword": "rezepte ideen",
+  "keyword": "essen ideen",
   "type": "top",
   "value": 34,
   "parent": "essen rezepte",
@@ -1290,35 +1255,21 @@
  {
   "keyword": "essen kochen",
   "type": "top",
-  "value": 34,
+  "value": 30,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "essen ideen",
+  "keyword": "rezepte ideen",
   "type": "top",
-  "value": 33,
+  "value": 28,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelles essen",
+  "keyword": "schnelles essen rezepte",
   "type": "top",
-  "value": 27,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "auflauf",
-  "type": "top",
-  "value": 25,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "rezepte abendessen",
-  "type": "top",
-  "value": 25,
+  "value": 28,
   "parent": "essen rezepte",
   "level": 2
  },
@@ -1330,217 +1281,231 @@
   "level": 2
  },
  {
-  "keyword": "gesund essen rezepte",
+  "keyword": "schnelles essen",
   "type": "top",
-  "value": 22,
+  "value": 24,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "essen rezepte gesund",
+  "type": "top",
+  "value": 24,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "gesundes essen",
   "type": "top",
-  "value": 21,
+  "value": 23,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezepte abendessen",
+  "type": "top",
+  "value": 19,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "gesundes essen rezepte",
+  "type": "top",
+  "value": 18,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "silvester essen",
   "type": "top",
-  "value": 17,
+  "value": 16,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "gesunde essen rezepte",
+  "keyword": "auflauf rezepte",
   "type": "top",
-  "value": 17,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "abend essen rezepte",
-  "type": "top",
-  "value": 15,
+  "value": 16,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte mit kartoffeln",
   "type": "top",
+  "value": 16,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "silvester rezepte",
+  "type": "top",
   "value": 15,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "essen zu weihnachten",
-  "type": "top",
-  "value": 14,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "silvester essen rezepte",
-  "type": "top",
-  "value": 14,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "lachs rezepte",
-  "type": "top",
-  "value": 14,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "vegane rezepte",
+  "keyword": "heiligabend essen",
   "type": "rising",
-  "value": 108650,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsmarkt essen rezepte",
-  "type": "rising",
-  "value": 101000,
+  "value": 123700,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "weihnachts essen",
   "type": "rising",
-  "value": 88150,
+  "value": 115950,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "rezepte mit hähnchen",
+  "keyword": "essen bei erkältung rezepte",
   "type": "rising",
-  "value": 87500,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "haferflocken rezepte",
-  "type": "rising",
-  "value": 77650,
+  "value": 74100,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "thanksgiving essen rezepte",
   "type": "rising",
-  "value": 52250,
+  "value": 56600,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "buffet essen",
+  "keyword": "haferflocken rezepte",
   "type": "rising",
-  "value": 34400,
+  "value": 54850,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "ndr rezepte",
+  "keyword": "vegetarisches essen rezepte",
   "type": "rising",
-  "value": 32100,
+  "value": 36850,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "silvester essen ideen",
   "type": "rising",
-  "value": 32000,
+  "value": 33200,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "schonkost rezepte",
   "type": "rising",
-  "value": 31950,
+  "value": 31100,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "essen ohne fleisch rezepte",
+  "keyword": "essen für heiligabend",
   "type": "rising",
-  "value": 30250,
+  "value": 29800,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "magenschonendes essen rezepte",
+  "keyword": "besser essen rezepte",
   "type": "rising",
-  "value": 26700,
+  "value": 28400,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte für raclette essen",
   "type": "rising",
-  "value": 24900,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "bowl rezepte",
-  "type": "rising",
-  "value": 20800,
+  "value": 27050,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "essen & trinken rezepte",
   "type": "rising",
-  "value": 20800,
-  "parent": "essen rezepte",
-  "level": 2
- },
- {
-  "keyword": "geiles essen rezepte",
-  "type": "rising",
-  "value": 20650,
+  "value": 20250,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "tapas rezepte",
   "type": "rising",
-  "value": 20550,
+  "value": 19750,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "thai essen rezepte",
+  "keyword": "kartoffelgratin",
   "type": "rising",
-  "value": 20400,
+  "value": 19200,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "bowl rezepte",
+  "type": "rising",
+  "value": 18800,
   "parent": "essen rezepte",
   "level": 2
  },
  {
   "keyword": "essen an heiligabend rezepte",
   "type": "rising",
-  "value": 19000,
+  "value": 18550,
   "parent": "essen rezepte",
   "level": 2
  },
  {
-  "keyword": "kuchen rezept",
+  "keyword": "geiles essen rezepte",
+  "type": "rising",
+  "value": 18200,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "mexikanisches essen",
+  "type": "rising",
+  "value": 17700,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "was essen bei erkältung rezepte",
+  "type": "rising",
+  "value": 15800,
+  "parent": "essen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezept",
   "type": "top",
   "value": 100,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "rezepte für kuchen",
+  "keyword": "kuchen rezept",
   "type": "top",
-  "value": 53,
+  "value": 98,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "kuchen backen rezepte",
+  "keyword": "rezepte für kuchen",
+  "type": "top",
+  "value": 51,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezepte backen",
+  "type": "top",
+  "value": 39,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "backen",
   "type": "top",
   "value": 39,
   "parent": "kuchen rezepte",
@@ -1549,372 +1514,197 @@
  {
   "keyword": "kuchen backen",
   "type": "top",
+  "value": 39,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "kuchen backen rezepte",
+  "type": "top",
   "value": 38,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "schnelle kuchen rezepte",
+  "keyword": "kuchen rezepte weihnachten",
   "type": "top",
-  "value": 22,
+  "value": 33,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
   "keyword": "torte",
   "type": "top",
-  "value": 20,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache kuchen rezepte",
-  "type": "top",
-  "value": 19,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtliche kuchen rezepte",
-  "type": "top",
-  "value": 15,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtliche kuchen",
-  "type": "top",
-  "value": 13,
+  "value": 24,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
   "keyword": "kuchen rezepte schoko",
   "type": "top",
-  "value": 13,
+  "value": 20,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "kuchen ohne backen",
+  "keyword": "torten",
   "type": "top",
-  "value": 13,
+  "value": 16,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "muffins",
+  "keyword": "weihnachtliche kuchen",
   "type": "top",
-  "value": 13,
+  "value": 16,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache kuchen rezepte",
+  "type": "top",
+  "value": 14,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schoko kuchen",
+  "type": "top",
+  "value": 14,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "kaffee oder tee",
+  "type": "top",
+  "value": 14,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "spekulatius kuchen",
+  "type": "rising",
+  "value": 213450,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
   "keyword": "weihnachtskuchen",
-  "type": "top",
-  "value": 12,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "blechkuchen",
-  "type": "top",
-  "value": 11,
+  "type": "rising",
+  "value": 211550,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
   "keyword": "weihnachts kuchen rezepte",
   "type": "rising",
-  "value": 134500,
+  "value": 154250,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
   "keyword": "weihnachts kuchen",
   "type": "rising",
-  "value": 99300,
+  "value": 154150,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "kuchen für weihnachten",
+  "type": "rising",
+  "value": 102100,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
   "keyword": "kuchen für weihnachten rezepte",
   "type": "rising",
-  "value": 93300,
+  "value": 94600,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "back rezepte",
+  "keyword": "backen weihnachten kuchen",
   "type": "rising",
-  "value": 36750,
+  "value": 47900,
+  "parent": "kuchen rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "kuchen mit spekulatius",
+  "type": "rising",
+  "value": 37450,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
   "keyword": "leichte kuchen rezepte",
   "type": "rising",
-  "value": 31500,
+  "value": 31750,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "apfel zimt kuchen",
+  "keyword": "back rezepte",
   "type": "rising",
-  "value": 18600,
+  "value": 29550,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "dr. oetker rezepte",
+  "keyword": "dessert weihnachten",
   "type": "rising",
-  "value": 16900,
+  "value": 29550,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "kasten kuchen rezepte",
+  "keyword": "sally rezepte",
   "type": "rising",
-  "value": 15600,
+  "value": 27000,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "weihnachtsgebäck rezepte",
+  "keyword": "leckerschmecker rezepte",
   "type": "rising",
-  "value": 15400,
+  "value": 24700,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "kleine kuchen 18 cm springform rezepte",
+  "keyword": "kuchen rezepte ohne eier",
   "type": "rising",
-  "value": 14950,
+  "value": 24100,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "sallys welt",
+  "keyword": "mandarinen schmand kuchen",
   "type": "rising",
-  "value": 14900,
+  "value": 23000,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "schoko kirsch kuchen",
+  "keyword": "gewürzkuchen",
   "type": "rising",
-  "value": 14450,
+  "value": 19150,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "auflauf rezepte",
+  "keyword": "glutenfreier kuchen",
   "type": "rising",
-  "value": 13150,
+  "value": 18750,
   "parent": "kuchen rezepte",
   "level": 2
  },
  {
-  "keyword": "zitronenkuchen rezept",
+  "keyword": "nutella kuchen",
   "type": "rising",
-  "value": 13150,
+  "value": 17400,
   "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "maulwurfkuchen",
-  "type": "rising",
-  "value": 12650,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "fantakuchen",
-  "type": "rising",
-  "value": 12050,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "geburtstags kuchen rezepte",
-  "type": "rising",
-  "value": 10700,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "russischer zupfkuchen",
-  "type": "rising",
-  "value": 10400,
-  "parent": "kuchen rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache plätzchen rezepte",
-  "type": "top",
-  "value": 69,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "leckere einfache rezepte",
-  "type": "top",
-  "value": 36,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache gesunde rezepte",
-  "type": "top",
-  "value": 31,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "schnelle und einfache rezepte",
-  "type": "top",
-  "value": 30,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte backen",
-  "type": "top",
-  "value": 30,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache abendessen rezepte",
-  "type": "top",
-  "value": 28,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "vegane einfache rezepte",
-  "type": "top",
-  "value": 26,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte weihnachten",
-  "type": "top",
-  "value": 26,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte mittagessen",
-  "type": "top",
-  "value": 25,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte abendessen",
-  "type": "top",
-  "value": 25,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache cocktail rezepte",
-  "type": "top",
-  "value": 23,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte mit hackfleisch",
-  "type": "top",
-  "value": 17,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache vegetarische rezepte",
-  "type": "top",
-  "value": 15,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache pasta rezepte",
-  "type": "top",
-  "value": 15,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache dessert rezepte",
-  "type": "top",
-  "value": 6,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte zu weihnachten",
-  "type": "top",
-  "value": 4,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache keks rezepte",
-  "type": "top",
-  "value": 3,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache desserts rezepte",
-  "type": "top",
-  "value": 2,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache salate rezepte",
-  "type": "top",
-  "value": 2,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache pasta rezepte wenig zutaten",
-  "type": "top",
-  "value": 1,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte zum kochen",
-  "type": "top",
-  "value": 1,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache bowl rezepte",
-  "type": "rising",
-  "value": 14300,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache rezepte für viele personen",
-  "type": "rising",
-  "value": 14150,
-  "parent": "einfache rezepte",
-  "level": 2
- },
- {
-  "keyword": "einfache makronen rezepte",
-  "type": "rising",
-  "value": 13500,
-  "parent": "einfache rezepte",
   "level": 2
  },
  {
@@ -1925,51 +1715,65 @@
   "level": 2
  },
  {
-  "keyword": "rezept rosenkohl",
+  "keyword": "rosenkohl rezept",
   "type": "top",
   "value": 44,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
-  "keyword": "rosenkohl rezepte auflauf",
+  "keyword": "rosenkohl auflauf rezepte",
   "type": "top",
-  "value": 22,
+  "value": 20,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
   "keyword": "rosenkohl auflauf",
   "type": "top",
-  "value": 19,
+  "value": 20,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
   "keyword": "rosenkohl rezepte pfanne",
   "type": "top",
-  "value": 17,
+  "value": 16,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
   "keyword": "rezept mit rosenkohl",
   "type": "top",
-  "value": 14,
+  "value": 16,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte für rosenkohl",
   "type": "top",
+  "value": 16,
+  "parent": "rosenkohl rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rosenkohl ofen",
+  "type": "top",
   "value": 14,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
-  "keyword": "rosenkohl rezepte mit speck",
+  "keyword": "rosenkohl kochen",
   "type": "top",
-  "value": 10,
+  "value": 12,
+  "parent": "rosenkohl rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rosenkohl suppe rezepte",
+  "type": "top",
+  "value": 11,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
@@ -1981,14 +1785,14 @@
   "level": 2
  },
  {
-  "keyword": "rosenkohl gerichte",
+  "keyword": "rosenkohl mit speck rezepte",
   "type": "top",
   "value": 8,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
-  "keyword": "rosenkohl kochen",
+  "keyword": "rosenkohl beilage",
   "type": "top",
   "value": 8,
   "parent": "rosenkohl rezepte",
@@ -1997,19 +1801,12 @@
  {
   "keyword": "rosenkohl mit speck",
   "type": "top",
-  "value": 8,
+  "value": 7,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
-  "keyword": "rosenkohl rezepte vegan",
-  "type": "top",
-  "value": 6,
-  "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "blumenkohl",
+  "keyword": "rosenkohl zubereiten",
   "type": "top",
   "value": 6,
   "parent": "rosenkohl rezepte",
@@ -2030,14 +1827,7 @@
   "level": 2
  },
  {
-  "keyword": "rosenkohl im ofen",
-  "type": "top",
-  "value": 2,
-  "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "rewe rezepte",
+  "keyword": "grünkohl",
   "type": "top",
   "value": 1,
   "parent": "rosenkohl rezepte",
@@ -2051,91 +1841,56 @@
   "level": 2
  },
  {
-  "keyword": "schweinefilet rezepte",
-  "type": "rising",
-  "value": 19350,
-  "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "rosenkohl curry rezepte",
-  "type": "rising",
-  "value": 18700,
-  "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "zora klipp rezepte",
-  "type": "rising",
-  "value": 17300,
-  "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "rosenkohl einfrieren",
-  "type": "rising",
-  "value": 16950,
+  "keyword": "rewe rezepte",
+  "type": "top",
+  "value": 1,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
   "keyword": "flower sprouts rezepte",
   "type": "rising",
-  "value": 16950,
+  "value": 22450,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
-  "keyword": "flower sprouts",
+  "keyword": "schweinefilet rezepte",
   "type": "rising",
-  "value": 16350,
+  "value": 19650,
+  "parent": "rosenkohl rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rosenkohl einfrieren",
+  "type": "rising",
+  "value": 17500,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
   "keyword": "was passt zu rosenkohl",
   "type": "rising",
-  "value": 14850,
-  "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "rezepte mit blumenkohl",
-  "type": "rising",
-  "value": 14800,
+  "value": 14750,
   "parent": "rosenkohl rezepte",
   "level": 2
  },
  {
   "keyword": "rosenkohl aus dem ofen",
   "type": "rising",
-  "value": 14750,
+  "value": 14450,
   "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "rosenkohl kochen wie lange",
-  "type": "rising",
-  "value": 14000,
-  "parent": "rosenkohl rezepte",
-  "level": 2
- },
- {
-  "keyword": "rezepte wdr hier und heute",
-  "type": "top",
-  "value": 100,
-  "parent": "hier und heute rezepte",
-  "level": 2
- },
- {
-  "keyword": "hier und heute wdr rezepte heute",
-  "type": "top",
-  "value": 100,
-  "parent": "hier und heute rezepte",
   "level": 2
  },
  {
   "keyword": "wdr rezepte hier und heute",
+  "type": "top",
+  "value": 100,
+  "parent": "hier und heute rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr hier und heute",
   "type": "top",
   "value": 100,
   "parent": "hier und heute rezepte",
@@ -2156,9 +1911,23 @@
   "level": 2
  },
  {
+  "keyword": "hier und heute wdr rezepte",
+  "type": "top",
+  "value": 100,
+  "parent": "hier und heute rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "hier und heute rezepte von heute",
+  "type": "top",
+  "value": 70,
+  "parent": "hier und heute rezepte",
+  "level": 2
+ },
+ {
   "keyword": "wdr rezepte von heute",
   "type": "top",
-  "value": 29,
+  "value": 27,
   "parent": "hier und heute rezepte",
   "level": 2
  },
@@ -2170,42 +1939,35 @@
   "level": 2
  },
  {
-  "keyword": "hier und heute rezept heute",
-  "type": "top",
-  "value": 17,
-  "parent": "hier und heute rezepte",
-  "level": 2
- },
- {
   "keyword": "hier und heute rezepte marcel seeger",
   "type": "top",
-  "value": 16,
+  "value": 14,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "kaffee oder tee heute",
+  "keyword": "kaffee oder tee rezepte",
   "type": "top",
   "value": 11,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "kaffee oder tee",
+  "keyword": "kaffee oder tee rezepte heute",
   "type": "top",
   "value": 10,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "kaffee oder tee rezepte heute",
+  "keyword": "kaffee oder tee heute",
   "type": "top",
   "value": 9,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "hier und heute rezepte theresa knipschild",
+  "keyword": "hier und heute rezept heute",
   "type": "top",
   "value": 9,
   "parent": "hier und heute rezepte",
@@ -2226,304 +1988,367 @@
   "level": 2
  },
  {
-  "keyword": "kaffee oder tee rezepte",
+  "keyword": "servicezeit rezepte",
   "type": "top",
-  "value": 5,
-  "parent": "hier und heute rezepte",
-  "level": 2
- },
- {
-  "keyword": "hier und heute de rezepte",
-  "type": "top",
-  "value": 5,
-  "parent": "hier und heute rezepte",
-  "level": 2
- },
- {
-  "keyword": "hallo hessen",
-  "type": "top",
-  "value": 5,
-  "parent": "hier und heute rezepte",
-  "level": 2
- },
- {
-  "keyword": "hr rezepte",
-  "type": "top",
-  "value": 5,
+  "value": 4,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
   "keyword": "hier und heute de",
   "type": "top",
-  "value": 5,
+  "value": 4,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "hallo hessen rezepte",
+  "keyword": "ndr rezepte",
   "type": "top",
-  "value": 5,
+  "value": 2,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "wir in bayern",
+  "keyword": "hallo hessen",
   "type": "top",
-  "value": 3,
+  "value": 1,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "swr kaffee oder tee",
+  "keyword": "hr rezepte",
   "type": "rising",
-  "value": 29850,
-  "parent": "hier und heute rezepte",
-  "level": 2
- },
- {
-  "keyword": "hier und heute plätzchen rezepte",
-  "type": "rising",
-  "value": 27050,
+  "value": 25550,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
   "keyword": "swr kaffee oder tee rezepte",
   "type": "rising",
-  "value": 22350,
+  "value": 25250,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "hier und heute.de rezepte",
+  "keyword": "swr kaffee oder tee",
   "type": "rising",
-  "value": 17300,
+  "value": 24600,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
   "keyword": "hier und heute.de",
   "type": "rising",
-  "value": 16700,
+  "value": 19400,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "ard buffet rezepte",
+  "keyword": "wir in bayern rezepte",
   "type": "rising",
-  "value": 13650,
+  "value": 19300,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "geflügelfarce",
+  "keyword": "wir in bayern",
   "type": "rising",
-  "value": 13000,
+  "value": 18950,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "volle kanne rezepte",
+  "keyword": "hier und heute.de rezepte",
   "type": "rising",
-  "value": 12750,
+  "value": 18200,
+  "parent": "hier und heute rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr mediathek",
+  "type": "rising",
+  "value": 16800,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
   "keyword": "meisterküche rezepte",
   "type": "rising",
-  "value": 11450,
+  "value": 11100,
   "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "hier und heute wdr rezepte",
-  "type": "top",
-  "value": 100,
-  "parent": "hier und heute rezepte heute",
-  "level": 2
- },
- {
-  "keyword": "servicezeit",
-  "type": "top",
-  "value": 4,
-  "parent": "hier und heute rezepte heute",
-  "level": 2
- },
- {
-  "keyword": "servicezeit rezepte",
-  "type": "top",
-  "value": 4,
-  "parent": "hier und heute rezepte heute",
-  "level": 2
- },
- {
-  "keyword": "wdr 3 hier und heute rezepte",
+  "keyword": "volle kanne rezepte",
   "type": "rising",
-  "value": 11400,
-  "parent": "hier und heute rezepte heute",
+  "value": 10500,
+  "parent": "hier und heute rezepte",
   "level": 2
  },
  {
-  "keyword": "rezepte wdr heute",
+  "keyword": "einfache schnelle rezepte",
   "type": "top",
   "value": 100,
-  "parent": "wdr rezepte",
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "wdr hier und heute rezepte heute",
+  "keyword": "einfache leckere rezepte",
   "type": "top",
-  "value": 49,
-  "parent": "wdr rezepte",
+  "value": 40,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "wdr hier und heute",
+  "keyword": "einfache abendessen rezepte",
   "type": "top",
-  "value": 49,
-  "parent": "wdr rezepte",
+  "value": 26,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "rezepte wdr servicezeit",
+  "keyword": "einfache gesunde rezepte",
   "type": "top",
-  "value": 20,
-  "parent": "wdr rezepte",
+  "value": 26,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "servicezeit wdr",
+  "keyword": "einfache vegane rezepte",
   "type": "top",
-  "value": 18,
-  "parent": "wdr rezepte",
+  "value": 25,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "wdr servicezeit rezepte heute",
+  "keyword": "einfache rezepte weihnachten",
   "type": "top",
-  "value": 17,
-  "parent": "wdr rezepte",
+  "value": 25,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "servicezeit heute rezepte",
+  "keyword": "einfache cocktail rezepte",
+  "type": "top",
+  "value": 24,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache rezepte backen",
+  "type": "top",
+  "value": 23,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "weihnachtsplätzchen einfache rezepte",
+  "type": "top",
+  "value": 21,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache vegetarische rezepte",
+  "type": "top",
+  "value": 19,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache pasta rezepte",
   "type": "top",
   "value": 15,
-  "parent": "wdr rezepte",
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "hier und heute rezepte von heute",
-  "type": "top",
-  "value": 14,
-  "parent": "wdr rezepte",
-  "level": 2
- },
- {
-  "keyword": "meisterküche wdr",
+  "keyword": "einfache rezepte vegetarisch",
   "type": "top",
   "value": 13,
-  "parent": "wdr rezepte",
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "wdr servicezeit rezepte von heute",
-  "type": "top",
-  "value": 12,
-  "parent": "wdr rezepte",
-  "level": 2
- },
- {
-  "keyword": "björn freitag",
-  "type": "top",
-  "value": 9,
-  "parent": "wdr rezepte",
-  "level": 2
- },
- {
-  "keyword": "wdr rezepte björn freitag",
-  "type": "top",
-  "value": 8,
-  "parent": "wdr rezepte",
-  "level": 2
- },
- {
-  "keyword": "björn freitag rezepte",
-  "type": "top",
-  "value": 8,
-  "parent": "wdr rezepte",
-  "level": 2
- },
- {
-  "keyword": "rezepte wdr de",
+  "keyword": "einfache dessert rezepte",
   "type": "top",
   "value": 7,
-  "parent": "wdr rezepte",
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "festlich köstlich wdr rezepte",
+  "keyword": "einfache suppen rezepte",
+  "type": "top",
+  "value": 5,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache nachtisch rezepte",
   "type": "top",
   "value": 4,
-  "parent": "wdr rezepte",
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "festlich köstlich",
-  "type": "rising",
-  "value": 244400,
-  "parent": "wdr rezepte",
+  "keyword": "einfache rezepte zu weihnachten",
+  "type": "top",
+  "value": 4,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "festlich köstlich rezepte",
-  "type": "rising",
-  "value": 238400,
-  "parent": "wdr rezepte",
+  "keyword": "einfache desserts rezepte",
+  "type": "top",
+  "value": 3,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "wdr festlich köstlich rezepte heute",
-  "type": "rising",
-  "value": 133750,
-  "parent": "wdr rezepte",
+  "keyword": "einfache pralinen rezepte",
+  "type": "top",
+  "value": 3,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "wdr lokalzeit rezepte",
+  "keyword": "einfache keks rezepte",
   "type": "rising",
-  "value": 50700,
-  "parent": "wdr rezepte",
+  "value": 38750,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "rezepte wdr.de",
+  "keyword": "einfache weihnachtskuchen rezepte",
   "type": "rising",
-  "value": 46700,
-  "parent": "wdr rezepte",
+  "value": 24100,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "yvonne willicks",
+  "keyword": "einfache pasta rezepte wenig zutaten",
   "type": "rising",
-  "value": 38300,
-  "parent": "wdr rezepte",
+  "value": 19850,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "wdr 2 rezepte heute",
+  "keyword": "einfache salate rezepte",
   "type": "rising",
-  "value": 36050,
-  "parent": "wdr rezepte",
+  "value": 19100,
+  "parent": "einfache rezepte",
   "level": 2
  },
  {
-  "keyword": "alles in butter rezepte",
+  "keyword": "einfache bowl rezepte",
   "type": "rising",
-  "value": 35800,
-  "parent": "wdr rezepte",
+  "value": 14500,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache rezepte für viele personen",
+  "type": "rising",
+  "value": 14200,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache makronen rezepte",
+  "type": "rising",
+  "value": 13150,
+  "parent": "einfache rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "hier und heute wdr rezepte heute",
+  "type": "top",
+  "value": 100,
+  "parent": "hier und heute rezepte heute",
+  "level": 2
+ },
+ {
+  "keyword": "hier und heute rezepte theresa knipschild",
+  "type": "top",
+  "value": 8,
+  "parent": "hier und heute rezepte heute",
+  "level": 2
+ },
+ {
+  "keyword": "hier und heute de rezepte",
+  "type": "top",
+  "value": 5,
+  "parent": "hier und heute rezepte heute",
+  "level": 2
+ },
+ {
+  "keyword": "küchenschlacht heute rezepte",
+  "type": "top",
+  "value": 100,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "küchenschlacht heute",
+  "type": "top",
+  "value": 98,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "küchenschlacht zdf rezepte",
+  "type": "top",
+  "value": 43,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "die küchenschlacht",
+  "type": "top",
+  "value": 36,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "zdf küchenschlacht rezepte heute",
+  "type": "top",
+  "value": 23,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "küchenschlacht rezepte heute download",
+  "type": "top",
+  "value": 15,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "die küchenschlacht rezepte heute",
+  "type": "top",
+  "value": 12,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "zdf küchenschlacht rezepte heute download",
+  "type": "top",
+  "value": 11,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "die küchenschlacht rezepte von heute",
+  "type": "top",
+  "value": 1,
+  "parent": "rezepte küchenschlacht",
+  "level": 2
+ },
+ {
+  "keyword": "gewinner küchenschlacht heute rezepte",
+  "type": "top",
+  "value": 1,
+  "parent": "rezepte küchenschlacht",
   "level": 2
  },
  {
@@ -2534,37 +2359,58 @@
   "level": 2
  },
  {
-  "keyword": "rezepte blätterteig herzhaft",
-  "type": "top",
-  "value": 57,
-  "parent": "blätterteig rezepte",
-  "level": 2
- },
- {
   "keyword": "blätterteig herzhaft",
   "type": "top",
-  "value": 57,
+  "value": 54,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
-  "keyword": "blätterteig süß rezepte",
+  "keyword": "blätterteig herzhaft rezepte",
   "type": "top",
-  "value": 33,
+  "value": 54,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
-  "keyword": "blätterteig rezept",
+  "keyword": "rezept blätterteig",
   "type": "top",
-  "value": 30,
+  "value": 31,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "blätterteig rezepte süß",
+  "type": "top",
+  "value": 29,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
   "keyword": "rezepte mit blätterteig herzhaft",
   "type": "top",
-  "value": 19,
+  "value": 20,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "blätterteig weihnachten",
+  "type": "top",
+  "value": 16,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "blätterteig fingerfood",
+  "type": "top",
+  "value": 15,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezept mit blätterteig",
+  "type": "top",
+  "value": 15,
   "parent": "blätterteig rezepte",
   "level": 2
  },
@@ -2578,26 +2424,19 @@
  {
   "keyword": "blätterteig lachs",
   "type": "top",
-  "value": 13,
+  "value": 14,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
-  "keyword": "blätterteig fingerfood",
+  "keyword": "herzhafte blätterteig rezepte",
   "type": "top",
-  "value": 13,
+  "value": 11,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
-  "keyword": "rezept mit blätterteig",
-  "type": "top",
-  "value": 13,
-  "parent": "blätterteig rezepte",
-  "level": 2
- },
- {
-  "keyword": "blätterteig weihnachten",
+  "keyword": "blätterteig rezepte vegetarisch",
   "type": "top",
   "value": 11,
   "parent": "blätterteig rezepte",
@@ -2606,33 +2445,12 @@
  {
   "keyword": "schnelle rezepte mit blätterteig süß",
   "type": "top",
-  "value": 10,
+  "value": 9,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
-  "keyword": "blätterteig rezepte vegetarisch",
-  "type": "top",
-  "value": 7,
-  "parent": "blätterteig rezepte",
-  "level": 2
- },
- {
-  "keyword": "blätterteig mit lachs",
-  "type": "top",
-  "value": 7,
-  "parent": "blätterteig rezepte",
-  "level": 2
- },
- {
-  "keyword": "blätterteig selber machen",
-  "type": "top",
-  "value": 7,
-  "parent": "blätterteig rezepte",
-  "level": 2
- },
- {
-  "keyword": "blätterteig nutella rezepte",
+  "keyword": "blätterteig selber machen rezepte",
   "type": "top",
   "value": 7,
   "parent": "blätterteig rezepte",
@@ -2646,688 +2464,548 @@
   "level": 2
  },
  {
-  "keyword": "herzhafte blätterteig rezepte",
+  "keyword": "blätterteig mit lachs",
   "type": "top",
-  "value": 7,
-  "parent": "blätterteig rezepte",
-  "level": 2
- },
- {
-  "keyword": "blätterteig quiche",
-  "type": "top",
-  "value": 5,
+  "value": 6,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
   "keyword": "blätterteig tannenbaum",
+  "type": "top",
+  "value": 6,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "blätterteig snacks",
   "type": "rising",
-  "value": 124600,
+  "value": 179200,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
   "keyword": "lachs im blätterteig",
   "type": "rising",
-  "value": 65100,
-  "parent": "blätterteig rezepte",
-  "level": 2
- },
- {
-  "keyword": "blätterteig sterne",
-  "type": "rising",
-  "value": 45850,
+  "value": 54850,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
   "keyword": "schweinefilet im blätterteig",
   "type": "rising",
-  "value": 44950,
+  "value": 50650,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
-  "keyword": "blätterteig kaufen",
+  "keyword": "blätterteig sterne",
   "type": "rising",
-  "value": 44200,
+  "value": 49550,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
   "keyword": "herzhafte rezepte mit blätterteig",
   "type": "rising",
-  "value": 38850,
+  "value": 42100,
   "parent": "blätterteig rezepte",
   "level": 2
  },
  {
-  "keyword": "auflauf vegetarisch",
+  "keyword": "blätterteig mit hackfleisch",
+  "type": "rising",
+  "value": 41750,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "blätterteig kaufen",
+  "type": "rising",
+  "value": 41750,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "blätterteig mit schinken und käse",
+  "type": "rising",
+  "value": 41400,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "tante fanny rezepte",
+  "type": "rising",
+  "value": 36700,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "quiche mit blätterteig",
+  "type": "rising",
+  "value": 35150,
+  "parent": "blätterteig rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezepte wdr heute",
   "type": "top",
-  "value": 62,
+  "value": 100,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr hier und heute rezepte heute",
+  "type": "top",
+  "value": 48,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr servicezeit",
+  "type": "top",
+  "value": 21,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr servicezeit rezepte",
+  "type": "top",
+  "value": 20,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr servicezeit rezepte heute",
+  "type": "top",
+  "value": 17,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr servicezeit rezepte von heute",
+  "type": "top",
+  "value": 13,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "meisterküche wdr rezepte",
+  "type": "top",
+  "value": 13,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "meisterküche wdr",
+  "type": "top",
+  "value": 12,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "theresa knipschild",
+  "type": "top",
+  "value": 9,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr rezepte björn freitag",
+  "type": "top",
+  "value": 8,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezepte wdr de",
+  "type": "top",
+  "value": 8,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "björn freitag",
+  "type": "top",
+  "value": 8,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "festlich köstlich",
+  "type": "rising",
+  "value": 254450,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "festlich köstlich wdr rezepte",
+  "type": "rising",
+  "value": 251150,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "festlich köstlich rezepte",
+  "type": "rising",
+  "value": 247700,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr festlich köstlich rezepte heute",
+  "type": "rising",
+  "value": 135600,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezepte wdr de festlich köstlich",
+  "type": "rising",
+  "value": 41500,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "alles in butter rezepte",
+  "type": "rising",
+  "value": 40100,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr 2 rezepte heute",
+  "type": "rising",
+  "value": 38700,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "yvonne willicks",
+  "type": "rising",
+  "value": 30650,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr rezepte björn freitag festlich köstlich",
+  "type": "rising",
+  "value": 26800,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "wdr aktuell",
+  "type": "rising",
+  "value": 25800,
+  "parent": "wdr rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "schnelle rezepte vegetarisch",
+  "type": "top",
+  "value": 100,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "wirsing rezepte vegetarisch",
+  "keyword": "rezepte weihnachten vegetarisch",
   "type": "top",
-  "value": 58,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "rezepte vegetarisch weihnachten",
-  "type": "top",
-  "value": 58,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "wirsing",
-  "type": "top",
-  "value": 55,
+  "value": 98,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
   "keyword": "auflauf rezepte vegetarisch",
   "type": "top",
+  "value": 64,
+  "parent": "rezepte vegetarisch",
+  "level": 2
+ },
+ {
+  "keyword": "wirsing rezepte vegetarisch",
+  "type": "top",
+  "value": 63,
+  "parent": "rezepte vegetarisch",
+  "level": 2
+ },
+ {
+  "keyword": "winter rezepte vegetarisch",
+  "type": "top",
+  "value": 62,
+  "parent": "rezepte vegetarisch",
+  "level": 2
+ },
+ {
+  "keyword": "spitzkohl rezepte vegetarisch",
+  "type": "top",
+  "value": 54,
+  "parent": "rezepte vegetarisch",
+  "level": 2
+ },
+ {
+  "keyword": "pasta rezepte vegetarisch",
+  "type": "top",
   "value": 50,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "wirsing rezepte",
+  "keyword": "reis rezepte vegetarisch",
   "type": "top",
-  "value": 48,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "spitzkohl",
-  "type": "top",
-  "value": 41,
+  "value": 46,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
   "keyword": "weihnachtsessen vegetarisch rezepte",
   "type": "top",
-  "value": 40,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "rezepte vegetarisch gesund",
-  "type": "top",
-  "value": 40,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "rezepte abendessen vegetarisch",
-  "type": "top",
   "value": 38,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "pasta rezepte",
-  "type": "top",
-  "value": 36,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
   "keyword": "curry rezepte vegetarisch",
   "type": "top",
-  "value": 33,
+  "value": 35,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "linsen rezepte vegetarisch",
+  "keyword": "proteinreiche rezepte vegetarisch",
   "type": "top",
-  "value": 25,
+  "value": 23,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "curry rezept",
+  "keyword": "sauerkraut rezepte vegetarisch",
   "type": "top",
-  "value": 24,
+  "value": 22,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "wirsing rezept",
-  "type": "rising",
-  "value": 88650,
+  "keyword": "raclette rezepte vegetarisch",
+  "type": "top",
+  "value": 9,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "gesunde rezepte vegetarisch",
-  "type": "rising",
-  "value": 67900,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "blätterteig rezepte herzhaft",
-  "type": "rising",
-  "value": 57400,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "raclette vegetarisch rezepte",
-  "type": "rising",
-  "value": 57100,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "bowl rezepte vegetarisch",
-  "type": "rising",
-  "value": 40950,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "vegetarisches weihnachtsessen",
-  "type": "rising",
-  "value": 39950,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "vegetarische rezepte hauptgericht",
-  "type": "rising",
-  "value": 37550,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "süßkartoffel rezepte vegetarisch",
-  "type": "rising",
-  "value": 35450,
+  "keyword": "tapas rezepte vegetarisch",
+  "type": "top",
+  "value": 7,
   "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
   "keyword": "ottolenghi rezepte vegetarisch",
-  "type": "rising",
-  "value": 33150,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "hellofresh rezepte vegetarisch",
-  "type": "rising",
-  "value": 32900,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "nudelauflauf",
-  "type": "rising",
-  "value": 32600,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "süßkartoffel rezepte",
-  "type": "rising",
-  "value": 32000,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "vorspeise weihnachten vegetarisch",
-  "type": "rising",
-  "value": 29400,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "nudelauflauf vegetarisch",
-  "type": "rising",
-  "value": 27500,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "weihnachtsmenü vegetarisch",
-  "type": "rising",
-  "value": 27350,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "köstlich vegetarisch",
-  "type": "rising",
-  "value": 25450,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "dutch oven rezepte",
-  "type": "rising",
-  "value": 25250,
-  "parent": "rezepte vegetarisch",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht rezepte heute",
-  "type": "top",
-  "value": 100,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht heute",
-  "type": "top",
-  "value": 100,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht zdf rezepte",
-  "type": "top",
-  "value": 56,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "zdf küchenschlacht",
-  "type": "top",
-  "value": 52,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "zdf küchenschlacht rezepte",
-  "type": "top",
-  "value": 50,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "die küchenschlacht rezepte",
-  "type": "top",
-  "value": 38,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "die küchenschlacht",
-  "type": "top",
-  "value": 38,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "zdf küchenschlacht heute",
-  "type": "top",
-  "value": 26,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "zdf küchenschlacht rezepte heute",
-  "type": "top",
-  "value": 26,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "rezepte küchenschlacht von heute",
-  "type": "top",
-  "value": 15,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht rezepte heute download",
-  "type": "top",
-  "value": 15,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "zdf küchenschlacht rezepte heute download",
-  "type": "top",
-  "value": 13,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "die küchenschlacht heute",
-  "type": "top",
-  "value": 11,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht von heute",
-  "type": "top",
-  "value": 10,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "die küchenschlacht rezepte heute",
-  "type": "top",
-  "value": 9,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "rezept küchenschlacht heute",
-  "type": "top",
-  "value": 8,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht gestern",
-  "type": "top",
-  "value": 6,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "wladimir putin",
   "type": "top",
   "value": 5,
-  "parent": "küchenschlacht rezepte",
+  "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "backwarenhersteller premium brot",
+  "keyword": "süßkartoffel rezepte vegetarisch",
+  "type": "top",
+  "value": 4,
+  "parent": "rezepte vegetarisch",
+  "level": 2
+ },
+ {
+  "keyword": "dutch oven rezepte vegetarisch",
   "type": "top",
   "value": 3,
-  "parent": "küchenschlacht rezepte",
+  "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
-  "keyword": "schnee an weihnachten",
+  "keyword": "spaghettikürbis rezepte vegetarisch",
   "type": "top",
-  "value": 2,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "galaxie",
-  "type": "top",
-  "value": 2,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "thw kiel",
-  "type": "top",
-  "value": 2,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht 11.12.26",
-  "type": "rising",
-  "value": 50850,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "langos",
-  "type": "rising",
-  "value": 44000,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "anthropic aktie",
-  "type": "rising",
-  "value": 43500,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "bauer sucht frau stefan",
-  "type": "rising",
-  "value": 37150,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht 15.12.26",
-  "type": "rising",
-  "value": 35700,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "gewinner küchenschlacht heute rezepte",
-  "type": "rising",
-  "value": 35250,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "aktenzeichen xy update",
-  "type": "rising",
-  "value": 31400,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "langos rezept",
-  "type": "rising",
-  "value": 29650,
-  "parent": "küchenschlacht rezepte",
-  "level": 2
- },
- {
-  "keyword": "küchenschlacht heute live",
-  "type": "rising",
-  "value": 29450,
-  "parent": "küchenschlacht rezepte",
+  "value": 3,
+  "parent": "rezepte vegetarisch",
   "level": 2
  },
  {
   "keyword": "rezepte für kekse",
   "type": "top",
-  "value": 40,
+  "value": 74,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "kekse backen",
   "type": "top",
-  "value": 35,
+  "value": 67,
+  "parent": "kekse rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezepte kekse backen",
+  "type": "top",
+  "value": 64,
+  "parent": "kekse rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "rezepte kekse weihnachten",
+  "type": "top",
+  "value": 50,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "kekse weihnachten",
   "type": "top",
-  "value": 28,
-  "parent": "kekse rezepte",
-  "level": 2
- },
- {
-  "keyword": "glutenfreie kekse rezepte",
-  "type": "top",
-  "value": 15,
-  "parent": "kekse rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtskekse",
-  "type": "top",
-  "value": 14,
+  "value": 49,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "weihnachts kekse rezepte",
   "type": "top",
-  "value": 12,
+  "value": 30,
+  "parent": "kekse rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "zimtsterne",
+  "type": "top",
+  "value": 28,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "schoko kekse",
   "type": "top",
-  "value": 11,
+  "value": 25,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "vegane kekse",
+  "keyword": "kekse mit marmelade",
   "type": "top",
-  "value": 10,
+  "value": 21,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "kekse backen rezept",
+  "keyword": "keks rezept",
   "type": "top",
-  "value": 10,
-  "parent": "kekse rezepte",
-  "level": 2
- },
- {
-  "keyword": "weihnachtskekse rezept",
-  "type": "top",
-  "value": 9,
+  "value": 19,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "vegane kekse rezepte",
   "type": "top",
-  "value": 9,
+  "value": 18,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "butter kekse",
+  "keyword": "nutella kekse",
   "type": "top",
-  "value": 9,
+  "value": 17,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "einfache kekse",
-  "type": "top",
-  "value": 9,
-  "parent": "kekse rezepte",
-  "level": 2
- },
- {
-  "keyword": "spritzgebäck rezept",
+  "keyword": "weihnachtskekse rezept",
   "type": "rising",
-  "value": 208300,
+  "value": 209700,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "die besten kekse rezepte",
   "type": "rising",
-  "value": 174650,
+  "value": 197200,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "spritzgebäck",
   "type": "rising",
-  "value": 171950,
+  "value": 184250,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "weihnachts kekse",
+  "keyword": "spritzgebäck rezept",
   "type": "rising",
-  "value": 143650,
-  "parent": "kekse rezepte",
-  "level": 2
- },
- {
-  "keyword": "kekse mit marmelade",
-  "type": "rising",
-  "value": 135500,
+  "value": 178850,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "kekse mit marzipan",
   "type": "rising",
-  "value": 95750,
+  "value": 171150,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "nutella kekse",
+  "keyword": "weihnachts kekse",
   "type": "rising",
-  "value": 87250,
+  "value": 161750,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "keksteig",
+  "keyword": "zimtsterne rezept",
   "type": "rising",
-  "value": 42550,
+  "value": 153100,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "zimtsterne",
+  "keyword": "kokos kekse",
   "type": "rising",
-  "value": 41850,
-  "parent": "kekse rezepte",
-  "level": 2
- },
- {
-  "keyword": "rezepte für kekse weihnachten",
-  "type": "rising",
-  "value": 41550,
-  "parent": "kekse rezepte",
-  "level": 2
- },
- {
-  "keyword": "lebkuchen kekse",
-  "type": "rising",
-  "value": 41200,
+  "value": 104450,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
   "keyword": "lebkuchen",
   "type": "rising",
-  "value": 39250,
+  "value": 76400,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "vegane kekse rezept",
+  "keyword": "keksteig",
   "type": "rising",
-  "value": 38050,
+  "value": 46550,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "keksrezepte",
+  "keyword": "lebkuchen kekse",
   "type": "rising",
-  "value": 32350,
+  "value": 37750,
   "parent": "kekse rezepte",
   "level": 2
  },
  {
-  "keyword": "engelsaugen rezept",
+  "keyword": "engelsaugen",
   "type": "rising",
-  "value": 31850,
+  "value": 36900,
+  "parent": "kekse rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "kekse backen weihnachten rezepte",
+  "type": "rising",
+  "value": 35800,
+  "parent": "kekse rezepte",
+  "level": 2
+ },
+ {
+  "keyword": "einfache kekse rezept",
+  "type": "rising",
+  "value": 32100,
   "parent": "kekse rezepte",
   "level": 2
  },
