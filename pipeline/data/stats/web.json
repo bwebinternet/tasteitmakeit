@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:41Z",
+ "updated": "2026-12-24T12:48Z",
  "host": "tasteitmakeit.com",
  "days": [
   {
@@ -41,13 +41,18 @@
    "date": "2026-12-22",
    "visits": 10,
    "pageviews": 10
+  },
+  {
+   "date": "2026-12-24",
+   "visits": 20,
+   "pageviews": 20
   }
  ],
  "last30": {
-  "from": "2026-11-23",
-  "to": "2026-12-23",
-  "visits": 210,
-  "pageviews": 250,
+  "from": "2026-11-24",
+  "to": "2026-12-24",
+  "visits": 230,
+  "pageviews": 270,
   "pages": [
    {
     "requestPath": "/de/",
@@ -95,12 +100,22 @@
     "pageviews": 10
    },
    {
+    "requestPath": "/de/muenchen/kuerbis-und-kartoffel/",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
     "requestPath": "/de/muenchen/reis-gemuese-pfanne/",
     "visits": 10,
     "pageviews": 10
    },
    {
     "requestPath": "/de/ueber-uns/",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/gemuesesuppe/",
     "visits": 10,
     "pageviews": 10
    }
@@ -110,6 +125,16 @@
     "refererHost": "(direkt)",
     "visits": 200,
     "pageviews": 200
+   },
+   {
+    "refererHost": "www.pinterest.com",
+    "visits": 10,
+    "pageviews": 10
+   },
+   {
+    "refererHost": "com.pinterest",
+    "visits": 10,
+    "pageviews": 10
    },
    {
     "refererHost": "de.pinterest.com",
@@ -133,7 +158,11 @@
    },
    {
     "countryName": "DE",
-    "visits": 30
+    "visits": 40
+   },
+   {
+    "countryName": "AT",
+    "visits": 10
    },
    {
     "countryName": "GB",
@@ -151,7 +180,11 @@
    },
    {
     "deviceType": "mobile",
-    "visits": 60
+    "visits": 70
+   },
+   {
+    "deviceType": "tablet",
+    "visits": 10
    }
   ]
  }
