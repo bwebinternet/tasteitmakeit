@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:48Z",
+ "updated": "2026-12-25T12:37Z",
  "host": "tasteitmakeit.com",
  "days": [
   {
@@ -44,15 +44,15 @@
   },
   {
    "date": "2026-12-24",
-   "visits": 20,
-   "pageviews": 20
+   "visits": 30,
+   "pageviews": 30
   }
  ],
  "last30": {
-  "from": "2026-11-24",
-  "to": "2026-12-24",
-  "visits": 230,
-  "pageviews": 270,
+  "from": "2026-11-25",
+  "to": "2026-12-25",
+  "visits": 240,
+  "pageviews": 280,
   "pages": [
    {
     "requestPath": "/de/",
@@ -118,6 +118,11 @@
     "requestPath": "/de/muenchen/gemuesesuppe/",
     "visits": 10,
     "pageviews": 10
+   },
+   {
+    "requestPath": "/de/muenchen/gnocchi/",
+    "visits": 10,
+    "pageviews": 10
    }
   ],
   "referrers": [
@@ -127,12 +132,12 @@
     "pageviews": 200
    },
    {
-    "refererHost": "www.pinterest.com",
-    "visits": 10,
-    "pageviews": 10
+    "refererHost": "com.pinterest",
+    "visits": 20,
+    "pageviews": 20
    },
    {
-    "refererHost": "com.pinterest",
+    "refererHost": "www.pinterest.com",
     "visits": 10,
     "pageviews": 10
    },
@@ -158,7 +163,7 @@
    },
    {
     "countryName": "DE",
-    "visits": 40
+    "visits": 50
    },
    {
     "countryName": "AT",
@@ -180,7 +185,7 @@
    },
    {
     "deviceType": "mobile",
-    "visits": 70
+    "visits": 80
    },
    {
     "deviceType": "tablet",
