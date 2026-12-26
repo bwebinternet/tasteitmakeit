@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:37Z",
+ "updated": "2026-12-26T11:56Z",
  "host": "tasteitmakeit.com",
  "days": [
   {
@@ -46,13 +46,18 @@
    "date": "2026-12-24",
    "visits": 30,
    "pageviews": 30
+  },
+  {
+   "date": "2026-12-25",
+   "visits": 10,
+   "pageviews": 10
   }
  ],
  "last30": {
-  "from": "2026-11-25",
-  "to": "2026-12-25",
-  "visits": 240,
-  "pageviews": 280,
+  "from": "2026-11-26",
+  "to": "2026-12-26",
+  "visits": 250,
+  "pageviews": 290,
   "pages": [
    {
     "requestPath": "/de/",
@@ -67,6 +72,11 @@
    {
     "requestPath": "/de/muenchen/rosenkohl/",
     "visits": 10,
+    "pageviews": 20
+   },
+   {
+    "requestPath": "/de/muenchen/kuerbis-und-kartoffel/",
+    "visits": 20,
     "pageviews": 20
    },
    {
@@ -100,11 +110,6 @@
     "pageviews": 10
    },
    {
-    "requestPath": "/de/muenchen/kuerbis-und-kartoffel/",
-    "visits": 10,
-    "pageviews": 10
-   },
-   {
     "requestPath": "/de/muenchen/reis-gemuese-pfanne/",
     "visits": 10,
     "pageviews": 10
@@ -133,8 +138,8 @@
    },
    {
     "refererHost": "com.pinterest",
-    "visits": 20,
-    "pageviews": 20
+    "visits": 30,
+    "pageviews": 30
    },
    {
     "refererHost": "www.pinterest.com",
@@ -163,7 +168,7 @@
    },
    {
     "countryName": "DE",
-    "visits": 50
+    "visits": 60
    },
    {
     "countryName": "AT",
@@ -185,7 +190,7 @@
    },
    {
     "deviceType": "mobile",
-    "visits": 80
+    "visits": 90
    },
    {
     "deviceType": "tablet",
