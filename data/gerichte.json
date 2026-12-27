@@ -1,0 +1,556 @@
+[
+ {
+  "slug": "leberspaetzlesuppe",
+  "city": "muenchen",
+  "cityName": "München",
+  "keyword": "leberspätzlesuppe",
+  "variants": [
+   "leberspätzle rezept",
+   "leberspätzle suppe"
+  ],
+  "name": "Leberspätzlesuppe",
+  "replaces": {
+   "topic": "spaetzle",
+   "dish": "leberspaetzlesuppe"
+  },
+  "parent": {
+   "slug": "spaetzle",
+   "label": "Alle Spätzle-Gerichte"
+  },
+  "kicker": "Suppe · Bayerisch-schwäbisch",
+  "h1": "Leberspätzlesuppe",
+  "seoTitle": "Leberspätzlesuppe: Rezept mit selbst geschabten Spätzle",
+  "metaDescription": "Leberspätzlesuppe selber machen: Teig mit fein pürierter Leber, geschabt oder gehobelt, in klarer Rinderbrühe. Mit Zutaten für 4 Portionen und Tipps.",
+  "standfirst": "Dunkle, würzige Spätzle in klarer Rinderbrühe, obenauf Schnittlauch: Auf vielen Münchner Wirtshauskarten steht diese Suppe ganz oben. Entscheidend ist ein zäher Teig mit wirklich fein pürierter Leber.",
+  "datePublished": "2026-12-27",
+  "image": {
+   "src": "/img/muenchen/rezept/leberspaetzlesuppe.jpg",
+   "alt": "Leberspätzlesuppe mit Schnittlauch im tiefen Teller"
+  },
+  "recipe": {
+   "intro": "Die Spätzle garen getrennt in Salzwasser und kommen erst im Teller in die Brühe. So bleibt die Suppe klar.",
+   "prep": 40,
+   "cook": 35,
+   "difficulty": "mittel",
+   "category": "Suppe",
+   "cuisine": "Bayerisch",
+   "ingredients": [
+    [
+     "Leberspätzle",
+     [
+      "150 g Rinderleber, küchenfertig (oder Kalbs- oder Schweineleber)",
+      "1 kleine Zwiebel (ca. 50 g)",
+      "1 EL Butter",
+      "1 EL gehackte glatte Petersilie",
+      "2 Eier (Größe M)",
+      "250 g Weizenmehl Type 405 oder Spätzlemehl",
+      "80 bis 100 ml kaltes Wasser",
+      "1 gestrichener TL Salz",
+      "½ TL getrockneter Majoran",
+      "1 Prise frisch geriebene Muskatnuss",
+      "schwarzer Pfeffer",
+      "Salz für das Kochwasser"
+     ]
+    ],
+    [
+     "Brühe",
+     [
+      "1,6 l kräftige Rinderbrühe",
+      "1 Karotte (ca. 100 g)",
+      "1 Stück Knollensellerie (ca. 80 g)",
+      "1 kleine Stange Lauch (ca. 100 g)",
+      "1 Lorbeerblatt",
+      "Salz, Pfeffer, Muskatnuss"
+     ]
+    ],
+    [
+     "Zum Servieren",
+     [
+      "1 Bund Schnittlauch"
+     ]
+    ]
+   ],
+   "steps": [
+    [
+     "Leber vorbereiten",
+     "Leber trocken tupfen, Häutchen und Röhren entfernen und das Fleisch klein würfeln. Leicht angefroren lässt sie sich sauberer schneiden."
+    ],
+    [
+     "Zwiebel dünsten",
+     "Zwiebel fein würfeln und in der Butter 3 bis 4 Minuten glasig dünsten. Petersilie unterrühren und alles vollständig abkühlen lassen."
+    ],
+    [
+     "Fein pürieren",
+     "Leber, Zwiebelmischung und Eier mit dem Stabmixer pürieren, bis keine Stückchen mehr zu sehen sind."
+    ],
+    [
+     "Teig schlagen",
+     "Mehl, Salz, Majoran, Muskat und Pfeffer mischen, die Lebermasse zugeben und nach und nach etwa 80 ml Wasser einarbeiten. Den Teig rund 5 Minuten kräftig schlagen, bis er Blasen wirft und zäh vom Löffel reißt. Zugedeckt 15 Minuten ruhen lassen."
+    ],
+    [
+     "Brühe ansetzen",
+     "Karotte, Sellerie und Lauch in feine Streifen schneiden. Die Brühe mit dem Lorbeerblatt aufkochen, das Gemüse 10 bis 12 Minuten leise darin garen und abschmecken. Das Lorbeerblatt herausnehmen."
+    ],
+    [
+     "Probe kochen",
+     "In einem großen Topf mindestens 3 Liter Salzwasser zum Kochen bringen und etwas Teig hineinschaben. Zerläuft er, fehlen 1 bis 2 EL Mehl. Lässt er sich kaum schaben, fehlt ein Schluck Wasser."
+    ],
+    [
+     "Spätzle schaben",
+     "Den Teig portionsweise vom nassen Brett ins Wasser schaben oder durch den Spätzlehobel drücken. Sobald die Spätzle oben schwimmen, noch 1 bis 2 Minuten ziehen lassen. Sie müssen innen durchgegart und gleichmäßig braun sein."
+    ],
+    [
+     "Anrichten",
+     "Spätzle mit der Schaumkelle herausheben, abtropfen lassen und auf tiefe Teller verteilen. Mit heißer Brühe und Gemüse übergießen und mit viel Schnittlauch bestreuen."
+    ]
+   ],
+   "tips": [
+    "Milder wird der Teig mit Kalbsleber, kräftiger mit 200 g Leber und dafür 20 g weniger Mehl.",
+    "Gegarte Spätzle halten sich abgedeckt im Kühlschrank bis zu 2 Tage. Zum Servieren in der heißen Brühe durcherhitzen.",
+    "Reste schmecken in Butter angebraten mit Zwiebeln und Ei."
+   ],
+   "yield": "4 Portionen"
+  },
+  "listTitle": "Wo es Leberspätzlesuppe in München gibt",
+  "listIntro": "Diese Wirtshäuser in München und Umgebung führen Leberspätzlesuppe auf der Karte. Unser Rezept ist eine eigene Version, nicht das der Häuser.",
+  "restaurants": [
+   {
+    "name": "Tannengarten",
+    "address": "Pfeuferstraße 32 81373 München",
+    "lat": 48.1231817,
+    "lon": 11.5402954,
+    "placeId": "ChIJe5XNX7PYnUcRJQxR4PFPDac",
+    "website": "https://www.tannengarten-sendling.de/kontakt/",
+    "menuUrl": "https://www.tannengarten-sendling.de/speisekarte/",
+    "menuName": "Leberspätzlesuppe – Rinderkraftbrühe / Schnittlauch",
+    "role": "hauptgericht",
+    "price": 5.9,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {
+     "thefork": "https://widget.thefork.com/606e8d66-2cc8-4fcb-8c6e-0ed93c3e1b46"
+    },
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Da Wirtshauser",
+    "address": "Agnes-Bernauer-Straße 239 81241 München",
+    "lat": 48.1417925,
+    "lon": 11.4779066,
+    "placeId": "ChIJVYgnKnTYnUcRcwTyryFArg4",
+    "website": "https://www.wirtshauser.de/",
+    "menuUrl": "https://www.wirtshauser.de/#essen",
+    "menuName": "Leberspätzlesuppe",
+    "role": "hauptgericht",
+    "price": 5.4,
+    "seenAt": "2026-12-15",
+    "weekly": false,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Alter Wirt Thalkirchen",
+    "address": "Fraunbergstraße 8 81379 München",
+    "lat": 48.1004971,
+    "lon": 11.544996,
+    "placeId": "ChIJR0RN9ijfnUcRXeq40pDmf6g",
+    "website": "https://www.alter-wirt-thalkirchen.de/",
+    "menuUrl": "https://www.alter-wirt-thalkirchen.de/speisekarte/",
+    "menuName": "Leberspätzlesuppe mit Schnittlauch",
+    "role": "hauptgericht",
+    "price": null,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Restaurant Keferloher",
+    "address": "Frankfurter Ring 2 80807 München",
+    "lat": 48.1870152,
+    "lon": 11.5666065,
+    "placeId": "ChIJq8mTIp12nkcRgaV5y82I0Ys",
+    "website": "https://keferloher-restaurant.de",
+    "menuUrl": "https://keferloher-restaurant.de/speisekarte/",
+    "menuName": "Leberspätzlesuppe",
+    "role": "hauptgericht",
+    "price": 5.5,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Zum Brünnstein",
+    "address": "Elsässer Straße 36 81667 München",
+    "lat": 48.1293313,
+    "lon": 11.6052141,
+    "placeId": "ChIJJf4jKYffnUcRRaiKcTOlbx0",
+    "website": "https://zum-bruennstein.de/",
+    "menuUrl": "https://zum-bruennstein.de/speisekarte/",
+    "menuName": "Hausgemachte Leberspätzlesuppe in Ochsenbrühe",
+    "role": "hauptgericht",
+    "price": 5.8,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Haidhauser Augustiner",
+    "address": "Wörthstraße 34 81667 München",
+    "lat": 48.1293429,
+    "lon": 11.6013051,
+    "placeId": "ChIJp61VAIHfnUcRRVemN-r-BvU",
+    "website": "https://haidhauser-augustiner.de/",
+    "menuUrl": "https://haidhauser-augustiner.de/",
+    "menuName": "Leberspätzlesuppe",
+    "role": "hauptgericht",
+    "price": 6.9,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Gasthaus Isarthor",
+    "address": "Kanalstraße 2 80538 München",
+    "lat": 48.1349347,
+    "lon": 11.5836173,
+    "placeId": "ChIJ1STsyol1nkcRgk0_U_edgeo",
+    "website": "https://www.gasthaus-isarthor.de/",
+    "menuUrl": "https://www.gasthaus-isarthor.de/#essenundtrinken",
+    "menuName": "Leberspätzlesuppe",
+    "role": "hauptgericht",
+    "price": 6.9,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Alois' Wirtshaus",
+    "address": "Karl-Köglsperger-Straße 17 80939 München",
+    "lat": 48.2011789,
+    "lon": 11.6065893,
+    "placeId": "ChIJQY86vqJ1nkcRVgsXefDgCR0",
+    "website": "https://www.aloiswirtshaus.de/",
+    "menuUrl": "https://www.aloiswirtshaus.de/wp-content/uploads/2026/10/Neue-Karte-Wimter-26.27.pdf",
+    "menuName": "Leberspätzlesuppe mit doppelter Rinderkraftbrühe",
+    "role": "hauptgericht",
+    "price": 7.9,
+    "seenAt": "2026-12-15",
+    "weekly": false,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Zur Mühle",
+    "address": "Kirchplatz 3 85737 Ismaning",
+    "lat": 48.2270223,
+    "lon": 11.6751334,
+    "placeId": "ChIJbdS58zhznkcRe-qyzDWSvSQ",
+    "website": "https://hotel-muehle.de/restaurant/",
+    "menuUrl": "https://hotel-muehle.de/restaurant/",
+    "menuName": "Leberspätzlesuppe mit frischem Schnittlauch",
+    "role": "hauptgericht",
+    "price": 7.5,
+    "seenAt": "2026-12-15",
+    "weekly": true,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   },
+   {
+    "name": "Alter Wirt",
+    "address": "Margaretenstraße 31 82152 Krailling",
+    "lat": 48.0986168,
+    "lon": 11.4173802,
+    "placeId": "ChIJE2lwHGXXnUcRgGZBtoXXa8Q",
+    "website": "https://www.alterwirtkrailling.de/",
+    "menuUrl": "https://www.alterwirtkrailling.de/",
+    "menuName": "Leberspätzle hausgemacht in kräftiger Rindsbrühe",
+    "role": "hauptgericht",
+    "price": 7.9,
+    "seenAt": "2026-12-15",
+    "weekly": true,
+    "booking": {},
+    "title": "Leberspätzlesuppe"
+   }
+  ],
+  "faq": [
+   [
+    "Welche Leber eignet sich für Leberspätzle?",
+    "Rinderleber schmeckt kräftig, Kalbsleber milder. Schweineleber geht ebenfalls. Wichtig ist, dass sie frisch ist und sehr fein püriert wird."
+   ],
+   [
+    "Warum wird die Suppe trüb?",
+    "Meist, weil die Spätzle direkt in der Brühe gegart wurden und dabei Stärke abgeben. Koche sie in einem eigenen Topf mit Salzwasser und gib sie erst im Teller zur Brühe."
+   ],
+   [
+    "Was ist der Unterschied zwischen Leberspätzle und Leberknödeln?",
+    "Leberspätzle entstehen aus einem zähen Mehl-Ei-Teig mit Leber, der ins Wasser geschabt wird. Leberknödel werden in der Regel aus eingeweichten Semmeln und Leber geformt und sind deutlich größer."
+   ],
+   [
+    "Kann ich Leberspätzle einfrieren?",
+    "Ja, gegart. Auf einem Blech einzeln anfrieren, dann in Beutel füllen und gefroren in die heiße Brühe geben, bis sie durcherhitzt sind."
+   ],
+   [
+    "Geht es ohne Spätzlehobel?",
+    "Ja. Ein nasses Holzbrett und ein breites Messer genügen, auch eine Spätzlepresse funktioniert."
+   ]
+  ]
+ },
+ {
+  "slug": "schwabentopf",
+  "city": "muenchen",
+  "cityName": "München",
+  "keyword": "schwabentopf",
+  "variants": [
+   "schwabentopf mit schweinefilet",
+   "schwabentopf mit lende",
+   "schwabenpfanne"
+  ],
+  "name": "Schwabentopf",
+  "related": {
+   "topic": "schweinefilet",
+   "dish": "schweinefilet-mit-champignonrahm-und-spaetzle",
+   "label": "Überbacken: Schwabentopf"
+  },
+  "parent": {
+   "slug": "schweinefilet",
+   "label": "Alle Schweinefilet-Gerichte"
+  },
+  "kicker": "Hauptgericht · Schwäbisch",
+  "h1": "Schwabentopf mit Schweinefilet",
+  "seoTitle": "Schwabentopf mit Schweinefilet und Spätzle: Rezept",
+  "metaDescription": "Schwabentopf selber machen: Schweinefilet auf Spätzle, dazu Champignonrahm, mit Käse überbacken. Rezept für 4 Portionen, auch zum Vorbereiten.",
+  "standfirst": "Spätzle, zarte Medaillons, Champignonrahm und eine goldbraune Käsekruste: Der Schwabentopf bringt alles in eine Form. In München heißt er oft auch Schwabenpfanne oder Schwabenpfandl.",
+  "datePublished": "2026-12-27",
+  "image": {
+   "src": "/img/muenchen/rezept/schwabentopf.jpg",
+   "alt": "Schwabentopf mit Schweinefilet, Spätzle und Champignonrahm, mit Käse überbacken"
+  },
+  "recipe": {
+   "intro": "Das Filet wird nur kurz angebraten und gart im Ofen unter dem Käse fertig. So bleibt es saftig, und alles kommt gleichzeitig auf den Tisch.",
+   "prep": 40,
+   "cook": 40,
+   "difficulty": "mittel",
+   "category": "Hauptgericht",
+   "cuisine": "Schwäbisch",
+   "ingredients": [
+    [
+     "Fleisch und Käse",
+     [
+      "700 g Schweinefilet (Schweinelende)",
+      "Salz, Pfeffer",
+      "1 TL Paprikapulver edelsüß",
+      "2 EL Butterschmalz",
+      "150 g Bergkäse oder Emmentaler, frisch gerieben"
+     ]
+    ],
+    [
+     "Spätzle",
+     [
+      "400 g Weizenmehl Type 405 oder Spätzlemehl",
+      "4 Eier (Größe M)",
+      "150 ml Mineralwasser, nach Bedarf etwas mehr",
+      "1 TL Salz",
+      "1 Prise Muskatnuss",
+      "1 EL Butter"
+     ]
+    ],
+    [
+     "Champignonrahm",
+     [
+      "500 g braune Champignons",
+      "1 Zwiebel",
+      "1 EL Butter",
+      "100 ml trockener Weißwein (oder mehr Brühe)",
+      "200 ml Rinder- oder Gemüsebrühe",
+      "200 ml Sahne",
+      "1 TL Speisestärke",
+      "2 EL gehackte Petersilie"
+     ]
+    ]
+   ],
+   "steps": [
+    [
+     "Spätzleteig anrühren",
+     "Mehl, Salz und Muskat mischen, Eier und Wasser zugeben und kräftig schlagen, bis der Teig Blasen wirft. Zugedeckt 15 Minuten ruhen lassen."
+    ],
+    [
+     "Filet vorbereiten",
+     "Die Silberhaut mit einem schmalen Messer abziehen. Das Filet in etwa 3 cm dicke Medaillons schneiden und leicht flach drücken."
+    ],
+    [
+     "Spätzle kochen",
+     "Den Teig portionsweise in siedendes Salzwasser schaben oder hobeln. Schwimmen die Spätzle oben, nach etwa 1 Minute herausheben, abtropfen lassen und in der Butter schwenken. In eine gefettete Auflaufform oder ofenfeste Pfanne füllen."
+    ],
+    [
+     "Ofen vorheizen",
+     "Den Backofen auf 200 °C Ober-/Unterhitze vorheizen."
+    ],
+    [
+     "Medaillons anbraten",
+     "Das Fleisch mit Salz, Pfeffer und Paprika würzen und im heißen Butterschmalz in zwei Portionen je Seite etwa 2 Minuten braun anbraten. Auf die Spätzle legen."
+    ],
+    [
+     "Champignonrahm kochen",
+     "Champignons in Scheiben schneiden und in derselben Pfanne mit der Butter bei starker Hitze bräunen. Gewürfelte Zwiebel 2 Minuten mitbraten. Mit Wein ablöschen, einkochen lassen, Brühe und Sahne zugeben und 5 Minuten köcheln. Stärke in etwas kaltem Wasser anrühren, einrühren, kurz aufkochen und abschmecken."
+    ],
+    [
+     "Überbacken",
+     "Den Rahm über Fleisch und Spätzle geben, den Käse darüberstreuen und 12 bis 15 Minuten backen, bis die Kruste goldbraun ist. Das Fleisch soll im Kern 70 °C erreichen."
+    ],
+    [
+     "Servieren",
+     "Kurz ruhen lassen, mit Petersilie bestreuen und in der Form auf den Tisch stellen. Dazu passt ein gemischter Salat."
+    ]
+   ],
+   "tips": [
+    "Schneller geht es mit 700 g frischen Spätzle aus dem Kühlregal.",
+    "Spätzle und Rahm lassen sich am Vortag kochen und kalt stellen. Die Medaillons erst kurz vor dem Überbacken anbraten. Kalt geschichtet braucht die Form etwa 10 Minuten länger.",
+    "Wer es knuspriger mag, gibt nach dem Backen Röstzwiebeln darüber."
+   ],
+   "yield": "4 Portionen"
+  },
+  "listTitle": "Wo es Schwabentopf in München gibt",
+  "listIntro": "Auf Münchner Karten heißt das Gericht mal Schwabentopf, mal Schwabenpfanne oder Schwabenpfandl. Nicht jede Küche überbackt es mit Käse. Unser Rezept ist eine eigene Version, nicht das der Häuser.",
+  "restaurants": [
+   {
+    "name": "Soller",
+    "address": "Bahnhofstraße 1 85737 Ismaning",
+    "lat": 48.2248938,
+    "lon": 11.6782255,
+    "placeId": "ChIJ8zsAA0hznkcRKzzNWIhKMCw",
+    "website": "https://hotel-soller.de/",
+    "menuUrl": "https://hotel-soller.de/cms/wp-content/uploads/speisekarten/tageskarte.pdf",
+    "menuName": "Schwabentopf: Schweinefilet vom Grill auf hausgemachten Spätzle mit Champignon à la Creme und Käse überbacken, dazu gemischter Salat",
+    "role": "hauptgericht",
+    "price": 23.9,
+    "seenAt": "2026-12-14",
+    "weekly": true,
+    "booking": {},
+    "title": "Schwabentopf"
+   },
+   {
+    "name": "Restaurant zum Harthof",
+    "address": "Schleißheimer Straße 470 80935 München",
+    "lat": 48.207728,
+    "lon": 11.5638855,
+    "placeId": "ChIJGUeG0AZ3nkcRNQt3OlOF5NE",
+    "website": "https://restaurant-harthof.de/",
+    "menuUrl": "https://restaurant-harthof.de/",
+    "menuName": "Schwabenpfanne: Schweinelende mit Käse überbacken, dazu Spätzle in Champignon-Rahmsoße",
+    "role": "hauptgericht",
+    "price": 15.9,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {},
+    "title": "Schwabenpfanne"
+   },
+   {
+    "name": "Hohenwart",
+    "address": "Gietlstraße 15 81541 München",
+    "lat": 48.1172951,
+    "lon": 11.5792465,
+    "placeId": "ChIJJZnxhW3fnUcR6fa8Hp1KHRA",
+    "website": "https://wirtshaus-hohenwart.de/",
+    "menuUrl": "https://wirtshaus-hohenwart.de/#menu",
+    "menuName": "Schwabenpfandl: Schweinelendchen, Käsespätzle, Schwammerlsoße, Röstzwiebeln",
+    "role": "hauptgericht",
+    "price": 26.9,
+    "seenAt": "2026-12-15",
+    "weekly": false,
+    "booking": {},
+    "title": "Schwabenpfandl"
+   },
+   {
+    "name": "Bürger's Moosach",
+    "address": "Bunzlauer Straße 25 80992 München",
+    "lat": 48.1811949,
+    "lon": 11.5100037,
+    "placeId": "ChIJxcxBeqp3nkcRQsZKCJ1bs2o",
+    "website": "https://buergersrestaurant.de/",
+    "menuUrl": "https://buergersrestaurant.de/",
+    "menuName": "Schwabenpfanderl: Schweinelendchen, Käsespätzle, Champignonrahmsauce, Speck",
+    "role": "hauptgericht",
+    "price": 18.8,
+    "seenAt": "2026-12-15",
+    "weekly": false,
+    "booking": {},
+    "title": "Schwabenpfanderl"
+   },
+   {
+    "name": "Harlachinger Gartenstadt",
+    "address": "Naupliastraße 2 81547 München",
+    "lat": 48.0980091,
+    "lon": 11.5806994,
+    "placeId": "ChIJSXF3PAHfnUcR6YCj_tAUggs",
+    "website": "https://www.harlachinger-gartenstadt.de/",
+    "menuUrl": "https://www.harlachinger-gartenstadt.de/speisekarte/",
+    "menuName": "Schwabenpfand’l vom Schweinefilet mit hausgemachten Käsespätzle, dazu Schwammerlsauce, Röstzwiebeln & Salat",
+    "role": "hauptgericht",
+    "price": 23.9,
+    "seenAt": "2026-12-14",
+    "weekly": false,
+    "booking": {},
+    "title": "Schwabenpfand’l"
+   },
+   {
+    "name": "Franzz",
+    "address": "Bäckerstraße 89 81241 München",
+    "lat": 48.1362857,
+    "lon": 11.4628596,
+    "placeId": "ChIJT6OL_g3YnUcR08LY53rVhJo",
+    "website": "https://www.franzz.com/",
+    "menuUrl": "https://www.franzz.com/speisekarte/",
+    "menuName": "Schwabenpfanne: Medaillons vom Schweinefilet mit Schwammerlrahmsoße und Käsespätzle",
+    "role": "hauptgericht",
+    "price": 20.8,
+    "seenAt": "2026-12-15",
+    "weekly": false,
+    "booking": {},
+    "title": "Schwabenpfanne"
+   },
+   {
+    "name": "Alter Wirt",
+    "address": "Margaretenstraße 31 82152 Krailling",
+    "lat": 48.0986168,
+    "lon": 11.4173802,
+    "placeId": "ChIJE2lwHGXXnUcRgGZBtoXXa8Q",
+    "website": "https://www.alterwirtkrailling.de/",
+    "menuUrl": "https://www.alterwirtkrailling.de/",
+    "menuName": "Schwabenpfanderl: gegrillte Medaillons von der Schweinelende auf Kasspatzn mit Schwammerlsoß und Röstzwiebeln",
+    "role": "hauptgericht",
+    "price": 22.9,
+    "seenAt": "2026-12-15",
+    "weekly": false,
+    "booking": {},
+    "title": "Schwabenpfanderl"
+   }
+  ],
+  "faq": [
+   [
+    "Was ist der Unterschied zwischen Schwabentopf und Schwabenpfanne?",
+    "Eine feste Regel gibt es nicht. Beide Namen stehen auf Münchner Karten für Schweinefilet mit Spätzle und Pilzrahm. Mal wird mit Käse überbacken, mal liegt das Fleisch auf Käsespätzle."
+   ],
+   [
+    "Kann ich Schwabentopf vorbereiten?",
+    "Ja. Spätzle und Champignonrahm kannst du am Vortag kochen und abgedeckt kühl stellen. Das Fleisch brätst du erst kurz vor dem Überbacken an."
+   ],
+   [
+    "Welcher Käse passt?",
+    "Bergkäse oder Emmentaler schmelzen gut und schmecken würzig. Auch eine Mischung aus beiden funktioniert."
+   ],
+   [
+    "Ist Schweinelende dasselbe wie Schweinefilet?",
+    "Im Süden ist mit Lende oder Lendchen meist das Filet gemeint. Frag im Zweifel an der Theke nach dem Filet, denn der Rücken wird mancherorts ebenfalls Lende genannt und braucht andere Garzeiten."
+   ],
+   [
+    "Wie bleibt das Filet saftig?",
+    "Nur kurz und heiß anbraten, dann im Rahm unter dem Käse fertig garen. Ein Bratenthermometer hilft: Bei 70 °C im Kern ist es durchgegart, darüber wird es schnell trocken."
+   ]
+  ]
+ }
+]

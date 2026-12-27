@@ -5,6 +5,7 @@ Gerichte, die gerade auf Speisekarten stehen – mit eigenem Rezept zum Nachkoch
 ## Aufbau
 - `data/site.json` – alle Themenseiten (Grundrezept, Gerichte, Restaurants, FAQ). Wird von der Pipeline erzeugt.
 - `app/de/[city]/[slug]/` – Vorlage für jede Themenseite, z. B. `/de/muenchen/rosenkohl/`
+- `data/gerichte.json` + `app/de/[city]/rezept/[dish]/` – einzelne Gerichte mit eigener Adresse, von Hand gepflegt (z. B. `/de/muenchen/rezept/schwabentopf/`)
 - `components/DishList.js` – Entfernung, Standort, Rezepte aufklappen, Buchungsknopf, Google-Live-Daten
 - `functions/api/place.js` – Cloudflare-Funktion für Google Places (Schlüssel bleibt geheim, 6 h Cache)
 - `public/img/<stadt>/<thema>/` – Fotos (Higgsfield, als Symbolbild gekennzeichnet)

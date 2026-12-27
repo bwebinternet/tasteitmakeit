@@ -92,3 +92,8 @@ a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}img{display:blo
 .feat{display:block;text-decoration:none;border:4px solid var(--line);padding:18px 22px;background:var(--tint)}.feat .kick{display:block;margin-bottom:6px}.feat strong{font-family:"Archivo Variable",Archivo,sans-serif;font-size:clamp(20px,2.4vw,28px);line-height:1.2}
 .note{margin:22px 0 0;padding:14px 18px;border-left:4px solid var(--red);background:var(--tint);max-width:62ch;font-size:16px;line-height:1.5;color:var(--soft)}
 .bar .sep{flex-basis:100%;height:0}
+/* Rezeptseiten */
+.dish.compact{grid-template-columns:minmax(0,1fr);gap:0;padding:24px 0}
+.ing .grp{font-family:"Archivo Variable",Archivo,sans-serif;font-weight:700;font-size:16px;margin:18px 0 2px}
+.st .tipps{max-width:70ch;padding-left:22px;margin:0}.st .tipps li{display:list-item;margin:8px 0;padding:0}.st .tipps li::before{content:none}
+.crumb{font-family:"Archivo Variable",Archivo,sans-serif;font-size:14px;color:var(--soft);margin-bottom:18px}

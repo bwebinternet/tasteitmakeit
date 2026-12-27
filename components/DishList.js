@@ -96,7 +96,8 @@ function Recipe({ r }) {
   );
 }
 
-export default function DishList({ dishes }) {
+// compact: Restaurantliste auf einer Rezeptseite (ohne Bild und Rezeptknopf, das Rezept steht dort schon)
+export default function DishList({ dishes, compact = false }) {
   const [from, setFrom] = useState(null); // [label, lat, lon]
   const [open, setOpen] = useState({});
   const [geoMsg, setGeoMsg] = useState('');
@@ -136,25 +137,26 @@ export default function DishList({ dishes }) {
       {sort.sorted.map(({ d, r, key, dist }) => {
         const bl = bookingLink(r);
         return (
-          <article className="dish" key={key}>
-            <figure>
+          <article className={compact ? 'dish compact' : 'dish'} key={key}>
+            {!compact && <figure>
               {d.image ? <><img src={d.image} alt={d.title} loading="lazy" width="1000" height="753" /><figcaption className="sym">Symbolbild</figcaption></>
                 : <div className="noimg" aria-hidden="true" />}
-            </figure>
+            </figure>}
             <div>
               <div className="km">{dist != null ? dist.toFixed(1).replace('.', ',') + ' km' : ''}</div>
-              <h3>{d.title}</h3>
-              <div className="where"><b>{r.name}</b>{r.address ? <span> · {r.address}</span> : null}</div>
+              <h3>{compact ? r.name : d.title}</h3>
+              <div className="where">{compact ? <b>{d.title}</b> : <b>{r.name}</b>}{r.address ? <span> · {r.address}</span> : null}</div>
               <p className="card">Auf der Karte: <q>{r.menuName}</q>{r.price ? <> – <b>{euro(r.price)}</b></> : null}</p>
               <div className="note">
-                {r.role === 'beilage' ? 'Als Beilage' : 'Im Hauptgericht'} · <a href={r.menuUrl} rel="noopener">Speisekarte</a>, gesehen am {fmtDate(r.seenAt)}
+                {!compact && <>{r.role === 'beilage' ? 'Als Beilage' : 'Im Hauptgericht'} · </>}<a href={r.menuUrl} rel="noopener">Speisekarte</a>, gesehen am {fmtDate(r.seenAt)}
                 {r.weekly && <> · <span className="chg">Wochen- oder Tageskarte, kann wechseln</span></>}
               </div>
               {r.placeId && <PlaceInfo placeId={r.placeId} />}
               <div className="acts">
-                <button className="b r" aria-expanded={!!open[key]} onClick={() => setOpen(o => ({ ...o, [key]: !o[key] }))}>
+                {!compact && !d.page?.replaces && <button className="b r" aria-expanded={!!open[key]} onClick={() => setOpen(o => ({ ...o, [key]: !o[key] }))}>
                   {open[key] ? 'Rezept schließen' : 'Rezept lesen'}
-                </button>
+                </button>}
+                {d.page && <a className={d.page.replaces ? 'b r' : 'b'} href={d.page.url}>{d.page.label}</a>}
                 <a className="b" href={bl.url} rel={bl.rel}>{bl.label}</a>
                 {bl.partner && <small className="pl">Partnerlink</small>}
               </div>

@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { topics } from '../../../lib/data';
+import { topics, recipes, recipeUrl } from '../../../lib/data';
 
 export const dynamicParams = false;
 
@@ -49,6 +49,18 @@ export default async function City({ params }) {
           ))}
         </div>
       </div></section>
+      {recipes.some(g => g.city === city) && <section className="sec" style={{ paddingTop: 0 }}><div className="w">
+        <h2>Einzelne Rezepte</h2>
+        <div className="tiles">
+          {recipes.filter(g => g.city === city).map(g => (
+            <a className="tile" key={g.slug} href={recipeUrl(g)}>
+              {g.image ? <img src={g.image.src} alt={g.image.alt} loading="lazy" width="1600" height="1067" /> : <div className="noimg" />}
+              <h3>{g.h1}</h3>
+              <p>{g.standfirst}</p>
+            </a>
+          ))}
+        </div>
+      </div></section>}
     </main>
   );
 }
