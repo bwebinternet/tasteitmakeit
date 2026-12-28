@@ -1,3 +1,4 @@
+import REDIRECTS from '../data/redirects.json';
 // Einstiegspunkt des Workers: /api/* sind Server-Funktionen, alles andere sind statische Seiten.
 import { onRequestGet as place, onRequestBatch as places } from '../functions/api/place.js';
 import { search, trending, sync, maybeSync } from './search.js';
@@ -13,6 +14,9 @@ export default {
       return Response.redirect(`https://${url.hostname.replace(/^www\./, '')}${url.pathname}${url.search}`, 301);
     }
     if (pathname === '/' || pathname === '/index.html') return Response.redirect(`${url.origin}/de/${url.search}`, 302);
+    // Zusammengelegte Themen dauerhaft umleiten (data/redirects.json)
+    const to = REDIRECTS[pathname.endsWith('/') ? pathname : pathname + '/'];
+    if (to) return Response.redirect(`${url.origin}${to}${url.search}`, 301);
     const moved = pathname.match(/^\/(suche|ueber-uns|impressum|datenschutz)(\/.*)?$/);
     if (moved) return Response.redirect(`${url.origin}/de/${moved[1]}/${url.search}`, 301);
     if (pathname === '/api/place') return place({ request, env, waitUntil: p => ctx.waitUntil(p) });

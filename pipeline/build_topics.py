@@ -113,6 +113,36 @@ def restaurant(r):
     }
 
 
+# Gleiche Gerichte unter anderem Namen (Rotkraut = Rotkohl) dürfen kein zweites Thema werden:
+# sonst konkurrieren zwei Seiten bei Google um dieselben Suchanfragen.
+SYNONYMS = {
+    "rotkraut": "rotkohl", "blaukraut": "rotkohl",
+    "fleischpflanzerl": "frikadellen", "buletten": "frikadellen", "fleischkuechle": "frikadellen", "frikadelle": "frikadellen",
+    "spaetzli": "spaetzle", "knoepfle": "spaetzle", "weisskraut": "weisskohl",
+    "erdaepfel": "kartoffel", "kartoffeln": "kartoffel", "paradeiser": "tomaten", "obatzter": "obatzda",
+}
+FILLER = r"\b(rezepte?|klassisch\w*|selber|machen|ideen|original|einfach\w*|bayrisch\w*|bayerisch\w*|traditionell\w*)\b"
+
+
+def dish_key(text):
+    t = text.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    t = re.sub(FILLER, " ", t)
+    return " ".join(SYNONYMS.get(w, w) for w in re.findall(r"[a-z]+", t))
+
+
+def duplicate_of(kw, page, topics):
+    """Bestehendes Thema, das dasselbe Gericht abdeckt – per Synonym oder weil die Restaurants fast gleich sind."""
+    key = dish_key(kw)
+    rest = {r["name"] for d in page.get("dishes", []) for r in d.get("restaurants", [])}
+    for t in topics:
+        if dish_key(t["keyword"]) == key or dish_key(t["slug"].replace("-", " ")) == key:
+            return t["slug"]
+        other = {r["name"] for d in t["dishes"] for r in d["restaurants"]}
+        if rest and other and len(rest & other) / len(rest) >= 0.6:
+            return t["slug"]
+    return None
+
+
 def build_topic(client, kw, page, existing=()):
     dishes = [d for d in page["dishes"] if (d.get("recipe") or {}).get("steps")]
     if not dishes:
@@ -188,6 +218,10 @@ def main():
             break
         if not a.force and (kw in have or page.get("slug") in have):
             print("übersprungen (gibt es schon):", kw)
+            continue
+        dup = None if a.force else duplicate_of(kw, page, site["topics"])
+        if dup:
+            print(f"übersprungen (gleiches Gericht wie /{dup}/):", kw)
             continue
         try:
             topic, prompts = build_topic(client, kw, page, [t["title"] for t in site["topics"]])
