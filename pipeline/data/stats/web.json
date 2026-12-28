@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:04Z",
+ "updated": "2026-12-28T14:50Z",
  "host": "tasteitmakeit.com",
  "days": [
   {
@@ -56,18 +56,23 @@
    "date": "2026-12-26",
    "visits": 20,
    "pageviews": 20
+  },
+  {
+   "date": "2026-12-27",
+   "visits": 10,
+   "pageviews": 10
   }
  ],
  "last30": {
-  "from": "2026-11-27",
-  "to": "2026-12-27",
-  "visits": 270,
-  "pageviews": 310,
+  "from": "2026-11-28",
+  "to": "2026-12-28",
+  "visits": 280,
+  "pageviews": 320,
   "pages": [
    {
     "requestPath": "/de/",
-    "visits": 90,
-    "pageviews": 100
+    "visits": 100,
+    "pageviews": 110
    },
    {
     "requestPath": "/",
@@ -138,8 +143,8 @@
   "referrers": [
    {
     "refererHost": "(direkt)",
-    "visits": 220,
-    "pageviews": 220
+    "visits": 230,
+    "pageviews": 230
    },
    {
     "refererHost": "com.pinterest",
@@ -164,11 +169,11 @@
   ],
   "countries": [
    {
-    "countryName": "FI",
-    "visits": 90
+    "countryName": "US",
+    "visits": 100
    },
    {
-    "countryName": "US",
+    "countryName": "FI",
     "visits": 90
    },
    {
@@ -195,7 +200,7 @@
    },
    {
     "deviceType": "mobile",
-    "visits": 100
+    "visits": 110
    },
    {
     "deviceType": "tablet",
