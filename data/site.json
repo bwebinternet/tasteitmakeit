@@ -65441,6 +65441,2586 @@
      }
     }
    ]
+  },
+  {
+   "slug": "lachs-und-gemuese",
+   "city": "muenchen",
+   "cityName": "München",
+   "keyword": "rezepte mit lachs und gemüse",
+   "variants": [
+    "rezepte mit lachs und gemüse"
+   ],
+   "kicker": "Fisch · Ganzjährig, Gemüse nach Saison",
+   "title": "Tamarinde, Teriyaki, Pfeffer: Lachs und Gemüse in München",
+   "seoTitle": "Rezepte mit Lachs und Gemüse: Grundrezept, 7 Münchner Ideen",
+   "metaDescription": "Lachs mit Gemüse aus dem Ofen: Grundrezept zum Nachkochen und sieben Varianten von Münchner Speisekarten, von Teriyaki bis Tamarindensauce.",
+   "standfirst": "Lachs und Gemüse stehen in München als Teriyaki-Teller, mit Tamarindensauce oder in grüner Pfeffersoße auf der Karte. Wir zeigen ein einfaches Grundrezept vom Blech, auf dem sich alle sieben Varianten aufbauen lassen.",
+   "checkedAt": "2026-12-15",
+   "hero": {
+    "src": "/img/muenchen/lachs-und-gemuese/d0.jpg",
+    "alt": "Lachs mit Ofengemüse vom Blech",
+    "caption": "Lachs mit Ofengemüse vom Blech."
+   },
+   "base": {
+    "title": "Lachs mit Ofengemüse vom Blech",
+    "intro": "Das Gemüse gart zuerst allein im Ofen, der Lachs kommt erst später dazu und bleibt dadurch saftig. Mit wenig Aufwand entsteht ein vollständiges Gericht, das sich leicht abwandeln lässt.",
+    "yield": "4 Portionen",
+    "prep": 15,
+    "cook": 30,
+    "difficulty": "leicht",
+    "category": "Hauptgericht",
+    "cuisine": "Mediterran",
+    "ingredients": [
+     "4 Lachsfilets mit oder ohne Haut (je ca. 150 g)",
+     "2 Karotten",
+     "1 Zucchini",
+     "1 rote Paprika",
+     "200 g Brokkoli",
+     "1 rote Zwiebel",
+     "2 Knoblauchzehen",
+     "4 EL Olivenöl",
+     "1 Bio-Zitrone",
+     "1 TL getrockneter oder 3 Zweige frischer Thymian",
+     "Salz",
+     "schwarzer Pfeffer aus der Mühle",
+     "1 kleines Bund Dill oder Petersilie"
+    ],
+    "steps": [
+     [
+      "Ofen vorheizen",
+      "Den Backofen auf 200 °C Ober- und Unterhitze vorheizen. Ein großes Backblech mit Backpapier auslegen."
+     ],
+     [
+      "Gemüse schneiden",
+      "Karotten in dünne Scheiben, Zucchini und Paprika in mundgerechte Stücke schneiden, Brokkoli in kleine Röschen teilen. Zwiebel in Spalten schneiden, Knoblauch grob hacken."
+     ],
+     [
+      "Gemüse vorgaren",
+      "Das Gemüse mit 3 EL Olivenöl, Thymian, Salz und Pfeffer mischen und auf dem Blech verteilen. Im Ofen etwa 15 Minuten rösten, bis es leicht Farbe nimmt."
+     ],
+     [
+      "Lachs würzen",
+      "Die Filets trocken tupfen, mit dem restlichen Öl einreiben und mit Salz, Pfeffer und etwas abgeriebener Zitronenschale würzen."
+     ],
+     [
+      "Lachs garen",
+      "Das Gemüse zur Seite schieben, die Filets daraufsetzen und 10 bis 12 Minuten garen. Der Lachs ist fertig, wenn er innen noch leicht glasig ist und sich mit der Gabel in Lamellen teilen lässt."
+     ],
+     [
+      "Abschmecken",
+      "Mit Zitronensaft beträufeln und mit gehacktem Dill oder Petersilie bestreuen. Direkt vom Blech oder auf Tellern servieren."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Wie macht man Lachs mit Gemüse selber?",
+     "Am einfachsten gart man beides auf einem Blech im Ofen: Das Gemüse röstet etwa 15 Minuten bei 200 °C vor, dann kommen die gewürzten Lachsfilets für 10 bis 12 Minuten dazu. Öl, Salz, Pfeffer und Zitrone genügen als Würze, alles Weitere ist Variation."
+    ],
+    [
+     "Welches Gemüse passt zu Lachs?",
+     "Gut passen Gemüse, die im Ofen oder in der Pfanne Röstaromen entwickeln, etwa Brokkoli, Zucchini, Paprika, Karotten, Fenchel oder grüner Spargel. Für die Pfanne eignen sich auch Pak Choi, Zuckerschoten und Sojasprossen."
+    ],
+    [
+     "Wie lange muss Lachs im Ofen garen?",
+     "Bei 200 °C braucht ein Filet von etwa 150 g rund 10 bis 12 Minuten, dickere Stücke entsprechend länger. Mit einer Kerntemperatur von 50 bis 55 °C bleibt er innen zart und leicht glasig."
+    ],
+    [
+     "Wie wird Lachs nicht trocken?",
+     "Der Lachs sollte erst zum Gemüse kommen, wenn dieses schon fast gar ist, und nicht zu lange im Ofen bleiben. Ein Schuss Öl oder eine Sauce, die das Filet bedeckt, schützt zusätzlich vor dem Austrocknen."
+    ],
+    [
+     "Kann man für Lachs und Gemüse auch Tiefkühl-Lachs verwenden?",
+     "Ja, tiefgekühlte Filets funktionieren gut, wenn sie langsam im Kühlschrank aufgetaut und vor dem Würzen gründlich trocken getupft werden. Zu viel Restwasser lässt den Fisch sonst eher dämpfen als rösten."
+    ],
+    [
+     "Was ist Tamarindensauce?",
+     "Tamarinde ist die Frucht eines tropischen Baumes, deren Mark süßsauer schmeckt und in der asiatischen Küche häufig verwendet wird. Mit Zucker, Sojasauce oder Knoblauch entsteht daraus eine Sauce, die zu Lachs einen fruchtigen Kontrast setzt."
+    ],
+    [
+     "Heißt Lachs auch anders?",
+     "In Süddeutschland, Österreich und der Schweiz ist für Lachs gelegentlich auch der Name Salm gebräuchlich. Gemeint ist derselbe Fisch, der auf Karten meist als Lachsfilet oder Lachssteak auftaucht."
+    ]
+   ],
+   "nativeAds": [
+    {
+     "headline": "Warum Lachs im Ofen oft trocken wird und wie es besser geht",
+     "text": "Der Zeitpunkt im Ofen und die Kerntemperatur machen den Unterschied. Ein Grundrezept zeigt es."
+    },
+    {
+     "headline": "Sieben Lachs-Gemüse-Teller aus Münchner Restaurants im Überblick",
+     "text": "Von Teriyaki bis Tamarindensauce: Was dahintersteckt und wie man es zu Hause kocht."
+    },
+    {
+     "headline": "Grüne Pfeffersoße zum Lachs: So kochen Münchner Küchen sie",
+     "text": "Ein Restaurantklassiker, übertragen auf die eigene Pfanne, mit Schritt-für-Schritt-Rezept."
+    },
+    {
+     "headline": "Lachs und Gemüse vom Blech: 15 Minuten Arbeit, mehr nicht",
+     "text": "Ein Grundrezept für den Ofen, das sich mit Gewürzen und Saucen immer neu abwandeln lässt."
+    },
+    {
+     "headline": "Karamell, Tamarinde, schwarzer Pfeffer: So würzt man Lachs in München",
+     "text": "Warum süß, sauer und scharf zu Lachs und Gemüse überraschend gut zusammenpassen."
+    }
+   ],
+   "dishes": [
+    {
+     "slug": "gegrilltes-lachsfilet-mit-gemuese",
+     "title": "Gegrilltes Lachsfilet mit Gemüse",
+     "image": "/img/muenchen/lachs-und-gemuese/d1.jpg",
+     "restaurants": [
+      {
+       "name": "Fux",
+       "address": "Türkenstraße 38 80799 München",
+       "lat": 48.1485761,
+       "lon": 11.5750143,
+       "placeId": "ChIJCa8bZwB1nkcRsDglD6ZodWU",
+       "website": "https://gasthaus-fux.de/",
+       "menuUrl": "https://onecdn.io/media/261013speisekarte-deutsch-2-6623e0db-a1a2-41ae-91f7-11f91a4f8312.pdf",
+       "menuName": "GEBRATENES LACHSFILET | Saisonales Grillgemüse | Kartoffelpüree | Hummer-Sauce",
+       "role": "hauptgericht",
+       "price": 24.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/r/fux-gastronomie-gmbh-reservations-munchen?restref=508434&lang=de-DE&ot_source=Restaurant+website"
+       }
+      },
+      {
+       "name": "Meltemi",
+       "address": "Bahnhofstraße 1 85521 Ottobrunn",
+       "lat": 48.0706522,
+       "lon": 11.6568929,
+       "placeId": "ChIJ3eEBPwDhnUcRqvqp7YcCp4I",
+       "website": "https://www.meltemi-ottobrunn.de/",
+       "menuUrl": "https://meltemi-ottobrunn.de/#menu",
+       "menuName": "Lachsfilet gegrillt | Gemüse gedünstet | Salat",
+       "role": "hauptgericht",
+       "price": 22.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Stragula Realwirtschaft",
+       "address": "Bergmannstraße 66 80339 München",
+       "lat": 48.1322212,
+       "lon": 11.5361165,
+       "placeId": "ChIJ1T_CGK_YnUcRcEQChz0wL9M",
+       "website": "https://www.stragula.de",
+       "menuUrl": "https://stragula.de/lunch.html",
+       "menuName": "Lachsfilet vom Grill mit Rucola-Pinien-Pesto, dazu Salzkartoffeln und Grillgemüse",
+       "role": "hauptgericht",
+       "price": 13.8,
+       "seenAt": "2026-12-14",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Schölen",
+       "address": "Schleißheimer Straße 22 85748 Garching bei München",
+       "lat": 48.2497853,
+       "lon": 11.6482187,
+       "placeId": "ChIJ382PTlVznkcRyE6UkliaqLM",
+       "website": "https://schölen.com/",
+       "menuUrl": "https://xn--schlen-yxa.com/wp-content/uploads/2026/11/schoelen-menue-19.11.26-webseite.pdf",
+       "menuName": "Gegrillte Lachsfilet mit Meze, Gemüse und Babykartoffel",
+       "role": "hauptgericht",
+       "price": 24.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Knusprig gebratener Lachs, aromatisches Grillgemüse und ein cremiges Kartoffelpüree: Dieses Gericht kennt man von vielen Münchner Speisekarten, hier kommt eine eigene, alltagstaugliche Variante mit Zitronen-Kräuterbutter statt Hummer-Sauce. Der Schwerpunkt liegt auf dem Zusammenspiel von Lachs und Gemüse, also auf Garpunkt, Schnittgrößen und Timing, damit am Ende alles gleichzeitig heiß auf dem Teller liegt.",
+      "prep_minutes": 30,
+      "cook_minutes": 35,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Lachsfilet",
+        "items": [
+         "4 Lachsfilets mit Haut (je ca. 160–180 g, möglichst mittlere Stücke aus dem dickeren Teil)",
+         "1–2 EL Rapsöl oder Butterschmalz zum Braten",
+         "Salz (am besten grobes Meersalz)",
+         "frisch gemahlener Pfeffer",
+         "1 Bio-Zitrone (für Saft und Abrieb)"
+        ]
+       },
+       {
+        "group": "Saisonales Grillgemüse",
+        "items": [
+         "2 mittelgroße Zucchini",
+         "2 Paprika (rot und gelb)",
+         "1 Fenchelknolle",
+         "250 g grüner Spargel (im Winter ersetzen durch 1 Aubergine oder Cherrytomaten)",
+         "1 rote Zwiebel",
+         "4 EL Olivenöl",
+         "1 Knoblauchzehe, fein gehackt",
+         "1 EL Balsamico bianco oder Zitronensaft",
+         "einige Zweige Thymian, Blättchen abgezupft",
+         "Salz und Pfeffer"
+        ]
+       },
+       {
+        "group": "Kartoffelpüree",
+        "items": [
+         "800 g mehligkochende Kartoffeln",
+         "150 ml Milch, warm",
+         "50 g Butter",
+         "1 Prise frisch geriebene Muskatnuss",
+         "Salz"
+        ]
+       },
+       {
+        "group": "Zitronen-Kräuterbutter zum Beträufeln",
+        "items": [
+         "40 g Butter",
+         "1 EL Zitronensaft",
+         "1 EL gehackter Dill oder Petersilie",
+         "1 Prise Salz"
+        ]
+       }
+      ],
+      "steps": [
+       "Lachs vorbereiten: Die Filets etwa 15–20 Minuten vor dem Braten aus dem Kühlschrank nehmen, damit sie Raumtemperatur annehmen und gleichmäßig garen. Kalte Filets werden außen schnell zu trocken, während die Mitte noch roh ist. Die Filets kalt abspülen, mit Küchenpapier auf allen Seiten gründlich trocken tupfen (vor allem die Haut) und noch nicht salzen. Eventuell vorhandene Gräten mit einer Pinzette ziehen.",
+       "Kartoffeln aufsetzen: Die Kartoffeln schälen, in gleich große Stücke (ca. 3–4 cm) schneiden und in einem Topf mit gut gesalzenem kaltem Wasser aufsetzen. Aufkochen und bei mittlerer Hitze 20–25 Minuten garen, bis sie sich ohne Widerstand mit einer Gabel zerdrücken lassen. Gleichmäßige Stücke garen zur gleichen Zeit und werden nicht matschig.",
+       "Gemüse schneiden: Für gleichmäßige Röstaromen kommt es auf die Schnittgröße an. Zucchini der Länge nach in etwa 1 cm dicke Scheiben schneiden. Paprika vierteln, entkernen und die Viertel flach drücken. Fenchel halbieren, das Grün für später beiseitelegen, und in etwa 1 cm dicke Spalten schneiden, den Strunk dabei dranlassen, damit sie zusammenhalten. Vom Spargel das untere Drittel schälen und die holzigen Enden abschneiden. Die rote Zwiebel in Spalten schneiden. Größere, flache Stücke lassen sich besser wenden und bekommen schöne Grillstreifen.",
+       "Marinade ansetzen: Olivenöl, Knoblauch, Thymian, Balsamico und Pfeffer in einer großen Schüssel verrühren. Das Gemüse darin wenden, aber noch nicht salzen. Salz zieht Wasser, das Gemüse würde in der Pfanne dämpfen statt rösten. Gesalzen wird erst nach dem Grillen.",
+       "Fenchel und Zwiebel vorgaren: Fenchel und Zwiebel brauchen am längsten. Die Spalten in einer Grillpfanne oder schweren Pfanne ohne zusätzliches Fett bei mittlerer bis hoher Hitze 4–5 Minuten pro Seite anrösten, bis sie Farbe und Grillstreifen haben. Danach auf ein Blech geben und im auf 80 °C vorgeheizten Backofen warmhalten. Sie sollen bissfest bleiben und keine matschigen Stellen bekommen.",
+       "Restliches Gemüse grillen: Die Pfanne bei mittlerer bis hoher Hitze gut aufheizen. Paprika zuerst mit der Hautseite nach unten 5–6 Minuten grillen, bis die Haut dunkle Stellen hat, dann wenden und weitere 3–4 Minuten garen. Zucchini-Scheiben pro Seite 2–3 Minuten grillen, Spargel 6–8 Minuten unter gelegentlichem Wenden. Nicht überfüllen, lieber in zwei Durchgängen arbeiten, sonst kühlt die Pfanne aus und das Gemüse gart im eigenen Saft. Alles nach dem Grillen leicht salzen, mit etwas Zitronensaft beträufeln und zu den anderen Gemüsesorten in den Ofen geben.",
+       "Alternative im Ofen: Wer keine Grillpfanne hat, verteilt das marinierte Gemüse auf einem mit Backpapier belegten Blech. Bei Grillfunktion (oder 230 °C Ober-/Unterhitze) in der oberen Ofenhälfte 15–20 Minuten rösten, nach der Hälfte wenden. Fenchel und Paprika kommen 5 Minuten früher auf das Blech als Zucchini und Spargel.",
+       "Püree zubereiten: Kartoffeln abgießen und 1–2 Minuten im offenen Topf ausdampfen lassen. Noch heiß durch die Kartoffelpresse drücken oder mit dem Stampfer fein zerdrücken. Milch und Butter erwärmen, nach und nach einrühren, mit Salz und Muskat abschmecken. Mit einem Kochlöffel cremig schlagen, aber nicht mit dem Mixer arbeiten, sonst wird es klebrig. Mit Deckel warmhalten.",
+       "Lachs braten: Die Filets jetzt von beiden Seiten salzen und pfeffern. Eine beschichtete oder gut eingebrannte Pfanne bei mittlerer bis hoher Hitze erhitzen, Öl hineingeben, bis es leicht schimmert. Die Filets mit der Hautseite nach unten einlegen und 10 Sekunden mit dem Pfannenwender leicht andrücken, damit sich die Haut nicht wölbt. Bei mittlerer Hitze 4–5 Minuten braten, bis die Haut knusprig ist und sich der Garpunkt an der Seite als hellere Linie etwa zu zwei Dritteln nach oben arbeitet.",
+       "Wenden und ruhen lassen: Die Filets wenden und 1–3 Minuten auf der Fleischseite fertig garen, je nach Dicke. Für glasigen, saftigen Lachs liegt die Kerntemperatur bei 48–52 °C, für durchgegart bei 55–58 °C. Die Pfanne vom Herd nehmen und den Lachs 2 Minuten ruhen lassen, er gart noch nach. Dann die Butter in die noch warme Pfanne geben, schmelzen lassen, Zitronensaft, Kräuter und eine Prise Salz einrühren.",
+       "Anrichten: Das Püree mittig auf vorgewärmte Teller geben, daneben das Grillgemüse stapeln oder fächern. Das Lachsfilet mit der knusprigen Haut nach oben darauf legen, mit der Zitronen-Kräuterbutter beträufeln und mit Fenchelgrün und etwas Zitronenabrieb bestreuen. Sofort servieren."
+      ],
+      "tips": [
+       "Für knusprige Lachshaut muss sie absolut trocken sein, und die Filets sollten nach dem Wenden nicht mehr zu stark angedrückt werden.",
+       "Timing im Überblick: Kartoffeln zuerst aufsetzen, dann Gemüse grillen und im Ofen bei 80 °C warmhalten, den Lachs immer zuletzt braten, da er nur wenige Minuten braucht.",
+       "Schneiden Sie das Gemüse je nach Garzeit in unterschiedlich dicke Stücke: dicker für Fenchel und Zwiebel, dünner für Zucchini. So wird alles gleichzeitig fertig.",
+       "Saisonal variieren: Im Frühjahr passen Spargel und Radieschen, im Sommer Zucchini, Aubergine und Tomaten, im Herbst Kürbisspalten und Pilze, im Winter Rosenkohl und Karottenstreifen (diese brauchen etwas länger, am besten kurz vorgaren).",
+       "Tiefkühl-Lachs langsam im Kühlschrank auftauen und vor dem Braten gut trocken tupfen, sonst tritt zu viel Wasser aus.",
+       "Wer eine Sauce möchte: Reste von Bratensatz mit einem Schuss Weißwein und Sahne ablöschen und einkochen. Eine aufwendige Hummer-Sauce ist nicht nötig, die Zitronenbutter passt gut zu Lachs und Gemüse."
+      ]
+     }
+    },
+    {
+     "slug": "gemischter-fischteller-mit-gemuese",
+     "title": "Gemischter Fischteller mit Gemüse",
+     "image": "/img/muenchen/lachs-und-gemuese/d2.jpg",
+     "restaurants": [
+      {
+       "name": "Pelagos Taverna",
+       "address": "Senftenauerstraße 187",
+       "lat": 48.1281594,
+       "lon": 11.4750398,
+       "placeId": "ChIJtX07GmnYnUcR26_-4ULz5Ig",
+       "website": "https://taverna-pelagos.de",
+       "menuUrl": "https://taverna-pelagos.de/tageskarte-pelagos",
+       "menuName": "Fischteller: Zander - Dorade - Lachs Filet, Baby Calamari, Garnelen mit Tagesgemüse",
+       "role": "hauptgericht",
+       "price": 32.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Ein bunter Fischteller, wie man ihn von Münchner Speisekarten kennt, in einer eigenen, alltagstauglichen Version für zu Hause. Im Mittelpunkt stehen der saftige Lachs mit knuspriger Haut und ein aromatisches Zitronen-Knoblauch-Gemüse. Zander, Dorade, Calamari und Garnelen sind schnell gebraten, wenn alles gut vorbereitet ist.",
+      "prep_minutes": 35,
+      "cook_minutes": 35,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Lachs (Hauptdarsteller)",
+        "items": [
+         "4 Lachsfilets mit Haut, je ca. 100–120 g, möglichst Mittelstücke, ca. 3 cm dick",
+         "1 TL Meersalz zum Vorsalzen",
+         "2 EL Olivenöl oder Rapsöl zum Braten",
+         "1 EL Butter",
+         "1 Bio-Zitrone (Abrieb und Saft)",
+         "1 EL frischer Dill, fein gehackt",
+         "1 Knoblauchzehe, angedrückt",
+         "Schwarzer Pfeffer aus der Mühle"
+        ]
+       },
+       {
+        "group": "Tagesgemüse mit Zitrone und Knoblauch",
+        "items": [
+         "2 kleine Zucchini (ca. 400 g)",
+         "1 rote Paprika",
+         "300 g Karotten",
+         "250 g Brokkoli",
+         "200 g Cherrytomaten",
+         "2 Knoblauchzehen",
+         "1 rote Zwiebel",
+         "3 EL Olivenöl",
+         "100 ml Gemüsebrühe",
+         "1 Bio-Zitrone (Saft und etwas Abrieb)",
+         "2 EL glatte Petersilie, gehackt",
+         "Salz, Pfeffer, 1 Prise Zucker"
+        ]
+       },
+       {
+        "group": "Zander und Dorade",
+        "items": [
+         "4 Zanderfilets mit Haut, je ca. 80 g",
+         "4 Doradenfilets mit Haut, je ca. 70 g",
+         "2 EL Mehl zum Bestäuben (optional)",
+         "2 EL Olivenöl",
+         "Salz, Pfeffer",
+         "1 Zitrone in Spalten zum Servieren"
+        ]
+       },
+       {
+        "group": "Baby-Calamari und Garnelen",
+        "items": [
+         "300 g Baby-Calamari, küchenfertig (ggf. TK, vollständig aufgetaut)",
+         "12 Garnelen ohne Kopf und Schale, küchenfertig, ca. 250 g",
+         "2 EL Olivenöl",
+         "1 Knoblauchzehe, in dünnen Scheiben",
+         "1 Prise Chiliflocken",
+         "Salz, Pfeffer"
+        ]
+       },
+       {
+        "group": "Beilage",
+        "items": [
+         "800 g kleine festkochende Kartoffeln",
+         "Salz",
+         "1 EL Butter",
+         "1 EL Petersilie, gehackt"
+        ]
+       }
+      ],
+      "steps": [
+       "Vorbereitung: Den Fisch etwa 20 Minuten vor dem Braten aus dem Kühlschrank nehmen. So gart er gleichmäßiger. Den Backofen auf 80 °C Ober-/Unterhitze vorheizen und einen Teller oder eine ofenfeste Platte zum Warmhalten hineinstellen.",
+       "Kartoffeln waschen, in Salzwasser gar kochen (ca. 20 Minuten, je nach Größe), abgießen und mit Butter und Petersilie schwenken. Den Deckel auflassen, damit sie nicht nachgaren. Sie halten im Topf gut warm.",
+       "Gemüse vorbereiten: Zucchini in Halbmonde von ca. 1 cm Dicke schneiden. Paprika in mundgerechte Stücke schneiden. Karotten schälen und in dünne Scheiben oder schräge Stifte schneiden. Brokkoli in kleine Röschen teilen. Zwiebel in Streifen und Knoblauch in dünne Scheiben schneiden. Die Cherrytomaten ganz lassen.",
+       "Lachs vorbereiten: Die Filets mit Küchenpapier gründlich trockentupfen, auch die Haut. Mit den Fingern über das Fleisch streichen und eventuelle Gräten mit einer Pinzette ziehen. Die Hautseite dünn mit Salz einreiben, das Fleisch leicht salzen und etwa 10 Minuten ruhen lassen. Anschließend nochmals abtupfen. Die Haut wird nur knusprig, wenn sie wirklich trocken ist.",
+       "Karotten und Brokkoli vorgaren: In einer großen, tiefen Pfanne 2 EL Olivenöl erhitzen. Karotten und Zwiebel 3 Minuten bei mittlerer bis hoher Hitze anbraten. Brokkoli und Brühe zugeben, Deckel auflegen und 3–4 Minuten dämpfen, bis das Gemüse gerade noch Biss hat.",
+       "Gemüse fertig garen: Den Deckel abnehmen und die Brühe fast verkochen lassen. Zucchini und Paprika mit dem restlichen Öl zugeben und 4–5 Minuten bei starker Hitze braten, bis die Ränder leicht Farbe nehmen. Knoblauch und Cherrytomaten für die letzten 2 Minuten zugeben. Mit Salz, Pfeffer, einer Prise Zucker, Zitronensaft und etwas Abrieb abschmecken. Petersilie unterheben. Das Gemüse auf einer Platte in den Ofen stellen. Es darf ruhig etwas ziehen, denn es schmeckt warm besser als heiß.",
+       "Lachs braten, Hautseite: Eine beschichtete oder gut eingebrannte Pfanne mit 2 EL Öl bei mittlerer bis hoher Hitze erhitzen. Das Öl soll schimmern, aber nicht rauchen. Die Lachsfilets mit der Hautseite nach unten einlegen und 10 Sekunden mit einem Pfannenwender leicht andrücken, damit sich die Haut nicht wölbt. Dann die Hitze auf mittlere Stufe reduzieren und 4–5 Minuten braten. Am Rand siehst du, wie das Fleisch von unten nach oben hell wird. Wenn es zu etwa zwei Dritteln hell ist, ist der Zeitpunkt zum Wenden da.",
+       "Lachs wenden und ruhen lassen: Die Filets wenden, Butter, angedrückten Knoblauch und etwas Zitronenabrieb in die Pfanne geben. Die Butter 1–2 Minuten über den Lachs löffeln. Dann die Pfanne vom Herd ziehen und den Lachs noch 2 Minuten darin nachziehen lassen. Die Kerntemperatur sollte bei 50–52 °C liegen. Dann ist er innen saftig und glasig-rosa. Wer ihn durchgegart mag, gibt ihm 1–2 Minuten mehr. Zum Schluss mit Pfeffer, Dill und ein paar Tropfen Zitronensaft abrunden. Den Lachs im Ofen warmhalten, mit der Haut nach oben, damit sie knusprig bleibt.",
+       "Zander und Dorade braten: Die Filets trockentupfen, die Haut mit einem scharfen Messer 2–3 Mal leicht einritzen, salzen und pfeffern. Nach Wunsch nur die Hautseite hauchdünn mit Mehl bestäuben. In einer sauberen Pfanne das Öl erhitzen. Zander zuerst mit der Hautseite nach unten 3–4 Minuten braten, dann 1 Minute auf der Fleischseite. Die dünnere Dorade braucht 2–3 Minuten auf der Hautseite und nur 30–60 Sekunden auf der Fleischseite. Beides zum Lachs in den Ofen geben.",
+       "Calamari und Garnelen braten: Beides gut trockentupfen, sonst kochen sie statt zu braten. Die Pfanne stark erhitzen und 1 EL Öl zugeben. Die Calamari 1–2 Minuten scharf anbraten, salzen und herausnehmen. Dann das restliche Öl, Knoblauch und Chili zugeben, die Garnelen 1–2 Minuten pro Seite braten, bis sie rosa und fest sind. Die Calamari kurz zurück in die Pfanne geben, alles schwenken und abschmecken. Längeres Braten macht sie zäh.",
+       "Anrichten: Das Tagesgemüse als Bett auf vier große Teller verteilen. Darauf je ein Stück Lachs, Zander und Dorade legen. Calamari und Garnelen daneben setzen, die Petersilienkartoffeln dazugeben. Mit Zitronenspalten und dem restlichen Dill servieren. Den Bratensatz aus der Lachspfanne kannst du mit einem Schuss Zitronensaft löffelweise über das Gemüse geben."
+      ],
+      "tips": [
+       "Lachs-Auswahl: Mittelstücke sind gleichmäßig dick und garen gleichmäßig. Dünne Schwanzstücke schnell braten, sonst werden sie trocken. Die Haut sollte beim Einkauf unversehrt und die Schuppen entfernt sein.",
+       "Knusprige Lachshaut gelingt mit drei Dingen: trockene Haut, heiße Pfanne und Geduld. Nicht zu früh bewegen. Löst sich der Fisch nicht von allein, braucht er noch etwas Zeit.",
+       "Lachs-Gartest ohne Thermometer: Mit einer Gabel an der dicksten Stelle leicht drücken. Lässt sich das Fleisch in Segmente teilen, ist es fertig. Wenn weißes Eiweiß austritt, war er schon etwas zu lange in der Pfanne.",
+       "Gemüse-Varianten je nach Saison: Im Frühjahr passen grüner Spargel und Erbsen, im Sommer Fenchel und Aubergine, im Herbst Kürbis und Rosenkohl, im Winter Wirsing und Pastinaken. Harte Sorten immer zuerst garen.",
+       "Gemüse clever timen: Karotten und Brokkoli brauchen am längsten, Zucchini, Paprika und Tomaten nur kurz. Gemüse nicht überfüllen, sonst dünstet es und wird matschig. Im Zweifel in zwei Portionen braten.",
+       "Organisation: Lachs, Zander und Dorade kannst du nacheinander in derselben Pfanne braten, wenn du sie zwischendurch kurz auswischst. Calamari und Garnelen brauchen nur Minuten und kommen zum Schluss.",
+       "Tiefkühlfisch ist eine gute Alternative. Über Nacht im Kühlschrank auftauen, gut abtupfen und dann wie frischen Fisch braten.",
+       "Einfachere Variante: Nur Lachs und Garnelen mit Gemüse zubereiten. Das reduziert den Aufwand und die Pfannenzahl deutlich."
+      ]
+     }
+    },
+    {
+     "slug": "karamellisiertes-lachs-mit-gemuese-in-tamarindensauce",
+     "title": "Karamellisiertes Lachs mit Gemüse in Tamarindensauce",
+     "image": "/img/muenchen/lachs-und-gemuese/d3.jpg",
+     "restaurants": [
+      {
+       "name": "Bi Béo",
+       "address": "Einsteinstraße 113 81675 München",
+       "lat": 48.1359051,
+       "lon": 11.606854,
+       "placeId": "ChIJ6VZdr351nkcR7-c_uteqfAA",
+       "website": "https://www.bi-beo.de/",
+       "menuUrl": "https://www.bi-beo.de/Lunchkarte.pdf",
+       "menuName": "CÁ HOI KHO TIEU – Karamellisiertes Lachsfilet mit Marktgemüse, Spargel, Schalotten, Zuckerschoten in süß-würziger Tamarindensauce, serviert in einem Tontopf",
+       "role": "hauptgericht",
+       "price": 19.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/r/bi-beo-reservations-munchen?restref=258804&lang=de-DE&ot_source=Restaurant+website"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Saftiger Lachs trifft auf knackiges Gemüse in einer süß-würzigen, leicht säuerlichen Karamell-Tamarindensauce. Das Gericht ist von der vietnamesischen Küche inspiriert, wie man sie auch auf Münchner Speisekarten findet. Es ist eine eigene, alltagstaugliche Version, die in rund 45 Minuten auf dem Tisch steht.",
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Lachs",
+        "items": [
+         "4 Lachsfilets à ca. 150–180 g (mit oder ohne Haut, möglichst gleich dicke Stücke aus dem Mittelstück)",
+         "1/2 TL Salz",
+         "1/2 TL frisch gemahlener schwarzer Pfeffer",
+         "1 EL neutrales Öl (z. B. Rapsöl)"
+        ]
+       },
+       {
+        "group": "Karamell-Tamarindensauce",
+        "items": [
+         "3 EL brauner Zucker",
+         "3 EL Wasser (für das Karamell)",
+         "2 EL Tamarindenpaste (ohne Kerne, aus dem Glas oder Block, in 100 ml warmem Wasser aufgelöst)",
+         "150 ml Wasser",
+         "3 EL Fischsauce",
+         "1 EL helle Sojasauce",
+         "3 Knoblauchzehen, fein gehackt",
+         "2 cm frischer Ingwer, fein gerieben",
+         "1 rote Chilischote, in feinen Ringen (nach Schärfe-Wunsch, Kerne entfernen für milder)",
+         "1 TL grob gemahlener schwarzer Pfeffer",
+         "1 TL Speisestärke, in 2 EL kaltem Wasser angerührt"
+        ]
+       },
+       {
+        "group": "Gemüse",
+        "items": [
+         "8 kleine Schalotten (oder 4 größere), geschält und halbiert bzw. geviertelt",
+         "250 g grüner Spargel, untere Enden abgeschnitten, in 3–4 cm lange Stücke geschnitten",
+         "200 g Zuckerschoten, Enden abgezupft",
+         "2 mittelgroße Karotten, schräg in dünne Scheiben geschnitten",
+         "2 Köpfe Pak Choi, Strunk in Streifen, Blätter grob geschnitten",
+         "1 EL neutrales Öl zum Anbraten"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "300 g Jasminreis",
+         "2 Frühlingszwiebeln, in feinen Ringen",
+         "1 kleine Handvoll frischer Koriander",
+         "1 Limette, in Spalten",
+         "1 EL geröstete Sesamsamen (optional)"
+        ]
+       }
+      ],
+      "steps": [
+       "Lachs vorbereiten: Die Filets aus dem Kühlschrank nehmen und mit Küchenpapier rundum gründlich trocken tupfen. Mit den Fingern über das Fleisch streichen und mögliche Gräten mit einer Pinzette ziehen. Die Filets ggf. in gleich große Stücke schneiden, damit sie gleichmäßig garen. Mit Salz und Pfeffer würzen und 10 Minuten bei Zimmertemperatur liegen lassen. So gart der Fisch gleichmäßiger und bleibt saftiger.",
+       "Reis aufsetzen: Den Jasminreis in einem Sieb kalt waschen, bis das Wasser fast klar ist. Nach Packungsanleitung garen, meist mit der 1,5-fachen Menge Wasser bei geschlossenem Deckel etwa 12 Minuten. Danach zugedeckt noch 5 Minuten quellen lassen.",
+       "Gemüse schneiden: Alles vor dem Kochen bereitlegen, denn die Garzeiten sind kurz. Karotten in dünne Scheiben schneiden, Spargel in Stücke, Zuckerschoten nur putzen, Pak Choi in Strunk und Blätter trennen. Die Schalotten nicht zu fein schneiden, damit sie beim Braten nicht verbrennen.",
+       "Tamarinde ansetzen: Die Tamarindenpaste mit 100 ml warmem Wasser glatt rühren, bis sich keine Klümpchen mehr zeigen. Wenn noch Fasern oder Kerne enthalten sind, die Flüssigkeit durch ein Sieb streichen. Die Sauce wird so geschmeidig.",
+       "Gemüse in zwei Etappen garen: Das Öl in einer großen, tiefen Pfanne oder einem Schmortopf bei mittlerer bis hoher Hitze erhitzen. Zuerst Schalotten und Karotten 4–5 Minuten braten, bis die Schalotten an den Rändern goldbraun sind. Dann Spargel und Pak-Choi-Strunk dazugeben und 2 Minuten mitbraten. Zuletzt Zuckerschoten und Pak-Choi-Blätter 1 Minute untermischen. Das Gemüse soll noch deutlich Biss haben, denn es gart später in der Sauce nach. Alles in eine Schüssel geben und beiseitestellen. Die Pfanne kurz auswischen.",
+       "Karamell kochen: Zucker und 3 EL Wasser in die Pfanne geben und bei mittlerer Hitze ohne Rühren erhitzen. Nur gelegentlich schwenken. Nach 4–5 Minuten färbt sich der Zucker bernsteinfarben bis hellbraun. Sobald er duftet und nicht mehr hell ist, sofort vom Herd ziehen, denn zu dunkler Karamell schmeckt bitter.",
+       "Sauce ansetzen: Den Karamell vorsichtig mit 150 ml Wasser ablöschen. Er spritzt und wird kurz hart, löst sich aber beim Köcheln wieder auf. Tamarindenwasser, Fischsauce, Sojasauce, Knoblauch, Ingwer, Chili und Pfeffer zugeben. Bei mittlerer Hitze 5 Minuten köcheln lassen, bis die Sauce leicht sämig wird. Abschmecken: Sie soll süß, salzig und fruchtig-sauer sein. Wenn sie zu sauer ist, 1 TL Zucker ergänzen, bei zu wenig Würze einen Schuss Fischsauce.",
+       "Lachs karamellisieren: Die Hitze auf mittlere Stufe reduzieren. Die Lachsfilets mit der schönen Seite (bei Haut: mit der Hautseite) nach unten in die Sauce legen. Die Sauce sollte die Filets etwa zu einem Drittel bedecken. Nicht sofort bewegen. Nach 3 Minuten vorsichtig wenden und weitere 3–4 Minuten garen. Dabei immer wieder Sauce mit einem Löffel über den Fisch geben, so entsteht eine glänzende, leicht karamellisierte Glasur.",
+       "Garpunkt prüfen: Der Lachs ist perfekt, wenn er außen gleichmäßig hell-rosa und innen noch leicht glasig ist (Kerntemperatur etwa 50–54 °C). Er lässt sich dann am Rand gerade so mit der Gabel zerteilen. Bei dicken Stücken (über 3 cm) 1–2 Minuten zugedeckt ziehen lassen. Lieber etwas früher vom Herd nehmen, denn der Fisch gart in der heißen Sauce nach.",
+       "Sauce binden und Gemüse zurückgeben: Die Lachsfilets kurz auf einen Teller heben. Die angerührte Stärke in die Sauce rühren und 30 Sekunden aufkochen, bis sie glänzt und leicht an einem Löffel haftet. Das Gemüse samt ausgetretenem Saft in die Pfanne geben und 1–2 Minuten in der Sauce erwärmen. Dann die Lachsfilets wieder obenauf setzen und 1 Minute ziehen lassen.",
+       "Anrichten: Den Reis in Schalen verteilen. Lachs und Gemüse mit reichlich Sauce darauf anrichten oder alles im vorgewärmten Tontopf bzw. Schmortopf direkt am Tisch servieren. Mit Frühlingszwiebeln, Koriander und Sesam bestreuen und Limettenspalten dazu reichen. Ein Spritzer Limette bringt Frische in die süße Sauce."
+      ],
+      "tips": [
+       "Lachs-Qualität: Frischen Lachs am Geruch erkennen, er soll nach Meer riechen, nicht nach Fisch. Tiefgekühlten Lachs über Nacht im Kühlschrank auftauen und vor dem Braten sehr gut trocken tupfen.",
+       "Haut oder nicht: Mit Haut bleiben die Filets beim Wenden stabiler und trocknen weniger aus. Wer keine Haut mag, kann sie nach dem Garen leicht abziehen.",
+       "Gleichmäßige Garzeit: Filets aus dem dicken Mittelstück verwenden. Dünne Schwanzstücke überlappen oder falten sie, damit sie nicht trocken werden.",
+       "Gemüse auswählen: Spargel, Zuckerschoten, Karotten und Pak Choi passen gut. Alternativ funktionieren Brokkoli (kurz vorgegart), Paprika, Champignons, Babymais oder grüne Bohnen. Hartes Gemüse zuerst in die Pfanne, zartes zuletzt.",
+       "Knackiges Gemüse: Nicht zu lange garen und nicht zu eng in die Pfanne legen, sonst dünstet es statt zu braten. Im Zweifel in zwei Portionen braten.",
+       "Tamarinde dosieren: Marken unterscheiden sich stark in der Säure. Erst mit 1,5 EL starten und nach dem Abschmecken nachlegen.",
+       "Vorbereiten: Sauce und Gemüse lassen sich gut vorbereiten. Den Lachs erst kurz vor dem Servieren in der erhitzten Sauce garen.",
+       "Ohne Fischsauce: Durch helle Sojasauce ersetzen und mit einem Spritzer Limettensaft abrunden. Der Geschmack ist dann weniger tief, aber ebenfalls gelungen."
+      ]
+     }
+    },
+    {
+     "slug": "black-pepper-lachs-mit-wokgemuese",
+     "title": "Black-Pepper-Lachs mit Wokgemüse",
+     "image": "/img/muenchen/lachs-und-gemuese/d4.jpg",
+     "restaurants": [
+      {
+       "name": "Koi",
+       "address": "Wittelsbacherplatz 1 80333 München",
+       "lat": 48.1431716,
+       "lon": 11.5754942,
+       "placeId": "ChIJnUSq6_J1nkcRRXo0Cz9qHEY",
+       "website": "https://www.koi-restaurant.de/",
+       "menuUrl": "https://www.koi-restaurant.de/wp-content/uploads/koi-restaurant-dinner-de.pdf",
+       "menuName": "Black Pepper Lachs / Wokgemüse / ROCK SHRIMP TEMPURA",
+       "role": "hauptgericht",
+       "price": 26,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=97650&lang=de-DE"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Knusprig gebratener Lachs mit aromatischer Pfefferkruste, dazu knackiges Wokgemüse und luftig-krosse Shrimp-Tempura: Diese eigene Interpretation erinnert an asiatisch inspirierte Gerichte auf Münchner Speisekarten und gelingt auch zu Hause gut. Der Lachs wird auf der Hautseite gebraten und erst zum Schluss mit der Pfeffermischung glasiert, damit der Pfeffer nicht verbrennt. Das Gemüse kommt in der richtigen Reihenfolge in den Wok und bleibt bissfest.",
+      "prep_minutes": 35,
+      "cook_minutes": 30,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Black-Pepper-Lachs",
+        "items": [
+         "4 Lachsfilets mit Haut (je ca. 150–180 g, möglichst gleich dick)",
+         "1 TL Salz",
+         "1 EL neutrales Öl (z. B. Raps- oder Erdnussöl)",
+         "1 EL Butter",
+         "2 EL schwarze Pfefferkörner, im Mörser grob zerstoßen",
+         "1 EL Sojasauce",
+         "1 EL Honig oder Ahornsirup",
+         "1 Knoblauchzehe, fein gerieben",
+         "1 TL Limettensaft"
+        ]
+       },
+       {
+        "group": "Wokgemüse",
+        "items": [
+         "2 Pak Choi (ca. 300 g), Strunk und Blätter getrennt",
+         "200 g Brokkoli, in kleine Röschen geteilt",
+         "2 Karotten, schräg in dünne Scheiben geschnitten",
+         "1 rote Paprika, in breite Streifen geschnitten",
+         "150 g Zuckerschoten",
+         "1 Bund Frühlingszwiebeln, in 3 cm lange Stücke geschnitten (Weiß und Grün getrennt)",
+         "2 Knoblauchzehen, in feine Scheiben geschnitten",
+         "3 cm Ingwer, fein gehackt oder gerieben",
+         "2 EL neutrales Öl zum Braten",
+         "1 TL geröstetes Sesamöl",
+         "1 EL Sesam zum Bestreuen"
+        ]
+       },
+       {
+        "group": "Sauce für das Gemüse",
+        "items": [
+         "3 EL Sojasauce",
+         "1 EL Austernsauce (optional, vegetarisch ersetzbar durch 1 weitere EL Sojasauce)",
+         "1 EL Reisessig",
+         "1 TL Zucker",
+         "1 TL Speisestärke",
+         "100 ml Wasser"
+        ]
+       },
+       {
+        "group": "Rock-Shrimp-Tempura",
+        "items": [
+         "400 g kleine, geschälte Garnelen (Rock Shrimps oder ersatzweise kleine Garnelen, aufgetaut und gut trocken getupft)",
+         "100 g Weizenmehl plus 2 EL zum Wenden",
+         "50 g Speisestärke",
+         "1 TL Backpulver",
+         "1/2 TL Salz",
+         "200 ml sehr kaltes Sprudelwasser",
+         "ca. 1 l Frittieröl (z. B. Raps- oder Erdnussöl)"
+        ]
+       },
+       {
+        "group": "Scharfe Limetten-Mayo und Beilage",
+        "items": [
+         "4 EL Mayonnaise",
+         "1–2 TL Sriracha (nach Schärfe)",
+         "1 TL Limettensaft",
+         "300 g Jasminreis",
+         "1 Limette in Spalten zum Servieren"
+        ]
+       }
+      ],
+      "steps": [
+       "Reis vorbereiten: Den Jasminreis in einem Sieb kalt abspülen, bis das Wasser fast klar ist. Mit der 1,5-fachen Menge Wasser (ca. 450 ml) und einer Prise Salz aufkochen, zugedeckt bei kleinster Hitze 10–12 Minuten garen und dann zugedeckt 10 Minuten quellen lassen. So ist er fertig, wenn der Rest noch in der Pfanne und im Wok ist.",
+       "Mise en place für das Wokgemüse: Das Gemüse vollständig schneiden, bevor das Kochen beginnt, denn im Wok geht es sehr schnell. Gemüse nach Garzeit in Gruppen auf Teller legen: Gruppe 1 (hart): Karotten und Brokkoli. Gruppe 2 (mittel): Paprika, Pak-Choi-Strünke und das Weiße der Frühlingszwiebeln. Gruppe 3 (zart): Zuckerschoten, Pak-Choi-Blätter und das Grüne der Frühlingszwiebeln. Knoblauch und Ingwer kommen separat auf einen kleinen Teller.",
+       "Gemüsesauce anrühren: Sojasauce, Austernsauce, Reisessig, Zucker, Speisestärke und Wasser in einer kleinen Schüssel glatt verrühren. Die Stärke setzt sich schnell ab, deshalb kurz vor dem Einsatz noch einmal umrühren.",
+       "Pfeffer-Glasur für den Lachs: Die Pfefferkörner im Mörser grob zerstoßen (nicht pulverisieren, die Stücke sollen spürbar bleiben). Mit Sojasauce, Honig, Knoblauch und Limettensaft zu einer dicken Paste verrühren. Beiseitestellen.",
+       "Lachs vorbereiten: Die Filets 15 Minuten vor dem Braten aus dem Kühlschrank nehmen. Mit Küchenpapier auf allen Seiten sehr gut trocken tupfen, besonders die Haut, denn nur trockene Haut wird knusprig. Die Hautseite und die Unterseite leicht salzen. Den Pfeffer noch nicht auf den Fisch geben.",
+       "Tempura-Öl erhitzen: Das Frittieröl in einem hohen Topf auf 170–180 °C erhitzen. Die Temperatur mit einem Thermometer prüfen oder mit einem Holzstäbchen: Steigen daran gleichmäßig kleine Bläschen auf, passt es. Den Topf höchstens zu einem Drittel füllen.",
+       "Lachs braten, Hautseite: Das Öl in einer großen, beschichteten oder gut eingebrannten Pfanne bei mittelhoher Hitze erhitzen. Die Filets mit der Hautseite nach unten einlegen und 10 Sekunden mit einem Pfannenwender leicht andrücken, damit sich die Haut nicht wölbt. 4–5 Minuten braten, bis die Haut goldbraun und knusprig ist und der Fisch an der Seite etwa zu zwei Dritteln von unten hell durchgegart aussieht.",
+       "Lachs wenden und glasieren: Die Filets wenden und 1–2 Minuten auf der Fleischseite braten. Die Hitze ausschalten oder auf die kleinste Stufe stellen, die Butter in die Pfanne geben und die Pfeffer-Paste vorsichtig nur auf das Fleisch (nicht auf die Haut) streichen. 2 Minuten in der Restwärme ziehen lassen. Der Lachs ist innen saftig und leicht glasig bei 52–55 °C Kerntemperatur, durchgegart bei etwa 58 °C. Auf einem Teller abgedeckt locker ruhen lassen.",
+       "Tempura-Teig zubereiten: Mehl, Speisestärke, Backpulver und Salz in einer Schüssel mischen. Erst unmittelbar vor dem Frittieren das eiskalte Sprudelwasser zugeben und mit Stäbchen oder Gabel nur kurz und grob verrühren. Kleine Mehlklümpchen sind erwünscht, zu viel Rühren macht den Teig zäh.",
+       "Shrimps frittieren: Die trockenen Garnelen in den 2 EL Mehl wenden und überschüssiges Mehl abschütteln. Portionsweise (ca. 1/3 der Menge) durch den Teig ziehen und einzeln ins heiße Öl geben. 2–3 Minuten frittieren, bis der Teig hellgolden und knusprig ist. Auf einem Gitter oder Küchenpapier abtropfen lassen und leicht salzen. Zwischen den Portionen das Öl wieder auf 170–180 °C bringen.",
+       "Wok erhitzen: Den Wok oder eine sehr große, schwere Pfanne stark erhitzen, bis er leicht raucht. Die 2 EL Öl zugeben und kurz schwenken. Die hohe Hitze ist der wichtigste Faktor für knackiges, leicht röstig schmeckendes Gemüse.",
+       "Gemüse in Etappen garen: Zuerst Gruppe 1 (Karotten und Brokkoli) 2 Minuten unter ständigem Rühren braten. Dann Gruppe 2 (Paprika, Pak-Choi-Strünke, Weißes der Frühlingszwiebeln) dazugeben und weitere 2 Minuten braten. Zum Schluss Gruppe 3 (Zuckerschoten, Pak-Choi-Blätter, Grünes der Frühlingszwiebeln) zugeben und 1 Minute mitbraten. Nicht zu viel auf einmal in den Wok geben, sonst kühlt er ab und das Gemüse dünstet statt zu braten. Bei kleinen Woks lieber in zwei Portionen arbeiten.",
+       "Aromaten und Sauce: Das Gemüse an den Rand schieben, in die Mitte Knoblauch und Ingwer geben und 20–30 Sekunden anrösten, bis es duftet (nicht braun werden lassen). Die Sauce noch einmal verrühren, über das Gemüse gießen und 30–60 Sekunden unter Rühren köcheln lassen, bis sie glänzend bindet. Vom Herd nehmen, Sesamöl unterheben und mit Salz oder einem Spritzer Sojasauce abschmecken. Das Gemüse soll bissfest und farbig bleiben.",
+       "Mayo anrühren: Mayonnaise, Sriracha und Limettensaft glatt verrühren und nach Geschmack nachschärfen.",
+       "Anrichten: Reis in Schalen oder auf Tellern platzieren, das Wokgemüse danebengeben und den Lachs mit der knusprigen Haut nach oben darauflegen. Die Tempura-Shrimps direkt vor dem Servieren daneben oder darüber verteilen, damit sie knusprig bleiben. Mit Sesam bestreuen, die scharfe Mayo dazu reichen und mit Limettenspalten servieren."
+      ],
+      "tips": [
+       "Lachsqualität und Dicke: Filets aus dem Mittelstück sind gleichmäßig dick und garen besser. Dünne Schwanzstücke nur 3 Minuten auf der Hautseite braten oder früher aus der Pfanne nehmen.",
+       "Pfeffer nicht zu früh auf den Fisch geben: Grob zerstoßener Pfeffer wird bei langer, starker Hitze bitter. Die späte Glasur gibt Aroma und Biss, ohne zu verbrennen. Wer eine stärkere Kruste möchte, kann die Paste zusätzlich 2 Minuten unter dem Backofengrill antrocknen lassen.",
+       "Knusprige Lachshaut: Haut sehr trocken tupfen, Pfanne gut vorheizen und den Fisch nicht zu früh bewegen. Löst sich die Haut nicht, braucht sie noch etwas Zeit.",
+       "Gemüse variieren: Statt Pak Choi passen Chinakohl, Mangold oder Spinat (erst am Ende zugeben). Statt Zuckerschoten gehen Zuckerschotenersatz wie grüne Bohnen (vorher 2 Minuten blanchieren), Babymais oder Champignons.",
+       "Tiefkühlgemüse: Wokgemüsemischungen gehen im Notfall, sollten aber unaufgetaut in den sehr heißen Wok und in kleineren Mengen gebraten werden, damit das Wasser verdampft.",
+       "Rock Shrimps sind in Deutschland nicht überall erhältlich. Kleine, geschälte Garnelen (ca. 31/40) funktionieren sehr gut. Größere Garnelen entsprechend 1 Minute länger frittieren.",
+       "Tempura wird besonders knusprig mit sehr kaltem Wasser und kaltem Teig. Bei warmem Wetter die Schüssel in eine zweite mit Eiswürfeln stellen.",
+       "Zeitplan: Reis zuerst aufsetzen, dann Lachs braten, in der Ruhezeit des Lachses die Shrimps frittieren, zuletzt das Gemüse im Wok garen. Gemüse und Lachs sollten möglichst gleichzeitig auf den Tisch kommen."
+      ]
+     }
+    },
+    {
+     "slug": "lachs-in-gruener-pfeffersosse-mit-gemuese",
+     "title": "Lachs in grüner Pfeffersoße mit Gemüse",
+     "image": "/img/muenchen/lachs-und-gemuese/d5.jpg",
+     "restaurants": [
+      {
+       "name": "Il Galeone",
+       "address": "Nymphenburger Straße 128 80636 München",
+       "lat": 48.1516249,
+       "lon": 11.5389376,
+       "placeId": "ChIJFYyMuhF2nkcRK4fTtJ06IQ4",
+       "website": "https://www.il-galeone.de/",
+       "menuUrl": "https://www.il-galeone.de/menu",
+       "menuName": "Salmone al Pepe – Lachs in grüner Pfeffersoße, dazu Gemüse oder Reis",
+       "role": "hauptgericht",
+       "price": 18.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Saftig gebratener Lachs, eine cremige Soße mit grünem Pfeffer und dazu knackiges Gemüse: ein Gericht, wie man es ähnlich auf vielen Münchner Speisekarten findet. Dieses Rezept ist meine eigene, alltagstaugliche Variante für zu Hause. Der Schwerpunkt liegt auf dem richtigen Zusammenspiel von Lachs und Gemüse, damit beides auf den Punkt gegart auf den Teller kommt.",
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Lachs",
+        "items": [
+         "4 Lachsfilets à ca. 150–180 g (mit oder ohne Haut, frisch oder aufgetaut)",
+         "1 EL Zitronensaft",
+         "1 EL Butterschmalz oder Rapsöl zum Braten",
+         "Salz",
+         "frisch gemahlener schwarzer Pfeffer"
+        ]
+       },
+       {
+        "group": "Pfannengemüse",
+        "items": [
+         "400 g Brokkoli (ca. 1 mittelgroßer Kopf)",
+         "3 mittelgroße Karotten (ca. 300 g)",
+         "1 mittelgroße Zucchini (ca. 250 g)",
+         "200 g Kirschtomaten",
+         "2 EL Olivenöl",
+         "1 Knoblauchzehe, fein gehackt",
+         "50 ml Wasser zum Dämpfen",
+         "1 TL fein abgeriebene Bio-Zitronenschale",
+         "Salz und Pfeffer"
+        ]
+       },
+       {
+        "group": "Grüne Pfeffersoße",
+        "items": [
+         "1 Schalotte, fein gewürfelt",
+         "1 EL Butter",
+         "2–3 TL grüne Pfefferkörner in Lake, abgetropft",
+         "100 ml trockener Weißwein (alternativ Gemüsebrühe)",
+         "100 ml Gemüsebrühe oder Fischfond",
+         "200 ml Sahne",
+         "1 TL Dijon-Senf",
+         "1–2 TL Zitronensaft",
+         "Salz",
+         "optional: 1 TL Speisestärke, in 1 EL kaltem Wasser angerührt"
+        ]
+       },
+       {
+        "group": "Beilage (optional)",
+        "items": [
+         "300 g Basmatireis oder Langkornreis (roh)",
+         "alternativ: 800 g Kartoffeln als Salzkartoffeln oder Ofenkartoffeln"
+        ]
+       }
+      ],
+      "steps": [
+       "Lachs vorbereiten: Die Filets ca. 20 Minuten vor dem Braten aus dem Kühlschrank nehmen, damit sie nicht eiskalt in die Pfanne kommen. Mit Küchenpapier gründlich trockentupfen, denn trockener Fisch bräunt besser und spritzt weniger. Mit den Fingerspitzen über das Filet fahren und eventuell vorhandene Gräten mit einer Pinzette ziehen. Mit Zitronensaft beträufeln, aber noch nicht salzen, sonst zieht der Fisch Wasser.",
+       "Beilage starten: Reis nach Packungsanweisung aufsetzen oder Kartoffeln schälen und in Salzwasser garen. So ist die Beilage fertig, wenn Lachs und Gemüse auf den Punkt gegart sind.",
+       "Gemüse schneiden: Die Gemüsesorten werden verschieden schnell gar. Deshalb schneidest du sie passend zur Garzeit. Brokkoli in kleine Röschen teilen, den Strunk schälen und in 1 cm dicke Stücke schneiden, denn er schmeckt mild und süßlich. Karotten schälen und schräg in 0,5 cm dünne Scheiben schneiden. Zucchini längs halbieren und in 1 cm dicke Halbmonde schneiden. Kirschtomaten halbieren. Den Knoblauch fein hacken.",
+       "Gemüse garen, Teil 1: Eine große, tiefe Pfanne oder einen Sauteuse mit Deckel bei mittlerer bis hoher Hitze erhitzen. 2 EL Olivenöl hineingeben und die Karotten 3–4 Minuten unter gelegentlichem Rühren anbraten, bis sie leicht Farbe nehmen. Brokkoli dazugeben, leicht salzen und 2 Minuten mitbraten.",
+       "Gemüse garen, Teil 2: 50 ml Wasser angießen, sofort den Deckel auflegen und das Gemüse 3–4 Minuten dämpfen. Der Brokkoli soll leuchtend grün und noch bissfest sein. Deckel abnehmen, Zucchini und Knoblauch zugeben und 3 Minuten bei starker Hitze braten, bis das Wasser verdampft ist. Zuletzt die Tomaten nur 1–2 Minuten mitschwenken, damit sie warm werden, aber nicht zerfallen. Mit Salz, Pfeffer und Zitronenschale abschmecken und mit Deckel beiseitestellen. Das Gemüse gart durch die Restwärme noch leicht nach.",
+       "Soßenbasis ansetzen: In einem kleinen Topf die Butter bei mittlerer Hitze zerlassen. Die Schalotte darin 2 Minuten glasig dünsten, ohne Farbe zu nehmen. Die grünen Pfefferkörner abtropfen lassen. Die Hälfte davon mit der Rückseite eines Löffels zerdrücken, die andere Hälfte ganz lassen. So verteilt sich das Aroma in der Soße, und du hast trotzdem ganze Körner zum Draufbeißen. Pfeffer zu den Schalotten geben und kurz mitrösten.",
+       "Soße fertigstellen: Mit dem Weißwein ablöschen und offen auf etwa die Hälfte einkochen lassen (ca. 3 Minuten). Brühe und Sahne angießen, den Senf einrühren und die Soße 6–8 Minuten sanft köcheln lassen, bis sie leicht cremig ist. Wenn sie dir zu dünn ist, die angerührte Stärke einrühren und 1 Minute aufkochen. Mit Salz und Zitronensaft abschmecken. Die Soße bei niedrigster Hitze warm halten.",
+       "Lachs braten: Die Filets jetzt von beiden Seiten salzen und pfeffern. Butterschmalz in einer beschichteten oder gut eingebrannten Pfanne bei mittlerer bis hoher Hitze erhitzen. Die Filets mit der schönsten Seite (bei Hautfilets mit der Hautseite) nach unten hineinlegen und 1–2 Sekunden leicht andrücken, damit sie flach aufliegen. 3–4 Minuten braten, ohne zu bewegen. An der Seite siehst du, wie der Fisch von unten nach oben heller wird.",
+       "Lachs wenden und ziehen lassen: Wenn der Fisch zu etwa zwei Dritteln hell durchgegart ist, vorsichtig wenden und die Hitze auf niedrig stellen. Weitere 2–3 Minuten garen. Für innen zart glasigen Lachs liegt die Kerntemperatur bei ca. 52–55 °C, für vollständig durchgegarten Lachs bei ca. 58–60 °C. Die Pfanne vom Herd nehmen und den Lachs 2 Minuten ruhen lassen.",
+       "Anrichten: Gemüse auf vorgewärmte Teller geben, den Lachs daraufsetzen oder danebenlegen und die Pfeffersoße großzügig um oder über den Fisch löffeln. Reis oder Kartoffeln separat dazu servieren. Nach Wunsch mit etwas Zitronenschale oder frischen Kräutern wie Dill oder Petersilie bestreuen."
+      ],
+      "tips": [
+       "Gemüse nach Garzeit staffeln: Karotten brauchen am längsten, dann Brokkoli, dann Zucchini, Tomaten ganz zum Schluss. So bleibt alles bissfest und behält seine Farbe.",
+       "Lachs und Gemüse zeitlich abstimmen: Fang mit dem Gemüse an und halte es abgedeckt warm. Der Lachs braucht nur etwa 6–7 Minuten und kommt als Letztes in die Pfanne, weil er sofort serviert werden sollte.",
+       "Saisonale Alternativen fürs Gemüse: Im Frühling passen grüner Spargel und Erbsen, im Sommer Bohnen und Paprika, im Herbst und Winter Rosenkohl, Fenchel oder Pastinaken. Harte Sorten kurz vorkochen oder länger anbraten.",
+       "Ofengemüse statt Pfanne: Gemüse in mundgerechte Stücke schneiden, mit Olivenöl, Salz und Pfeffer mischen und bei 200 °C Ober-/Unterhitze 20–25 Minuten auf einem Blech rösten. Die Lachsfilets können in den letzten 10–12 Minuten mit aufs Blech, das spart Geschirr.",
+       "Lachs nicht übergaren: Lachs wird schnell trocken. Tritt an der Oberfläche viel weißes Eiweiß aus, war die Hitze zu hoch oder die Garzeit zu lang. Ein Fleischthermometer hilft bei der Kontrolle.",
+       "Die Schärfe der Soße steuern: Grüner Pfeffer in Lake ist milder als getrockneter schwarzer Pfeffer, aber spürbar würzig. Beginne mit 2 TL und gib bei Bedarf einen Teelöffel dazu. Die Lake selbst kannst du ein paar Tropfen in die Soße geben, wenn sie mehr Würze braucht.",
+       "Leichtere Variante: Die Sahne zur Hälfte durch Milch oder Kochcreme mit weniger Fett ersetzen und etwas mehr Stärke verwenden. Für alkoholfreie Soße den Wein durch Brühe plus 1 TL Zitronensaft ersetzen.",
+       "Aufwärmen: Lachs lieber separat bei niedriger Temperatur (ca. 120 °C im Ofen, 10–15 Minuten) erwärmen. Gemüse und Soße gehen problemlos in der Pfanne, bei der Soße bei Bedarf einen Schuss Brühe oder Sahne zugeben."
+      ]
+     }
+    },
+    {
+     "slug": "gegrillter-lachs-mit-orientalischen-gewuerzen-und-reis",
+     "title": "Gegrillter Lachs mit orientalischen Gewürzen und Reis",
+     "image": "/img/muenchen/lachs-und-gemuese/d6.jpg",
+     "restaurants": [
+      {
+       "name": "Hafez",
+       "address": "Schönfeldstraße 15a 80539 München",
+       "lat": 48.1456659,
+       "lon": 11.5827779,
+       "placeId": "ChIJI3fDjcR1nkcRdhatYEdeg7w",
+       "website": "https://www.hafez-restaurant.de/",
+       "menuUrl": "https://www.hafez-restaurant.de/wochenkarte/",
+       "menuName": "M7 LACHS MIT ZITRONE: Gegrillter Lachs mit orientalischen Gewürzen, serviert mit Gemüse und Reis",
+       "role": "hauptgericht",
+       "price": 19.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Saftiger Lachs mit einer warmen Gewürzmarinade aus Kreuzkümmel, Koriander, Paprika und Zimt, dazu geröstetes Gemüse und duftender Reis. Das Gericht ist von Lachsgerichten inspiriert, wie sie auf vielen Münchner Speisekarten stehen, und hier eine eigene, alltagstaugliche Version für zu Hause. Der Schwerpunkt liegt auf dem Gemüse: Mit der richtigen Schnittgröße und Reihenfolge wird es aromatisch, bissfest und leicht karamellisiert.",
+      "prep_minutes": 25,
+      "cook_minutes": 35,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Lachs mit orientalischer Gewürzmarinade",
+        "items": [
+         "4 Lachsfilets mit Haut (je 150–180 g), möglichst mittig geschnitten",
+         "3 EL Olivenöl",
+         "1 Bio-Zitrone (Schale und Saft)",
+         "2 Knoblauchzehen, fein gerieben",
+         "1 TL Kreuzkümmel, gemahlen",
+         "1 TL Koriander, gemahlen",
+         "1 TL Paprikapulver, edelsüß",
+         "½ TL Kurkuma",
+         "¼ TL Zimt",
+         "1 Prise Chiliflocken (nach Geschmack)",
+         "1 TL flüssiger Honig",
+         "¾ TL Salz",
+         "frisch gemahlener Pfeffer"
+        ]
+       },
+       {
+        "group": "Ofengemüse (Hauptbeilage)",
+        "items": [
+         "3 mittelgroße Karotten (ca. 300 g)",
+         "2 Paprika, rot und gelb (ca. 400 g)",
+         "2 kleine Zucchini (ca. 400 g)",
+         "2 rote Zwiebeln",
+         "250 g Cherrytomaten",
+         "1 Knoblauchzehe",
+         "3 EL Olivenöl",
+         "1 TL Kreuzkümmel, gemahlen",
+         "1 TL Paprikapulver, edelsüß",
+         "1 TL Salz",
+         "Pfeffer aus der Mühle",
+         "1 Handvoll Petersilie und Minze, gehackt",
+         "1 EL Zitronensaft zum Abschmecken"
+        ]
+       },
+       {
+        "group": "Gewürzreis",
+        "items": [
+         "300 g Basmatireis",
+         "450 ml Wasser",
+         "1 EL Butter oder Öl",
+         "1 kleine Zimtstange",
+         "3 Kardamomkapseln, leicht angedrückt",
+         "½ TL Salz"
+        ]
+       },
+       {
+        "group": "Joghurt-Zitronen-Dip (optional, aber empfehlenswert)",
+        "items": [
+         "200 g Naturjoghurt",
+         "1 EL Zitronensaft",
+         "½ Knoblauchzehe, fein gerieben",
+         "1 EL gehackte Minze",
+         "1 Prise Salz"
+        ]
+       }
+      ],
+      "steps": [
+       "Lachs vorbereiten: Die Filets trocken tupfen und mit einer Pinzette nach Gräten abtasten. Olivenöl, Zitronenschale, 1 EL Zitronensaft, Knoblauch, alle Gewürze, Honig, Salz und Pfeffer zu einer Paste verrühren. Den Lachs rundum dünn damit einreiben, die Hautseite nur leicht. Abgedeckt 20 Minuten bei Zimmertemperatur ziehen lassen, nicht länger, sonst wird die Oberfläche durch die Säure fest.",
+       "Ofen vorheizen: Den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vorheizen und ein großes Backblech oder zwei kleinere mit in den Ofen schieben. Ein heißes Blech sorgt dafür, dass das Gemüse sofort anbrät und nicht austrocknet oder wässrig wird.",
+       "Karotten schneiden: Die Karotten schälen und schräg in etwa 5 mm dicke Scheiben schneiden. Sie brauchen am längsten und werden deshalb am dünnsten geschnitten, damit sie mit dem übrigen Gemüse gleichzeitig gar werden.",
+       "Paprika und Zwiebeln schneiden: Die Paprika entkernen und in etwa 3 cm große Stücke schneiden. Die Zwiebeln schälen und in Spalten schneiden, dabei den Wurzelansatz dranlassen, damit die Spalten beim Rösten zusammenhalten.",
+       "Zucchini und Tomaten vorbereiten: Die Zucchini längs halbieren und in etwa 1,5 cm dicke Halbmonde schneiden. Dünnere Scheiben würden weich und wässrig. Die Cherrytomaten ganz lassen und erst später dazugeben, damit sie nicht zerfallen.",
+       "Gemüse würzen: Karotten in einer großen Schüssel mit 1 EL Öl, ½ TL Salz und einem Drittel der Gewürze mischen. Paprika, Zwiebeln und Zucchini separat mit dem restlichen Öl, Salz, Pfeffer, Kreuzkümmel, Paprikapulver und fein gehacktem Knoblauch vermengen. Den Knoblauch erst bei der zweiten Portion verwenden, da er bei langer Hitze leicht bitter wird.",
+       "Erste Röststufe: Das heiße Blech vorsichtig herausnehmen und die Karotten gleichmäßig in einer Schicht verteilen. Die Scheiben sollen möglichst nicht übereinanderliegen. Im Ofen 10 Minuten rösten.",
+       "Zweite Röststufe: Paprika, Zwiebeln und Zucchini zu den Karotten geben und alles locker verteilen. Lieber zwei Bleche verwenden als ein überladenes, denn sonst dämpft das Gemüse statt zu rösten. 15 Minuten rösten und nach der Hälfte einmal wenden.",
+       "Reis kochen: Während das Gemüse röstet, den Reis in einem Sieb unter kaltem Wasser spülen, bis das Wasser klarer abläuft. Butter im Topf erhitzen, Zimtstange und Kardamom 30 Sekunden anrösten, dann den Reis kurz mitschwenken. Wasser und Salz zugeben, aufkochen, Deckel auflegen und bei kleinster Hitze 12 Minuten garen. Vom Herd nehmen und weitere 10 Minuten zugedeckt quellen lassen. Danach mit einer Gabel auflockern.",
+       "Tomaten zugeben: Wenn das Gemüse etwa 25 Minuten im Ofen war, die Cherrytomaten auf das Blech geben und weitere 5 Minuten mitrösten, bis sie leicht aufplatzen. Das Gemüse ist fertig, wenn die Ränder von Paprika und Zwiebeln gebräunt sind und sich die Karotten mit einer Gabel leicht anstechen lassen, aber noch Biss haben.",
+       "Lachs grillen: Eine Grillpfanne oder schwere Pfanne stark erhitzen und dünn mit Öl auspinseln. Die Filets mit der Hautseite nach unten einlegen und 4–5 Minuten braten, ohne sie zu bewegen. Die Haut wird so knusprig und löst sich dann leicht. Vorsichtig wenden und 3–4 Minuten auf der Fleischseite grillen. Für glasigen Kern sollte die Kerntemperatur etwa 50–52 °C betragen, für durchgegart etwa 56–58 °C.",
+       "Dip anrühren: Joghurt mit Zitronensaft, Knoblauch, Minze und Salz verrühren und kalt stellen.",
+       "Gemüse abschmecken: Das fertige Gemüse mit 1 EL Zitronensaft, den gehackten Kräutern und, falls nötig, einer Prise Salz abschmecken. Die Frische der Kräuter und der Säure hebt die Röstaromen deutlich hervor.",
+       "Anrichten: Reis auf Tellern anhäufen, das Ofengemüse daneben verteilen und den Lachs mit der Hautseite nach oben darauflegen. Mit Joghurtdip und Zitronenspalten servieren."
+      ],
+      "tips": [
+       "Gemüse gelingt am besten, wenn es eine Schicht bildet: Zwischen den Stücken sollte etwas Platz sein, sonst entsteht Dampf und keine Röstung.",
+       "Gleichmäßig schneiden ist wichtiger als die genaue Größe. Harte Sorten wie Karotten dünner, wasserreiche wie Zucchini dicker schneiden.",
+       "Salz zieht Wasser aus dem Gemüse. Zucchini deshalb erst kurz vor dem Rösten salzen, nicht schon Minuten vorher.",
+       "Statt Karotten, Paprika und Zucchini passen auch Aubergine, Fenchel, Blumenkohl oder Süßkartoffelwürfel. Süßkartoffeln und Blumenkohl gehören wie Karotten in die erste Röststufe.",
+       "Wer einen Ofengrill hat, kann den Lachs auch auf einem mit Backpapier belegten Blech 8–10 Minuten unter dem Grill garen. Das Gemüse dann vorher fertig rösten und kurz warm halten.",
+       "Lachs nicht zu lange garen: Er gart beim Ruhen nach. Nach dem Braten 2 Minuten ruhen lassen, dann bleibt er saftig.",
+       "Keine Einzelgewürze im Haus? Statt Kreuzkümmel, Koriander, Paprika, Kurkuma und Zimt lassen sich 2 TL Ras el Hanout verwenden, gut auf Salz achten.",
+       "Gemüse und Dip lassen sich gut vorbereiten: Gemüse schneiden und im Kühlschrank lagern, den Dip bis zu einem Tag vorher anrühren."
+      ]
+     }
+    },
+    {
+     "slug": "teriyaki-lachs-mit-gemuese",
+     "title": "Teriyaki-Lachs mit Gemüse",
+     "image": "/img/muenchen/lachs-und-gemuese/d7.jpg",
+     "restaurants": [
+      {
+       "name": "Ca Go",
+       "address": "Kazmairstraße 31 80339 München",
+       "lat": 48.1344916,
+       "lon": 11.542571,
+       "placeId": "ChIJg4qqeBLZnUcRFKsDqKHu1Eo",
+       "website": "https://cago-restaurant.de",
+       "menuUrl": "https://cago-restaurant.de/wp-content/uploads/2026/02/mittag-cago-02.2026.pdf",
+       "menuName": "919 Salmon Teri Lachs / Sesam / Gemüse / Shimeji Pilze / Teriyaki-Sauce",
+       "role": "hauptgericht",
+       "price": 22.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=214134&lang=de-DE"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Saftig glasierter Lachs, bissfestes Wokgemüse und aromatische Shimeji-Pilze: So oder ähnlich findet man das Gericht auf Münchner Speisekarten. Dieses Rezept ist meine eigene, alltagstaugliche Version mit selbst gemachter Teriyaki-Sauce und kein Originalrezept eines Restaurants. Besonders ausführlich erkläre ich, wie Lachs und Gemüse gelingen, damit der Fisch innen zart bleibt und das Gemüse nicht matschig wird.",
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Teriyaki-Sauce",
+        "items": [
+         "5 EL Sojasauce",
+         "4 EL Mirin (alternativ 3 EL Reisessig plus 1 EL Zucker mehr)",
+         "3 EL Sake oder Wasser",
+         "2 EL brauner Zucker oder Honig",
+         "1 Knoblauchzehe, fein gerieben",
+         "1 Stück Ingwer (ca. 2 cm), fein gerieben",
+         "1 TL Speisestärke, in 2 EL kaltem Wasser angerührt"
+        ]
+       },
+       {
+        "group": "Lachs",
+        "items": [
+         "4 Lachsfilets à 150–180 g (mit oder ohne Haut, gleich dick geschnitten)",
+         "1 EL neutrales Öl (z. B. Raps- oder Erdnussöl)",
+         "1 Prise Salz",
+         "2 EL weißer Sesam, in der Pfanne geröstet",
+         "1 TL schwarzer Sesam zum Bestreuen (optional)"
+        ]
+       },
+       {
+        "group": "Gemüse",
+        "items": [
+         "1 kleiner Brokkoli (ca. 300 g), in kleine Röschen geteilt",
+         "2 Karotten, schräg in dünne Scheiben geschnitten",
+         "1 rote Paprika, in breite Streifen geschnitten",
+         "150 g Zuckerschoten",
+         "2 Pak Choi, Strunk und Blätter getrennt",
+         "2 Frühlingszwiebeln, in feine Ringe geschnitten",
+         "2 EL neutrales Öl zum Braten",
+         "1 TL geröstetes Sesamöl zum Abschmecken",
+         "1 EL Sojasauce"
+        ]
+       },
+       {
+        "group": "Shimeji-Pilze",
+        "items": [
+         "250 g Shimeji-Pilze (Buchenpilze)",
+         "1 EL Öl oder Butterschmalz",
+         "1 Prise Salz",
+         "1 TL Sojasauce"
+        ]
+       },
+       {
+        "group": "Beilage",
+        "items": [
+         "300 g Jasmin- oder Sushireis",
+         "Salz nach Bedarf"
+        ]
+       }
+      ],
+      "steps": [
+       "Reis vorbereiten: Den Reis in einem Sieb unter kaltem Wasser waschen, bis das Wasser fast klar ist. Nach Packungsanleitung garen (meist ca. 12 Minuten köcheln, dann 10 Minuten zugedeckt quellen lassen). So läuft der Reis nebenher, und Sie können sich ganz auf Lachs und Gemüse konzentrieren.",
+       "Teriyaki-Sauce kochen: Sojasauce, Mirin, Sake oder Wasser, Zucker, Knoblauch und Ingwer in einem kleinen Topf aufkochen und 3–4 Minuten leicht einkochen lassen. Die angerührte Speisestärke einrühren und 1 Minute köcheln, bis die Sauce leicht sirupartig ist und einen Löffelrücken überzieht. Die Hälfte der Sauce zum Glasieren beiseitestellen, die andere Hälfte zum Servieren warm halten.",
+       "Lachs vorbereiten: Die Filets aus dem Kühlschrank nehmen und 15 Minuten temperieren lassen, damit sie gleichmäßig garen. Mit Küchenpapier rundum gründlich trockentupfen, denn nur trockener Fisch bräunt schön und klebt nicht an. Mit den Fingern über das Filet streichen und eventuell verbliebene Gräten mit einer Pinzette ziehen. Erst kurz vor dem Braten ganz leicht salzen, da die Sauce ohnehin salzig ist.",
+       "Gemüse schneiden und ordnen: Gleichmäßige Stücke sind der Schlüssel zu gleichmäßiger Garzeit. Brokkoliröschen nicht größer als ein Daumenglied schneiden, Karotten schräg in dünne Scheiben, Paprika in breite Streifen. Beim Pak Choi die weißen Strunkteile in Streifen schneiden und die grünen Blätter grob getrennt halten. Legen Sie alles in Schälchen in der Reihenfolge bereit, in der es in die Pfanne kommt: Karotten, Brokkoli, Paprika, Pak-Choi-Strunk, Zuckerschoten, zuletzt Pak-Choi-Blätter.",
+       "Shimeji vorbereiten: Die Pilze nicht waschen, da sie sonst Wasser ziehen und beim Braten nicht bräunen. Nur den harten Wurzelansatz abschneiden und die Pilze mit den Händen in kleine Büschel teilen. Bei Bedarf Erde mit einem Pinsel oder trockenem Küchenpapier abreiben.",
+       "Shimeji braten: Eine Pfanne ohne Fett stark erhitzen und die Pilze 2 Minuten trocken anbraten, bis sie etwas Feuchtigkeit verlieren. Dann 1 EL Öl zugeben und weitere 2–3 Minuten goldbraun braten. Erst ganz am Ende salzen und 1 TL Sojasauce darüberträufeln, kurz schwenken und aus der Pfanne nehmen. Die Pilze sollen bissfest und leicht nussig bleiben, nicht weich und schmierig.",
+       "Gemüse im Wok braten: Wok oder große, schwere Pfanne stark erhitzen, 2 EL Öl zugeben. Karotten 2 Minuten unter häufigem Rühren braten, dann Brokkoli zugeben und weitere 2 Minuten braten. Anschließend Paprika und Pak-Choi-Strunk zugeben (2 Minuten), zuletzt Zuckerschoten und Pak-Choi-Blätter (1 Minute). Bei zu großer Menge lieber in zwei Portionen braten, sonst dämpft das Gemüse statt zu braten. Mit 1 EL Sojasauce und 1 TL Sesamöl abschmecken. Das Gemüse sollte kräftige Farben behalten und noch Biss haben.",
+       "Lachs braten: Eine beschichtete oder gut eingebrannte Pfanne bei mittlerer bis hoher Hitze erhitzen, 1 EL Öl zugeben. Die Filets mit der Hautseite (oder der schöneren Seite) nach unten einlegen und leicht andrücken. 4–5 Minuten braten, ohne zu bewegen, bis der Rand etwa zu zwei Dritteln hell gegart ist und die Unterseite goldbraun ist. Dann vorsichtig wenden und 2–3 Minuten weiterbraten. Für glasigen, saftigen Lachs liegt die Kerntemperatur bei 50–52 °C, für durchgegarten bei 56–58 °C.",
+       "Lachs glasieren: Die Hitze auf niedrige Stufe reduzieren. Die beiseitegestellte Teriyaki-Sauce (ca. 4 EL) in die Pfanne geben und die Filets 1 Minute darin wenden, bis sie glänzend überzogen sind. Nicht länger, denn der Zucker in der Sauce karamellisiert schnell und wird bitter. Pfanne vom Herd nehmen.",
+       "Anrichten: Reis in Schalen oder tiefe Teller geben, Gemüse und Shimeji daneben anrichten und den Lachs darauflegen. Mit der warmen Teriyaki-Sauce beträufeln, mit geröstetem Sesam (weiß und schwarz) und Frühlingszwiebelringen bestreuen. Sofort servieren."
+      ],
+      "tips": [
+       "Gleich dicke Lachsfilets kaufen (Mittelstücke sind ideal), damit alle Stücke gleichzeitig gar sind. Dünne Schwanzstücke eventuell einen Minute kürzer braten.",
+       "Die Sauce nicht zu lange marinieren: 10–15 Minuten reichen. Längeres Einlegen macht den Fisch salzig und fest, außerdem verbrennt der Zucker in der Pfanne leichter. Am besten glasieren Sie erst zum Schluss.",
+       "Wenn die Pfanne nicht stark genug ist, das Gemüse in zwei Durchgängen braten. Überfüllte Pfannen führen zu Dampf statt Röstaromen.",
+       "Wer kein Mirin hat, nimmt einen Mix aus 3 EL Wasser, 1 EL Reisessig und 1 EL mehr Zucker. Für eine alkoholfreie Variante statt Sake einfach Wasser oder Gemüsebrühe verwenden.",
+       "Statt Shimeji eignen sich auch Kräuterseitlinge in Scheiben, Austernpilze oder kleine braune Champignons. Die Garzeit bleibt ähnlich.",
+       "Gemüse nach Saison tauschen: Im Frühjahr passen grüner Spargel und Radieschen, im Herbst Kürbisstreifen oder Pak Choi mit Mangold.",
+       "Die Sauce lässt sich gut vorbereiten und hält im Kühlschrank in einem Schraubglas etwa eine Woche. Zum Erwärmen einfach mit einem Schuss Wasser auflockern."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "antipasti",
+   "city": "muenchen",
+   "cityName": "München",
+   "keyword": "antipasti rezepte",
+   "variants": [
+    "antipasti rezepte"
+   ],
+   "kicker": "Vorspeisen · Ganzjährig, am besten Mai bis September",
+   "title": "Auf Brot, im Salat, überbacken: Antipasti in München",
+   "seoTitle": "Antipasti Rezepte: Grundrezept und 7 Münchner Varianten",
+   "metaDescription": "Antipasti selber machen: Grundrezept mit mariniertem Gemüse zum Nachkochen und sieben Gerichte von Münchner Karten, von Bruschetta bis Parmigiana.",
+   "standfirst": "Antipasti sind in Italien die kleinen Gerichte vor dem Hauptgang, in München reichen sie vom Tomatenbrot bis zur überbackenen Aubergine. Unser Grundrezept mit mariniertem Ofengemüse, Tomaten und Ciabatta bildet die Basis für alle sieben Gerichte, die wir auf Münchner Karten gefunden haben.",
+   "checkedAt": "2026-12-15",
+   "hero": {
+    "src": "/img/muenchen/antipasti/d0.jpg",
+    "alt": "Antipasti-Platte mit mariniertem Ofengemüse",
+    "caption": "Antipasti-Platte mit mariniertem Ofengemüse."
+   },
+   "base": {
+    "title": "Antipasti-Platte mit mariniertem Ofengemüse",
+    "intro": "Zucchini, Aubergine und Paprika werden im Ofen geröstet und noch warm in Olivenöl, Knoblauch und Essig eingelegt. Dazu gibt es Tomaten auf geröstetem Ciabatta, Mozzarella und Oliven.",
+    "yield": "4 Portionen",
+    "prep": 25,
+    "cook": 25,
+    "difficulty": "leicht",
+    "category": "Vorspeise",
+    "cuisine": "Italienisch",
+    "ingredients": [
+     "2 Zucchini",
+     "1 große Aubergine",
+     "2 rote Paprika",
+     "250 g reife Tomaten",
+     "8 EL Olivenöl",
+     "2 Knoblauchzehen",
+     "2 EL Weißweinessig oder Zitronensaft",
+     "1 Bund Basilikum",
+     "1 TL getrockneter Oregano",
+     "1 Ciabatta",
+     "2 Kugeln Mozzarella (je 125 g)",
+     "100 g Oliven",
+     "Salz",
+     "Pfeffer"
+    ],
+    "steps": [
+     [
+      "Gemüse schneiden",
+      "Zucchini und Aubergine in 1 cm dicke Scheiben schneiden, die Paprika entkernen und in breite Streifen teilen. Die Auberginen leicht salzen und 15 Minuten ruhen lassen, dann trocken tupfen."
+     ],
+     [
+      "Im Ofen rösten",
+      "Den Backofen auf 220 °C Ober- und Unterhitze vorheizen. Das Gemüse mit 4 EL Olivenöl mischen, auf zwei Blechen verteilen und 20 bis 25 Minuten rösten, einmal wenden, bis es an den Rändern Farbe hat."
+     ],
+     [
+      "Marinade anrühren",
+      "Den Knoblauch fein hacken und mit 3 EL Olivenöl, Essig, Oregano, Salz und Pfeffer verrühren. Die Hälfte des Basilikums zupfen und hacken."
+     ],
+     [
+      "Warm einlegen",
+      "Das Gemüse noch warm mit der Marinade und dem gehackten Basilikum mischen. Mindestens 30 Minuten durchziehen lassen, am besten länger."
+     ],
+     [
+      "Tomaten und Brot",
+      "Die Tomaten würfeln und mit 1 EL Olivenöl, Salz und etwas Basilikum mischen. Das Ciabatta in Scheiben schneiden, im Ofen oder in der Pfanne rösten und die Tomaten darauf verteilen."
+     ],
+     [
+      "Anrichten",
+      "Das marinierte Gemüse mit dem zerzupften Mozzarella, den Oliven und dem Tomatenbrot auf einer Platte anrichten. Mit dem restlichen Basilikum und etwas Marinade beträufeln."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Wie macht man Antipasti selber?",
+     "Gemüse wie Zucchini, Aubergine und Paprika wird im Ofen oder in der Grillpfanne geröstet und noch warm in Olivenöl, Knoblauch, Essig und Kräutern eingelegt. Dazu kommen Brot, Mozzarella und Oliven. Das Grundrezept auf dieser Seite braucht etwa 50 Minuten und lässt sich gut vorbereiten."
+    ],
+    [
+     "Was gehört auf eine Antipasti-Platte?",
+     "Üblich sind mariniertes Gemüse, Tomaten, Mozzarella oder anderer Käse, Oliven und Brot. Häufig kommen Schinken, Salami oder gebratene Meeresfrüchte dazu. Wichtig ist der Wechsel aus warm und kalt, mild und würzig."
+    ],
+    [
+     "Wie lange halten marinierte Antipasti?",
+     "Gut mit Öl bedeckt und im Kühlschrank aufbewahrt, halten sich gegrillte Gemüse zwei bis drei Tage. Vor dem Servieren sollten sie eine halbe Stunde Raumtemperatur annehmen, damit das Öl wieder flüssig wird und die Aromen durchkommen."
+    ],
+    [
+     "Kann man Antipasti vorbereiten?",
+     "Ja, das Gemüse schmeckt nach einigen Stunden im Öl sogar runder als frisch gemacht. Nur Tomatenbrot und Mozzarella bereitet man erst kurz vor dem Essen zu, damit das Brot knusprig bleibt."
+    ],
+    [
+     "Was ist der Unterschied zwischen Antipasti und Vorspeise?",
+     "Antipasti ist die italienische Bezeichnung für Gerichte vor dem Hauptgang, der Einzelbegriff lautet Antipasto. In Deutschland meint man damit meist kalte oder lauwarme kleine Teller wie Bruschetta, Caprese oder mariniertes Gemüse."
+    ],
+    [
+     "Wie spricht man Bruschetta aus?",
+     "Man sagt Bruskette, das sch wird also wie k gesprochen. Gemeint ist geröstetes Brot, das mit Olivenöl, Knoblauch und meist mit Tomaten belegt wird."
+    ],
+    [
+     "Welches Brot passt zu Antipasti?",
+     "Ciabatta oder ein anderes Weißbrot mit offener Krume eignet sich am besten, weil es das Öl aus der Marinade gut aufnimmt. Geröstet bekommt es eine feste Kruste und trägt auch saftigen Belag."
+    ]
+   ],
+   "nativeAds": [
+    {
+     "headline": "Antipasti werden matschig? Meist liegt es am Gemüse",
+     "text": "Warum Zucchini und Aubergine erst Farbe brauchen, bevor sie in die Marinade kommen."
+    },
+    {
+     "headline": "Sieben Antipasti von Münchner Karten zum Nachkochen",
+     "text": "Von Bruschetta bis Parmigiana: ein Grundrezept, sieben Ideen für die Vorspeisenplatte."
+    },
+    {
+     "headline": "Was Münchner Restaurants vor dem Hauptgang servieren",
+     "text": "Bruschetta, Caprese, Calamari-Salat: Antipasti aus der Stadt, mit Rezept für zu Hause."
+    },
+    {
+     "headline": "Antipasti in 50 Minuten, das meiste übernimmt der Ofen",
+     "text": "Gemüse aufs Blech, marinieren, fertig: das Grundrezept für eine große Platte."
+    },
+    {
+     "headline": "Warum Antipasti nach einer Stunde besser schmecken",
+     "text": "Mariniertes Ofengemüse braucht Zeit im Öl. Was dabei mit dem Aroma passiert."
+    }
+   ],
+   "dishes": [
+    {
+     "slug": "bruschetta-mit-tomate-und-basilikum",
+     "title": "Bruschetta mit Tomate und Basilikum",
+     "image": "/img/muenchen/antipasti/d1.jpg",
+     "restaurants": [
+      {
+       "name": "Nicchia",
+       "address": "Herzogspitalstraße 9 80331 München",
+       "lat": 48.1377023,
+       "lon": 11.5674825,
+       "placeId": "ChIJQ6nSTih1nkcR_WhTjYKr8Kk",
+       "website": "https://www.nicchia.de",
+       "menuUrl": "https://www.nicchia.de/speisekarte",
+       "menuName": "Bruschetta mit Tomaten, frischem Basilikum und Büffelstracciatella",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Osteria da Antonio",
+       "address": "Fasaneriestraße 4 80636 München",
+       "lat": 48.157881,
+       "lon": 11.5426971,
+       "placeId": "ChIJ-5HYsRJ2nkcR29vqG4YoHDU",
+       "website": "https://www.osteria-antonio.de",
+       "menuUrl": "https://www.osteria-antonio.de/Speisekarten/Wochenkarte.pdf",
+       "menuName": "Bruschetta - geröstete Brotscheiben mit Tomate, Knoblauch und Basilikum",
+       "role": "hauptgericht",
+       "price": 7.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Knuspriges, nach Knoblauch duftendes Brot, aromatische Tomaten, frischer Basilikum und cremige Büffelstracciatella: Diese Bruschetta passt als Antipasto auf fast jeden Tisch, ob als Auftakt eines Abendessens oder als Teil einer Antipasti-Platte. Das Rezept ist meine eigene, alltagstaugliche Version, inspiriert von ähnlichen Klassikern auf Speisekarten italienischer Restaurants. Weiter unten findest du außerdem viele Hinweise, wie du daraus ein ganzes Antipasti-Menü baust.",
+      "prep_minutes": 25,
+      "cook_minutes": 6,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Tomatentopping",
+        "items": [
+         "500 g reife Tomaten (Strauch-, Fleisch- oder Datteltomaten)",
+         "1 kleine Knoblauchzehe",
+         "1 Bund frischer Basilikum (ca. 20 g)",
+         "3 EL Olivenöl extra vergine",
+         "1 TL Balsamico bianco oder Zitronensaft (optional)",
+         "1/2 TL Meersalz, plus etwas zum Abschmecken",
+         "frisch gemahlener schwarzer Pfeffer"
+        ]
+       },
+       {
+        "group": "Brot",
+        "items": [
+         "8 Scheiben Ciabatta oder rustikales Landbrot (je ca. 1,5–2 cm dick)",
+         "1 Knoblauchzehe zum Einreiben",
+         "1–2 EL Olivenöl extra vergine zum Beträufeln"
+        ]
+       },
+       {
+        "group": "Zum Belegen und Anrichten",
+        "items": [
+         "250 g Büffelstracciatella (alternativ 2 Kugeln Büffelmozzarella, zerzupft, plus etwas Sahne)",
+         "einige Basilikumblätter zum Garnieren",
+         "1 Prise Meersalzflocken",
+         "1 Prise Chiliflocken (optional)",
+         "etwas abgeriebene Bio-Zitronenschale (optional)"
+        ]
+       }
+      ],
+      "steps": [
+       "Vorbereitung und Zeitplan: Nimm die Stracciatella mindestens 30 Minuten vor dem Servieren aus dem Kühlschrank. Bei Zimmertemperatur ist sie cremiger und schmeckt deutlich aromatischer. Wenn du die Bruschetta als Teil eines Antipasti-Menüs servierst, bereite zuerst alles vor, das Zeit zum Durchziehen braucht (siehe Schritt 7), und röste das Brot ganz zum Schluss.",
+       "Tomaten vorbereiten: Tomaten waschen, den Strunk entfernen und in ca. 1 cm große Würfel schneiden. Bei sehr wässrigen Tomaten die Kerne mit einem Teelöffel entfernen. Die Würfel in ein Sieb über eine Schüssel geben, mit 1/2 TL Salz vermengen und 15 Minuten ziehen lassen. So entzieht das Salz überschüssiges Wasser, und das Brot weicht später nicht so schnell durch.",
+       "Tomaten würzen: Die abgetropften Tomaten in eine trockene Schüssel geben. Die kleine Knoblauchzehe fein hacken oder reiben und dazugeben, ebenso 3 EL Olivenöl und nach Wunsch den Balsamico bianco. Die Hälfte des Basilikums grob zupfen und unterheben. Mit Pfeffer und ggf. etwas Salz abschmecken. Die Mischung ruht so lange, bis das Brot fertig ist. Nicht kalt stellen, denn Tomaten verlieren im Kühlschrank Aroma.",
+       "Brot rösten: Backofen auf Grillfunktion oder 230 °C Oberhitze vorheizen. Die Brotscheiben auf ein Blech legen und 2–3 Minuten pro Seite rösten, bis sie goldbraun und an den Rändern leicht dunkel sind. Alternativ in einer trockenen Grillpfanne oder auf dem Grill rösten. Das Brot soll außen knusprig und innen noch leicht weich sein. Die Scheiben nicht aus den Augen lassen, sie werden schnell zu dunkel.",
+       "Knoblauch und Öl: Die zweite Knoblauchzehe halbieren. Die noch heißen Brotscheiben auf einer Seite mit der Schnittfläche einreiben, denn die raue Kruste wirkt wie eine Reibe. Anschließend mit etwas Olivenöl beträufeln. So bekommt das Brot ein mildes Knoblaucharoma, ohne dass es scharf wird.",
+       "Anrichten: Die Brote direkt vor dem Servieren mit den Tomaten belegen, dabei nur wenig Tomatensaft mitnehmen. Die Stracciatella mit einem Löffel in Klecksen darauf verteilen. Mit Meersalzflocken, Pfeffer, frischen Basilikumblättern, einem Schuss Olivenöl und nach Wunsch Chiliflocken oder etwas Zitronenabrieb abschließen. Sofort servieren, damit das Brot knusprig bleibt.",
+       "Antipasti-Grundlagen, Teil 1: Was gehört dazu? Antipasti sind in Italien der erste Gang, wörtlich „vor dem Essen“. Sie sind klein, frisch und appetitanregend und sollen den Hauptgang nicht vorwegnehmen. Eine gute Auswahl mischt Texturen und Aromen: etwas Knuspriges (Bruschetta, Grissini), etwas Cremiges (Stracciatella, Ricotta), etwas Eingelegtes oder Säuerliches (Oliven, Artischocken), etwas Gegrilltes (Zucchini, Paprika) und etwas Herzhaftes (Prosciutto, Salami). Die Bruschetta deckt das Knusprige und Frische ab, also brauchst du dazu nur noch zwei bis drei Ergänzungen.",
+       "Antipasti-Grundlagen, Teil 2: Mengen. Als alleiniger Auftakt rechnest du pro Person 2 Bruschetta, so wie in diesem Rezept. Besteht das Antipasti-Buffet aus vier bis fünf Komponenten, reicht pro Person 1 Bruschetta, weil sich die Portionen verteilen. Insgesamt sind bei einer Platte als Vorspeise etwa 150–200 g Antipasti pro Person eine gute Richtschnur, als Hauptmahlzeit ca. 300–350 g.",
+       "Antipasti-Grundlagen, Teil 3: Passende Ergänzungen und Vorbereitung. Gut vorzubereiten sind marinierte gegrillte Zucchini- oder Auberginenscheiben (mit Olivenöl, Knoblauch, Minze und Zitronensaft, 2 Stunden bis 2 Tage im Voraus), gegrillte Paprika in Öl, Oliven mit Orangenschale und Rosmarin, eingelegte Artischockenherzen und Parmesanspäne mit Birne und Honig. Erst kurz vor dem Servieren kommen Prosciutto, Melone, Mozzarella oder Burrata und natürlich die Bruschetta auf den Tisch. Faustregel: Alles Marinierte früh, alles Knusprige und Cremige zuletzt.",
+       "Antipasti-Grundlagen, Teil 4: Anrichten und Servieren. Verwende große Holzbretter oder flache Platten und sortiere die Komponenten nach Farben. Jede Komponente bekommt ihren eigenen Löffel oder ihre eigene Gabel, damit sich die Aromen nicht vermischen. Stelle kleine Schalen mit gutem Olivenöl, Meersalzflocken und Pfeffer dazu. Serviere die Antipasti bei Zimmertemperatur, nur Käse und Aufschnitt dürfen kurz vorher aus dem Kühlschrank kommen. Dazu passen ein gut gekühlter Prosecco, ein trockener Vermentino oder Pinot Grigio, alkoholfrei ein Mineralwasser mit Zitrone oder ein Holunderschorle."
+      ],
+      "tips": [
+       "Die Tomaten sind der Star: Verwende nur reife, aromatische Sorten. Im Winter eignen sich Datteltomaten oder Kirschtomaten besser als große Tomaten. Eine Prise Zucker kann fehlende Süße ausgleichen.",
+       "Brot nicht zu dünn schneiden, sonst wird es zu hart. Altbackenes Brot vom Vortag eignet sich hervorragend, da es weniger Feuchtigkeit aufnimmt.",
+       "Basilikum nicht hacken, sondern zupfen oder mit den Händen zerreißen. Das Messer lässt die Blätter schnell dunkel werden.",
+       "Statt Büffelstracciatella funktionieren auch Burrata, zerzupfter Büffelmozzarella oder für eine günstigere Variante Kuhmilch-Stracciatella. Die Bruschetta wird dann etwas milder.",
+       "Für ein Gruppenbuffet: Tomatenmischung und geröstetes Brot getrennt bereitstellen, die Gäste belegen selbst. So bleibt alles knusprig und du sparst dir Stress in der Küche.",
+       "Wenn Reste bleiben, gibt die Tomatenmischung am nächsten Tag eine gute Pastasauce oder einen Salat mit Mozzarella und Brotwürfeln."
+      ]
+     }
+    },
+    {
+     "slug": "bruschetta-trio",
+     "title": "Bruschetta-Trio",
+     "image": "/img/muenchen/antipasti/d2.jpg",
+     "restaurants": [
+      {
+       "name": "Salotto",
+       "address": "Sankt-Anna-Straße 11 80538 München",
+       "lat": 48.1395502,
+       "lon": 11.5868896,
+       "placeId": "ChIJEYt5O491nkcRWFGv4Eh2y9I",
+       "website": "https://www.salotto-muenchen.de/",
+       "menuUrl": "https://www.salotto-muenchen.de/wp-content/uploads/salotto_speisekarte.pdf",
+       "menuName": "Tris di Bruschette",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Katzentempel",
+       "address": "Mahatma-Gandhi-Platz 4 81248 München",
+       "lat": 48.1415152,
+       "lon": 11.4088824,
+       "placeId": "ChIJNampDKrXnUcRhUE3FLJwV5k",
+       "website": "https://katzentempel.de/standorte/muenchen-freiham/",
+       "menuUrl": "https://katzentempel.de/wp-content/uploads/2026/10/301-NoAlk_Winterkarte2026_KT_Speisekarte-DE_PRINT_WEB.pdf",
+       "menuName": "PURRSCHETTA – Dreierlei Bruschetta mit Basilikum-Pesto, Hummus und Guerkamole, dazu Paprika-Antipasti",
+       "role": "hauptgericht",
+       "price": 7.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Drei Beläge auf knusprigem Weißbrot: klassisch mit Tomate und Basilikum, cremig mit Ricotta, Honig und Walnuss und warm mit Champignons und Thymian. Ein Bruschetta-Trio ist ein dankbares Antipasti-Rezept für den Alltag und für Gäste, weil sich fast alles vorbereiten lässt. Ähnliche Gerichte findest du auch auf Münchner Speisekarten, zum Beispiel als Tris di Bruschette. Dieses Rezept ist eine eigene, einfache Hausversion.",
+      "prep_minutes": 25,
+      "cook_minutes": 15,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Geröstetes Weißbrot (Basis)",
+        "items": [
+         "1 Ciabatta oder rustikales Weißbrot (ca. 400 g), in 12 Scheiben à ca. 1,5 cm geschnitten",
+         "3 EL Olivenöl extra vergine",
+         "1 Knoblauchzehe, halbiert, zum Einreiben",
+         "1 Prise grobes Meersalz"
+        ]
+       },
+       {
+        "group": "Bruschetta 1: Tomate und Basilikum",
+        "items": [
+         "400 g reife Tomaten (Strauch- oder Cocktailtomaten)",
+         "1 kleine Knoblauchzehe, sehr fein gehackt",
+         "6–8 Basilikumblätter",
+         "2 EL Olivenöl extra vergine",
+         "1 TL Balsamico-Essig (optional)",
+         "Salz und frisch gemahlener Pfeffer"
+        ]
+       },
+       {
+        "group": "Bruschetta 2: Ricotta, Honig und Walnuss",
+        "items": [
+         "150 g Ricotta",
+         "1 TL Abrieb von einer unbehandelten Zitrone",
+         "1 TL Zitronensaft",
+         "2 TL Honig",
+         "30 g Walnüsse, grob gehackt",
+         "1 EL Olivenöl",
+         "Salz und schwarzer Pfeffer"
+        ]
+       },
+       {
+        "group": "Bruschetta 3: Champignons und Thymian",
+        "items": [
+         "250 g braune Champignons",
+         "1 Knoblauchzehe, fein gehackt",
+         "1 EL Butter",
+         "1 EL Olivenöl",
+         "3 Zweige Thymian, Blättchen abgezupft",
+         "1 EL glatte Petersilie, gehackt",
+         "20 g Parmesan, fein gehobelt",
+         "Salz und Pfeffer"
+        ]
+       }
+      ],
+      "steps": [
+       "Antipasti-Grundidee: Antipasti sind die kleinen Vorspeisen vor dem Hauptgang. Sie sollen Appetit machen, nicht satt. Ein Bruschetta-Trio funktioniert dafür so gut, weil es drei Geschmacksrichtungen auf einem Brett vereint: frisch-fruchtig (Tomate), mild-cremig (Ricotta) und herzhaft-warm (Pilze). Plane pro Person 3 Stück, also je eine Sorte, wenn es eine Vorspeise ist. Als Hauptmahlzeit rechne mit 5 bis 6 Stück.",
+       "Zeitplan: Die Tomatenmischung braucht 15 bis 20 Minuten Ruhe. Starte deshalb damit. Danach folgt die Ricottacreme, die kalt bleibt. Zum Schluss kommen die warmen Champignons und das Brot, das zuletzt geröstet und frisch belegt wird. So ist alles gleichzeitig fertig.",
+       "Tomaten vorbereiten: Die Tomaten waschen, den Strunk entfernen und in ca. 5 mm große Würfel schneiden. Bei sehr wässrigen Tomaten die Kerne mit einem Löffel entfernen, sonst weicht das Brot schneller durch. Die Würfel in eine Schüssel geben, mit Knoblauch, Olivenöl, Salz, Pfeffer und nach Wunsch Balsamico mischen. Das Basilikum erst kurz vor dem Servieren grob zupfen und untermischen, damit es nicht dunkel wird. Die Mischung bei Raumtemperatur ziehen lassen. Kalte Tomaten aus dem Kühlschrank schmecken deutlich flacher.",
+       "Ricottacreme zubereiten: Den Ricotta in einem Sieb kurz abtropfen lassen, falls er sehr feucht ist. Mit Zitronenabrieb, Zitronensaft, 1 EL Olivenöl, einer Prise Salz und reichlich Pfeffer glatt rühren. Abschmecken: Die Creme soll frisch und leicht säuerlich sein, weil der Honig später Süße bringt. Bis zum Belegen abgedeckt kühl stellen.",
+       "Walnüsse rösten: Die gehackten Walnüsse in einer trockenen Pfanne bei mittlerer Hitze 2 bis 3 Minuten unter Rühren rösten, bis sie duften. Sofort auf einen Teller geben, sonst werden sie bitter. Abkühlen lassen.",
+       "Champignons braten: Die Pilze mit einem Küchentuch abreiben, nicht waschen, und in ca. 5 mm dicke Scheiben schneiden. Butter und Olivenöl in einer großen Pfanne erhitzen. Die Pilze in einer Lage bei starker Hitze 4 bis 5 Minuten braten, ohne sie ständig zu wenden, bis sie Farbe nehmen. Erst dann Knoblauch und Thymian zugeben und 1 Minute mitbraten. Salzen, pfeffern und vom Herd nehmen. Wenn du zu früh salzt oder die Pfanne überfüllst, garen die Pilze im eigenen Saft und werden nicht aromatisch. Die Petersilie unterrühren.",
+       "Brot rösten: Den Backofengrill oder Ofen auf 220 °C Oberhitze vorheizen. Die Brotscheiben auf ein Blech legen, beidseitig mit Olivenöl beträufeln oder bepinseln und 2 bis 3 Minuten pro Seite rösten, bis sie goldbraun und am Rand knusprig sind, innen aber noch leicht weich bleiben. Alternativ in einer Grillpfanne rösten, das gibt schöne Röststreifen. Die Scheiben sofort mit der Schnittfläche der halbierten Knoblauchzehe einreiben und leicht salzen. Der Knoblauch löst sich am heißen, rauen Brot ab und gibt ein mildes Aroma.",
+       "Belegen: Das Brot erst kurz vor dem Servieren belegen, sonst wird es weich. Vier Scheiben mit der Tomatenmischung belegen und dabei den Saft möglichst im Schüsselchen lassen, oder ihn mit einem Löffel abtropfen. Vier Scheiben mit Ricottacreme bestreichen, mit Walnüssen bestreuen und mit Honig beträufeln. Die restlichen vier Scheiben mit den warmen Champignons belegen und mit Parmesan bestreuen.",
+       "Anrichten wie bei Antipasti: Die drei Sorten gruppiert auf einem großen Holzbrett oder Teller anrichten, zum Beispiel je vier Stück einer Sorte nebeneinander. Das wirkt übersichtlich und jeder sieht, was er nimmt. Mit einem Schuss Olivenöl und ein paar Basilikumblättern abschließen. Sofort servieren, am besten noch lauwarm."
+      ],
+      "tips": [
+       "So wird aus dem Trio eine Antipasti-Platte: Ergänze Oliven, dünn geschnittenen Schinken (Prosciutto), marinierte Artischocken, eingelegte Paprika oder Mozzarella mit Tomaten. Zwei bis drei Ergänzungen genügen, mehr wirkt schnell überladen.",
+       "Achte beim Antipasti-Menü auf Abwechslung: Kombiniere kalt und warm, cremig und knusprig, säuerlich und mild. Das Bruschetta-Trio bringt das schon mit, sodass die Extras schlicht bleiben können.",
+       "Mengenfaustregel für Antipasti: Als Vorspeise rechnest du etwa 150 bis 200 g Gesamtmenge pro Person. Wenn danach noch Pasta oder Fleisch folgt, plane eher weniger. Sollen die Antipasti das Abendessen sein, verdopple die Menge.",
+       "Gut vorzubereiten: Tomatenmischung (ohne Basilikum), Ricottacreme und geröstete Walnüsse lassen sich 3 bis 4 Stunden vorher fertig machen. Die Tomaten bleiben bei Zimmertemperatur, der Ricotta im Kühlschrank. Nur Brot rösten, Pilze erwärmen und belegen solltest du kurz vor dem Servieren.",
+       "Brot auf Vorrat: Das geröstete Brot kannst du 1 bis 2 Stunden vorher zubereiten und offen bei Raumtemperatur stehen lassen. Vor dem Belegen 1 Minute im heißen Ofen auffrischen, dann ist es wieder knusprig.",
+       "Brotwahl: Ein Ciabatta oder ein rustikales Weißbrot mit grober Krume und fester Kruste eignet sich am besten. Auch Baguette geht. Das Brot sollte vom Vortag oder nicht ganz frisch sein, dann lässt es sich sauberer schneiden und röstet besser durch.",
+       "Tomaten-Qualität: Gute Bruschetta steht und fällt mit den Tomaten. Außerhalb der Saison sind Cocktail- oder Datteltomaten aromatischer als große Tomaten. Eine Prise Zucker gleicht fehlende Süße aus.",
+       "Als Getränk passen ein trockener, leichter Weißwein wie Pinot Grigio oder Vermentino, ein Prosecco oder ein Aperitivo mit Soda. Für alkoholfrei eignen sich Zitronenlimonade mit Rosmarin oder Mineralwasser mit Zitrone.",
+       "Vegan oder laktosefrei: Statt Ricotta kannst du eine Creme aus Cashewkernen oder pürierten weißen Bohnen verwenden, statt Butter mehr Olivenöl, statt Honig Ahornsirup. Den Parmesan lässt du weg."
+      ]
+     }
+    },
+    {
+     "slug": "gemischte-antipasti-platte",
+     "title": "Gemischte Antipasti-Platte",
+     "image": "/img/muenchen/antipasti/d3.jpg",
+     "restaurants": [
+      {
+       "name": "Schölen",
+       "address": "Schleißheimer Straße 22 85748 Garching bei München",
+       "lat": 48.2497853,
+       "lon": 11.6482187,
+       "placeId": "ChIJ382PTlVznkcRyE6UkliaqLM",
+       "website": "https://schölen.com/",
+       "menuUrl": "https://xn--schlen-yxa.com/wp-content/uploads/2026/11/schoelen-menue-19.11.26-webseite.pdf",
+       "menuName": "Mediterraner Antipasti Teller",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Prinz Myshkin",
+       "address": "Hackenstraße 2 80331 München",
+       "lat": 48.1359275,
+       "lon": 11.5708218,
+       "placeId": "ChIJl3c4nfV1nkcR1SU_EWw5T28",
+       "website": "https://prinzmyshkin.com/",
+       "menuUrl": "https://prinzmyshkin.com/de/mittagskarte",
+       "menuName": "Eine Auswahl von Antipasti",
+       "role": "hauptgericht",
+       "price": 15.2,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {
+        "aleno": "https://mytools.aleno.me/reservations/v2.0/reservations.html?k=eyJrIjoid2l2dTVrM2lsNm15cnBiOWlwdzZ4bmViajhycnVkaWRpZ280bGZwODBsbzlhNGlweTEiLCJyIjoiQkM5OVpMM290TW5HcDg0UE4iLCJzIjoiaHR0cHM6Ly9teXRvb2xzLmFsZW5vLm1lLyJ9"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Ein bunter Antipasti-Teller lässt sich gut vorbereiten und ist ideal für Gäste oder einen entspannten Abend zu Hause. Dieses Rezept ist meine eigene Version, inspiriert von den Antipasti-Tellern auf Münchner Speisekarten. Im Mittelpunkt stehen sauber gegrilltes, aromatisch mariniertes Gemüse und ein paar einfache Beilagen, die den Teller abrunden.",
+      "prep_minutes": 35,
+      "cook_minutes": 25,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Gegrilltes Gemüse",
+        "items": [
+         "2 mittelgroße Zucchini (ca. 500 g)",
+         "1 große Aubergine (ca. 350 g)",
+         "2 rote Paprika",
+         "1 TL Salz zum Entwässern der Aubergine",
+         "5 EL Olivenöl zum Bestreichen"
+        ]
+       },
+       {
+        "group": "Marinade für das Gemüse",
+        "items": [
+         "5 EL gutes Olivenöl",
+         "2 EL Weißweinessig oder heller Balsamico",
+         "2 Knoblauchzehen, fein gehackt",
+         "1 TL getrockneter Oregano",
+         "1 Prise Chiliflocken",
+         "1 TL Honig (optional)",
+         "1 kleine Handvoll Basilikum und glatte Petersilie, grob gehackt",
+         "Salz und frisch gemahlener Pfeffer"
+        ]
+       },
+       {
+        "group": "Marinierte Champignons",
+        "items": [
+         "250 g kleine braune Champignons",
+         "2 EL Olivenöl",
+         "1 Schalotte, fein gewürfelt",
+         "1 Knoblauchzehe, in dünnen Scheiben",
+         "50 ml trockener Weißwein (oder Gemüsebrühe)",
+         "1 EL Zitronensaft",
+         "2 Zweige Thymian",
+         "Salz und Pfeffer"
+        ]
+       },
+       {
+        "group": "Mozzarella-Tomaten",
+        "items": [
+         "2 Kugeln Mozzarella (je 125 g)",
+         "200 g Cherrytomaten in verschiedenen Farben",
+         "einige Basilikumblätter",
+         "1 EL Olivenöl",
+         "1 TL Balsamico bianco",
+         "Salz, Pfeffer"
+        ]
+       },
+       {
+        "group": "Zitronen-Ricotta-Creme",
+        "items": [
+         "200 g Ricotta",
+         "1 TL Zitronenschale (unbehandelte Zitrone)",
+         "1 EL Zitronensaft",
+         "1 EL Olivenöl",
+         "Salz, Pfeffer"
+        ]
+       },
+       {
+        "group": "Zum Anrichten",
+        "items": [
+         "8 dünne Scheiben Prosciutto crudo (Parmaschinken)",
+         "100 g italienische Salami, dünn geschnitten",
+         "150 g Artischockenherzen aus dem Glas, abgetropft",
+         "120 g gemischte Oliven",
+         "1 Ciabatta oder 1 kleines Baguette",
+         "Grissini nach Belieben",
+         "etwas Meersalz und Olivenöl zum Beträufeln"
+        ]
+       }
+      ],
+      "steps": [
+       "Gemüse vorbereiten: Zucchini und Aubergine waschen und die Enden abschneiden. Beides längs in ca. 7 mm dicke Scheiben schneiden. Nicht zu dünn schneiden, sonst werden die Scheiben beim Grillen trocken oder zerfallen. Die Paprika halbieren, Kerngehäuse und weiße Innenhäute entfernen.",
+       "Aubergine entwässern: Die Auberginenscheiben auf ein Küchentuch oder Küchenpapier legen und beidseitig leicht salzen. 15 Minuten ruhen lassen, bis sich Tröpfchen auf der Oberfläche bilden. Mit Küchenpapier gut trocken tupfen. So nimmt die Aubergine weniger Öl auf und schmeckt weniger bitter.",
+       "Paprika rösten: Den Backofen auf Grillfunktion (Oberhitze) bei 240 °C vorheizen. Die Paprikahälften mit der Hautseite nach oben auf ein Blech legen und auf der obersten Schiene 15 bis 20 Minuten rösten, bis die Haut stark dunkel und blasig ist. Sofort in eine Schüssel geben, mit einem Teller abdecken und 10 Minuten dämpfen lassen. Dann lässt sich die Haut leicht abziehen. Die Paprika in breite Streifen schneiden und den austretenden Saft auffangen, er kann in die Marinade.",
+       "Zucchini und Aubergine grillen: Eine Grillpfanne oder normale beschichtete Pfanne stark erhitzen. Die Gemüsescheiben beidseitig dünn mit Olivenöl bestreichen, nicht in Öl baden. In Portionen 2 bis 3 Minuten pro Seite garen, bis sich Röststreifen bilden und das Gemüse weich, aber nicht matschig ist. Die Pfanne nicht überfüllen, sonst dämpft das Gemüse statt zu rösten. Alternativ die Scheiben auf ein Backblech legen und bei 240 °C Grillstufe je Seite 5 bis 6 Minuten garen.",
+       "Marinade anrühren: Olivenöl, Essig, Knoblauch, Oregano, Chiliflocken, Honig, Salz und Pfeffer in einer großen Schüssel verrühren. Die Kräuter erst kurz vor dem Mischen zugeben, damit sie grün bleiben. Das Gemüse noch lauwarm in die Marinade geben, denn warmes Gemüse nimmt die Aromen am besten auf. Zucchini, Aubergine und Paprika getrennt marinieren, so bleibt jede Sorte im Geschmack klar erkennbar.",
+       "Marinieren lassen: Das Gemüse mindestens 1 Stunde bei Raumtemperatur durchziehen lassen. Für mehr Geschmack abdecken und 4 bis 24 Stunden im Kühlschrank lagern. Vor dem Servieren etwa 30 Minuten vorher herausnehmen, denn Olivenöl schmeckt kalt flach und wird teilweise fest.",
+       "Champignons zubereiten: Die Pilze mit einem Tuch abreiben und bei Bedarf halbieren. In einer Pfanne 1 EL Öl erhitzen und die Pilze ohne Rühren 3 Minuten anbraten, bis sie Farbe nehmen. Dann Schalotte, Knoblauch und Thymian zugeben, 1 Minute mitbraten und mit Weißwein ablöschen. Weitere 3 Minuten einkochen lassen, mit Zitronensaft, Salz und Pfeffer abschmecken. Das restliche Öl unterrühren und die Pilze abkühlen lassen.",
+       "Mozzarella-Tomaten anrichten: Den Mozzarella abtropfen lassen und in mundgerechte Stücke zupfen oder schneiden. Die Tomaten halbieren. Beides mit Olivenöl, Balsamico bianco, Salz, Pfeffer und Basilikum locker vermengen. Erst kurz vor dem Servieren mischen, damit der Mozzarella nicht wässrig wird.",
+       "Ricotta-Creme rühren: Ricotta mit Zitronenschale, Zitronensaft, Olivenöl, Salz und Pfeffer glatt verrühren. In eine kleine Schale geben und mit einem Löffelrücken eine Mulde hineindrücken. Etwas Olivenöl und Pfeffer darüberträufeln. Die Creme passt zu Brot und zu dem gegrillten Gemüse.",
+       "Brot vorbereiten: Ciabatta in Scheiben schneiden und im Ofen bei 200 °C Ober-/Unterhitze 6 bis 8 Minuten knusprig backen oder in der Pfanne ohne Fett rösten. Mit einer halbierten Knoblauchzehe einreiben, wenn du mehr Würze möchtest.",
+       "Teller anrichten: Auf einer großen Platte oder einem Holzbrett Gruppen bilden, statt alles zu vermischen. Gemüse, Pilze, Mozzarella-Tomaten, Oliven und Artischocken jeweils in eigenen Bereichen anrichten. Prosciutto locker falten und Salami fächerförmig legen. Die Ricotta-Creme in die Mitte stellen. Zum Schluss mit frischen Kräutern, etwas Meersalz und Olivenöl abrunden. Brot und Grissini separat servieren."
+      ],
+      "tips": [
+       "Mit der Vorbereitung am Vortag wird der Teller entspannter: Gemüse und Pilze schmecken nach einer Nacht im Kühlschrank sogar besser.",
+       "Das Gemüse nicht zu dunkel grillen. Röststreifen geben Aroma, verbrannte Stellen schmecken bitter.",
+       "Bei der Marinade zählt die Qualität des Olivenöls. Ein fruchtiges, nicht zu scharfes Öl passt am besten.",
+       "Für eine vegetarische Variante lässt du Schinken und Salami weg und ergänzt gegrillte Babyaubergine, eingelegte Peperoni oder Büffelmozzarella.",
+       "Vegane Variante: Mozzarella und Ricotta durch Hummus mit Zitrone und ein paar marinierte weiße Bohnen ersetzen.",
+       "Reste vom marinierten Gemüse halten sich abgedeckt im Kühlschrank 3 bis 4 Tage, wenn es vollständig von Öl bedeckt ist. Sie schmecken auch auf Brot, in Sandwiches oder unter Pasta gemischt.",
+       "Rechne für einen Teller als Vorspeise mit etwa 250 bis 300 g Antipasti pro Person, als Hauptgericht mit etwa 400 g."
+      ]
+     }
+    },
+    {
+     "slug": "spargelsalat",
+     "title": "Spargelsalat",
+     "image": "/img/muenchen/antipasti/d4.jpg",
+     "restaurants": [
+      {
+       "name": "Bar del Giorno",
+       "address": "Elisabethplatz 1a 80796 München",
+       "lat": 48.15779,
+       "lon": 11.5744459,
+       "placeId": "ChIJWeQ9Z811nkcRPGr0jdITfRs",
+       "website": "https://bar-del-giorno.de",
+       "menuUrl": "https://bar-del-giorno.de/tageskarte/",
+       "menuName": "Weißer Spargel Salat",
+       "role": "beilage",
+       "price": 19.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Dieser Weiße Spargelsalat ist ein frisches Antipasto für die Spargelsaison: zart gegarter Spargel, aromatische Tomaten, Parmesan und eine leichte Zitronen-Vinaigrette. Ich habe das Rezept selbst entwickelt, inspiriert von ähnlichen Gerichten auf Münchner Speisekarten, und es ist kein Originalrezept eines Restaurants. Es gelingt gut vorbereitet und passt als Vorspeise, als Teil einer Antipasti-Platte oder als leichtes Hauptgericht mit Brot.",
+      "prep_minutes": 25,
+      "cook_minutes": 15,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Spargel und Kochsud",
+        "items": [
+         "1,2 kg weißer Spargel (ergibt geschält etwa 800 g)",
+         "2 l Wasser",
+         "1 TL Salz",
+         "1 TL Zucker",
+         "1 EL Butter oder 1 EL mildes Olivenöl",
+         "2 Scheiben Bio-Zitrone",
+         "die Spargelschalen und Enden"
+        ]
+       },
+       {
+        "group": "Zitronen-Vinaigrette",
+        "items": [
+         "5 EL gutes Olivenöl extra vergine",
+         "2 EL Zitronensaft, frisch gepresst",
+         "1 EL Weißweinessig",
+         "1 TL mittelscharfer Senf",
+         "1 TL Honig",
+         "3 EL lauwarmer Spargelsud",
+         "1 kleine Schalotte, sehr fein gewürfelt",
+         "Salz und frisch gemahlener Pfeffer"
+        ]
+       },
+       {
+        "group": "Topping",
+        "items": [
+         "200 g Kirschtomaten, halbiert",
+         "40 g Parmesan, in Spänen gehobelt",
+         "2 EL Pinienkerne, ohne Fett geröstet",
+         "1 kleines Bund Schnittlauch, in feinen Röllchen",
+         "einige Blätter Basilikum",
+         "1 Prise Chiliflocken (optional)",
+         "abgeriebene Schale von 1/2 Bio-Zitrone"
+        ]
+       },
+       {
+        "group": "Zum Anrichten als Antipasti-Platte (optional)",
+        "items": [
+         "150 g Burrata oder Mozzarella di Bufala",
+         "8 dünne Scheiben Parmaschinken oder luftgetrockneter Schinken",
+         "100 g gemischte Oliven",
+         "1 kleines Ciabatta oder Focaccia zum Dazu-Essen",
+         "einige eingelegte Artischockenherzen"
+        ]
+       }
+      ],
+      "steps": [
+       "Spargel vorbereiten: Die Stangen waschen. Mit einem Sparschäler vom Kopf abwärts dünn schälen, dabei unter dem Kopf beginnen und zum Ende hin etwas kräftiger schälen. Die holzigen Enden etwa 2 cm abschneiden. Schalen und Enden nicht wegwerfen, sie geben dem Sud Aroma.",
+       "Sud ansetzen: Wasser mit Schalen und Enden, Salz, Zucker, Butter und den Zitronenscheiben in einem weiten Topf aufkochen. Etwa 10 Minuten leise köcheln lassen, dann alles durch ein Sieb gießen und den Sud zurück in den Topf geben. So schmeckt der Spargel später kräftiger und leicht süßlich, ohne bitter zu werden.",
+       "Spargel garen: Den Sud wieder zum Sieden bringen und die Stangen hineinlegen. Die Hitze reduzieren, sodass das Wasser nur noch sanft simmert. Je nach Dicke 8 bis 12 Minuten garen. Der Spargel ist fertig, wenn er sich noch leicht biegt, aber beim Anheben nicht sofort durchhängt. Für Salat lieber einen Hauch bissfester lassen, denn er zieht in der Marinade noch nach.",
+       "Spargel abkühlen: Die Stangen mit einer Zange herausheben und auf einem Blech oder großen Teller ausbreiten. 3 EL Sud für die Vinaigrette abnehmen. Nicht kalt abschrecken, sondern nur 10 Minuten abkühlen lassen, bis der Spargel lauwarm ist. Lauwarmer Spargel nimmt Marinade deutlich besser auf als kalter.",
+       "Vinaigrette rühren: Senf, Honig, Zitronensaft, Essig, Salz und Pfeffer verrühren. Das Olivenöl in dünnem Strahl einrühren, bis die Sauce leicht bindet. Dann den lauwarmen Spargelsud und die Schalotte unterrühren und kurz ziehen lassen. Abschmecken: Die Sauce darf ruhig eine Spur spritziger sein, weil der milde Spargel sie abrundet.",
+       "Antipasti-Prinzip Marinieren: Den lauwarmen Spargel in eine flache Form legen und mit zwei Dritteln der Vinaigrette beträufeln. Vorsichtig wenden, damit die Köpfe nicht brechen. Mindestens 20 Minuten bei Zimmertemperatur durchziehen lassen. In dieser Zeit wird aus gekochtem Spargel ein echtes Antipasto: Die Säure rundet ab, das Olivenöl trägt das Aroma, und die Stangen schmecken intensiver.",
+       "Tomaten vorbereiten: Die halbierten Kirschtomaten mit einer Prise Salz und einem Teelöffel der restlichen Vinaigrette mischen und 10 Minuten stehen lassen. Das Salz zieht Saft und verstärkt das Tomatenaroma, der Saft wird später Teil der Sauce auf dem Teller.",
+       "Pinienkerne rösten: In einer trockenen Pfanne bei mittlerer Hitze 2 bis 3 Minuten goldbraun rösten, dabei ständig schwenken. Sofort auf einen Teller geben, sonst werden sie bitter.",
+       "Antipasti-Prinzip Anrichten: Den Spargel nicht stapeln, sondern wie auf einer Antipasti-Platte in einer Richtung nebeneinander auf eine große flache Platte legen, die Köpfe leicht versetzt. Die marinierten Tomaten darüber und daneben verteilen, dann Parmesanspäne, Pinienkerne, Schnittlauch und Basilikum darüberstreuen. Zum Schluss die Zitronenschale abreiben, mit der restlichen Vinaigrette beträufeln und etwas Pfeffer darübermahlen.",
+       "Antipasti-Prinzip Kombinieren: Wer eine größere Antipasti-Platte plant, setzt den Spargel als frischen, säuerlichen Gegenspieler zu cremigen und salzigen Komponenten. Burrata in die Mitte legen, Parmaschinken locker falten, Oliven und Artischocken in kleinen Schälchen dazu stellen und Ciabatta oder Focaccia in Stücken dazu reichen. Jede Komponente sollte eigene Aromen haben, aber nicht mehr als zwei davon sehr salzig sein.",
+       "Servieren: Den Salat bei Zimmertemperatur oder leicht gekühlt servieren. Direkt aus dem Kühlschrank schmeckt er flach, weil Kälte das Olivenöl und den Spargel dämpft. Vor dem Essen noch einmal mit etwas Olivenöl und Salz nachwürzen, falls der Spargel viel Marinade aufgenommen hat."
+      ],
+      "tips": [
+       "Antipasti-Tipp Vorbereiten: Spargel und Vinaigrette lassen sich bis zu 1 Tag vorher zubereiten. Den Spargel mariniert im Kühlschrank lagern, aber erst 30 Minuten vor dem Servieren herausnehmen. Tomaten, Kräuter, Käse und Nüsse erst kurz vor dem Anrichten zufügen, damit alles frisch wirkt.",
+       "Antipasti-Tipp Menge: Als Teil einer Antipasti-Platte mit 4 bis 5 weiteren Komponenten reichen etwa 200 g geschälter Spargel pro Person. Als eigenständige Vorspeise kannst du mit 250 g rechnen, als Hauptgericht mit Brot und Schinken oder Burrata mit 300 g.",
+       "Antipasti-Tipp Getränke: Dazu passen ein trockener Silvaner, ein Grauburgunder oder ein Vermentino. Alkoholfrei ist eine Schorle aus Apfelsaft und Mineralwasser mit einem Zweig Zitronenmelisse oder Basilikum gut geeignet.",
+       "Antipasti-Tipp Variationen: Vegetarisch bleibt es mit Burrata oder Ricotta statt Schinken. Vegan wird es mit gerösteten Mandeln, Kapern und einer zusätzlichen Prise Hefeflocken statt Parmesan. Für mehr Frische kannst du ein paar Radieschenscheiben oder Erbsen ergänzen.",
+       "Bei dickem Spargel den Garpunkt mit einem Messer am unteren Ende prüfen: Es soll leicht eindringen, aber noch einen kleinen Widerstand spüren.",
+       "Wenn der Spargel zum Ende der Saison etwas herber schmeckt, die Zuckermenge im Sud leicht erhöhen und die Vinaigrette mit einem Schuss mehr Honig abrunden.",
+       "Reste lassen sich am nächsten Tag mit hartgekochten Eiern und Kartoffeln zu einem sättigenden Salat ausbauen. Am besten dann noch einmal mit Zitrone und Olivenöl abschmecken."
+      ]
+     }
+    },
+    {
+     "slug": "caprese",
+     "title": "Caprese",
+     "image": "/img/muenchen/antipasti/d5.jpg",
+     "restaurants": [
+      {
+       "name": "La Fantasia",
+       "address": "Seeriederstraße 5 81675 München",
+       "lat": 48.1350827,
+       "lon": 11.6025733,
+       "placeId": "ChIJBxW2tuh1nkcRZThWDZu9b2g",
+       "website": "https://www.lafantasiamuenchen.de/",
+       "menuUrl": "https://www.lafantasiamuenchen.de/speisekarte/La-Fantasia-Speisekarte.pdf",
+       "menuName": "Caprese mit Tomaten und Mozzarella",
+       "role": "hauptgericht",
+       "price": 10.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Caprese ist das einfachste und zugleich eines der besten Antipasti: Es braucht nur wenige Zutaten, aber dafür gute Qualität. In dieser Version lernst du, wie du Tomaten und Mozzarella richtig auswählst, schneidest und würzt und wie du daraus eine vollständige Antipasti-Platte für Gäste machst. Das Rezept ist ein eigener, alltagstauglicher Vorschlag, inspiriert von Caprese-Gerichten, wie man sie auf vielen Speisekarten findet.",
+      "prep_minutes": 20,
+      "cook_minutes": 5,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Caprese (Grundrezept)",
+        "items": [
+         "600 g reife Tomaten (z. B. Fleischtomaten, Ochsenherz oder gemischte bunte Tomaten)",
+         "3 Kugeln Mozzarella (je 125 g, alternativ 2 Kugeln Büffelmozzarella à 150 g)",
+         "1 großer Bund frisches Basilikum",
+         "1 TL Meersalz, am besten Flocken wie Maldon",
+         "frisch gemahlener schwarzer Pfeffer"
+        ]
+       },
+       {
+        "group": "Dressing",
+        "items": [
+         "4 EL gutes Olivenöl extra vergine",
+         "1 TL Aceto balsamico oder 1 TL Zitronensaft (optional)",
+         "1 Prise getrockneter Oregano (optional)"
+        ]
+       },
+       {
+        "group": "Zum Ausbauen zur Antipasti-Platte (optional)",
+        "items": [
+         "8 Scheiben Ciabatta oder Baguette",
+         "1 Knoblauchzehe",
+         "2 EL Olivenöl zum Rösten",
+         "100 g gemischte Oliven",
+         "100 g Prosciutto crudo (Rohschinken)",
+         "150 g marinierte Artischockenherzen aus dem Glas",
+         "1 kleine Handvoll Rucola",
+         "einige eingelegte, getrocknete Tomaten in Öl"
+        ]
+       }
+      ],
+      "steps": [
+       "Antipasti-Grundregel vorab: Ein gutes Antipasto lebt von wenigen, sehr guten Zutaten, unterschiedlichen Texturen und einem Gleichgewicht aus frisch, salzig, säuerlich und cremig. Caprese deckt davon schon viel ab: Frische und Säure von der Tomate, Cremigkeit vom Mozzarella, Würze vom Basilikum und Öl.",
+       "Mozzarella rechtzeitig vorbereiten: Die Kugeln aus der Lake nehmen, in ein Sieb legen und mindestens 10 Minuten abtropfen lassen. Anschließend mit Küchenpapier trocken tupfen. So verwässert das Dressing auf dem Teller nicht. Den Mozzarella nicht eiskalt servieren, sondern etwa 15 Minuten bei Zimmertemperatur liegen lassen, dann schmeckt er deutlich milchiger und aromatischer.",
+       "Tomaten auswählen und vorbereiten: Nimm Tomaten, die duften und leicht auf Fingerdruck nachgeben. Sie gehören nicht in den Kühlschrank, weil sie dort Aroma verlieren. Die Tomaten waschen, trocken reiben und den Strunk keilförmig herausschneiden. Dann mit einem scharfen, glatten Messer in etwa 5 mm dicke Scheiben schneiden. Kleine Tomaten kannst du halbieren oder vierteln, das sieht auf einer Platte schön unregelmäßig aus.",
+       "Tomaten kurz würzen: Die Tomatenscheiben auf einer großen Platte leicht überlappend auslegen und mit der Hälfte des Salzes bestreuen. 5 bis 10 Minuten ruhen lassen. Das Salz zieht etwas Saft und intensiviert das Aroma. Den entstandenen Saft kannst du später mit dem Öl als Dressing nutzen, also nicht wegkippen.",
+       "Mozzarella schneiden: Die Kugeln in etwa 7 mm dicke Scheiben schneiden, ohne sie zu quetschen. Am besten verwendest du ein scharfes Messer oder einen Eierschneider. Die Scheiben abwechselnd mit den Tomaten auf der Platte anordnen, entweder als Reihe, als Kreis oder als lockere Schichtung. Für ein rustikaleres Bild kannst du den Mozzarella auch in Stücke zupfen.",
+       "Basilikum und Dressing: Die Blätter vom Stiel zupfen und nur bei Bedarf trocken abtupfen. Nicht hacken, weil sie sonst schnell dunkel werden und bitter schmecken. Große Blätter grob zupfen, kleine ganz lassen. Die Blätter zwischen Tomaten und Mozzarella verteilen. Dann das Olivenöl gleichmäßig darüberträufeln, optional einen Hauch Balsamico oder Zitronensaft ergänzen, das restliche Salz, Pfeffer und eventuell etwas Oregano darüberstreuen.",
+       "Kurz ziehen lassen: Die Caprese 5 bis 10 Minuten bei Raumtemperatur durchziehen lassen. Die Aromen verbinden sich, und das Öl vermischt sich mit dem Tomatensaft. Länger als 30 Minuten solltest du sie nicht stehen lassen, sonst wird die Platte wässrig und das Basilikum welk.",
+       "Zur Antipasti-Platte ausbauen, Teil 1 (Brot): Die Ciabattascheiben in einer Pfanne mit 2 EL Olivenöl bei mittlerer Hitze etwa 2 bis 3 Minuten pro Seite goldbraun rösten. Noch warm mit der halbierten Knoblauchzehe einreiben und leicht salzen. Das ist eine einfache Bruschetta-Basis, auf die man Tomate und Mozzarella direkt legen kann.",
+       "Zur Antipasti-Platte ausbauen, Teil 2 (Begleiter): Ergänze die Caprese um Elemente mit anderen Aromen und Texturen: salziger Prosciutto, säuerlich-milde Artischocken, würzige Oliven, süß-intensive getrocknete Tomaten und etwas bitterer Rucola. Die Artischocken und Tomaten gut abtropfen lassen, damit kein Öl auf der Platte schwimmt.",
+       "Zur Antipasti-Platte ausbauen, Teil 3 (Anrichten): Die Caprese kommt in die Mitte oder auf eine eigene Platte, damit ihr Saft nichts durchweicht. Schinken locker in Falten legen, Oliven in ein Schälchen geben, Brot in einem Körbchen oder direkt daneben platzieren. Alles farblich mischen: Rot, Weiß, Grün, dazu Dunkel von Oliven und Rosa vom Schinken. Die Platte am besten direkt vor dem Servieren fertigstellen und mit Besteck sowie kleinen Tellern auf den Tisch stellen."
+      ],
+      "tips": [
+       "Qualität schlägt Menge: Bei Caprese gibt es nichts zu verstecken. Lieber weniger, dafür aromatische Tomaten der Saison (Sommer bis Frühherbst) und ein gutes Olivenöl verwenden.",
+       "Büffelmozzarella ist cremiger und aromatischer, aber auch weicher und teurer. Normaler Kuhmilch-Mozzarella ist etwas fester und lässt sich leichter schneiden, was für den Alltag völlig in Ordnung ist.",
+       "Im Winter schmecken Tomaten oft fad. Dann hilft es, Cherry- oder Datteltomaten zu nehmen, sie zu halbieren, mit Salz, Olivenöl und einer Prise Zucker ziehen zu lassen und mit Mozzarella-Perlen zu kombinieren.",
+       "Balsamico nur sparsam einsetzen. Eine dicke Balsamico-Creme überdeckt leicht das zarte Aroma. Wer es klassisch mag, lässt ihn ganz weg.",
+       "Für Gäste lässt sich vieles vorbereiten: Mozzarella abtropfen lassen, Brot rösten, Oliven und Artischocken in Schälchen füllen. Tomaten schneiden, salzen und dressieren erst kurz vor dem Servieren.",
+       "Als Hauptgericht für 4 Personen reichen etwa 900 g Tomaten und 5 Kugeln Mozzarella, dazu Brot und ein Glas Weißwein oder Wasser mit Zitrone."
+      ]
+     }
+    },
+    {
+     "slug": "saisonsalat-mit-calamari",
+     "title": "Saisonsalat mit Calamari",
+     "image": "/img/muenchen/antipasti/d6.jpg",
+     "restaurants": [
+      {
+       "name": "Tassilo da Sebastiano",
+       "address": "Balanstraße 34 81669",
+       "lat": 48.1243289,
+       "lon": 11.5961925,
+       "placeId": "ChIJuZHIUU7fnUcRrQD0HN8y4Co",
+       "website": "https://www.tassilo-da-sebastiano.de/",
+       "menuUrl": "https://cdn.prod.website-files.com/66a3b60c44683bb2e4d2160b/68b5dc89ee1be4a6237bddf8_Wochenkarte_v1.pdf",
+       "menuName": "Saisonsalat mit Baby Calamari vom Grill, Antipasti vom Buffet",
+       "role": "hauptgericht",
+       "price": 15.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Ein knackiger Saisonsalat, dazu zarte Baby-Calamari vom Grill und ein kleines Antipasti-Buffet aus mariniertem Gemüse, das sich wunderbar vorbereiten lässt. Die Antipasti schmecken nach ein paar Stunden im Kühlschrank sogar besser, sodass am Serviertag nur noch Salat und Calamari anfallen. Das Rezept ist ein eigener, alltagstauglicher Vorschlag, inspiriert von der italienischen Antipasti-Tradition, wie man sie auch auf Münchner Speisekarten findet.",
+      "prep_minutes": 50,
+      "cook_minutes": 40,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Antipasti 1: Gegrillte Zucchini und Aubergine",
+        "items": [
+         "2 mittelgroße Zucchini (ca. 500 g)",
+         "1 Aubergine (ca. 300 g)",
+         "4 EL Olivenöl zum Bestreichen",
+         "1 TL Salz für die Aubergine",
+         "Für die Marinade: 5 EL Olivenöl, 2 EL Weißweinessig, 1 Knoblauchzehe (fein gehackt), 1 kleine Handvoll Petersilie oder Minze, 1 Prise Chiliflocken, Salz, Pfeffer"
+        ]
+       },
+       {
+        "group": "Antipasti 2: Geröstete Paprika mit Kapern",
+        "items": [
+         "3 Paprika (rot und gelb gemischt)",
+         "1 EL Kapern (abgetropft, grob gehackt)",
+         "1 Knoblauchzehe (in dünnen Scheiben)",
+         "4 EL Olivenöl",
+         "1 EL weißer Balsamico oder Weißweinessig",
+         "1 TL getrockneter Oregano",
+         "Salz, Pfeffer"
+        ]
+       },
+       {
+        "group": "Antipasti 3: Eingelegte Champignons",
+        "items": [
+         "300 g kleine braune Champignons (ganz oder halbiert)",
+         "150 ml Wasser",
+         "100 ml Weißweinessig",
+         "1 TL Salz",
+         "1 TL Zucker",
+         "1 Lorbeerblatt",
+         "5 schwarze Pfefferkörner",
+         "3 Zweige Thymian",
+         "1 Knoblauchzehe (halbiert)",
+         "4 EL Olivenöl"
+        ]
+       },
+       {
+        "group": "Antipasti 4: Tomaten-Mozzarella mit Basilikum",
+        "items": [
+         "250 g Cherrytomaten (halbiert)",
+         "125 g Mini-Mozzarella (Bocconcini), abgetropft",
+         "1 kleine Handvoll Basilikum",
+         "2 EL Olivenöl",
+         "1 TL Balsamico",
+         "Salz, Pfeffer"
+        ]
+       },
+       {
+        "group": "Zum Antipasti-Teller",
+        "items": [
+         "100 g gemischte Oliven",
+         "1 Ciabatta oder Baguette zum Dazureichen"
+        ]
+       },
+       {
+        "group": "Gegrillte Baby-Calamari",
+        "items": [
+         "600 g Baby-Calamari (küchenfertig, gesäubert, ggf. aufgetaut)",
+         "3 EL Olivenöl",
+         "1 Knoblauchzehe (fein gehackt)",
+         "Abrieb und Saft von 1 Bio-Zitrone",
+         "1 Prise Chiliflocken",
+         "1 EL gehackte Petersilie",
+         "Grobes Meersalz, Pfeffer"
+        ]
+       },
+       {
+        "group": "Saisonsalat mit Zitronendressing",
+        "items": [
+         "200 g gemischte Blattsalate (z. B. Eichblatt, Rucola, Feldsalat)",
+         "1 kleiner Radicchio",
+         "1 kleine Fenchelknolle",
+         "6 Radieschen",
+         "½ Salatgurke",
+         "3 EL Zitronensaft",
+         "5 EL Olivenöl",
+         "1 TL mittelscharfer Senf",
+         "1 TL Honig",
+         "Salz, Pfeffer"
+        ]
+       }
+      ],
+      "steps": [
+       "Zeitplan: Die Antipasti 1 bis 3 am besten 2 bis 24 Stunden vorher zubereiten, damit sie durchziehen. Tomaten-Mozzarella, Salat und Calamari kommen erst kurz vor dem Servieren dran.",
+       "Paprika rösten: Den Backofen auf 240 °C Oberhitze oder Grillfunktion vorheizen. Die ganzen Paprika auf ein Blech legen und 25 bis 30 Minuten rösten, dabei einmal wenden, bis die Haut stellenweise schwarz und blasig ist. Heiß in eine Schüssel geben, mit einem Teller abdecken und 10 Minuten ruhen lassen. Dadurch löst sich die Haut leicht.",
+       "Paprika marinieren: Die Paprika häuten, entkernen und in breite Streifen schneiden. Den Saft, der sich in der Schüssel gesammelt hat, durch ein Sieb dazugießen, denn er gibt viel Aroma. Mit Olivenöl, Essig, Knoblauchscheiben, Kapern, Oregano, Salz und Pfeffer vermengen und in ein Glas oder eine Schale füllen.",
+       "Aubergine vorbereiten: Die Aubergine in 1 cm dicke Scheiben schneiden, beidseitig salzen und 15 Minuten ziehen lassen. Das Salz entzieht Wasser und Bitterstoffe, außerdem saugt die Aubergine später weniger Öl auf. Anschließend gründlich mit Küchenpapier trockentupfen.",
+       "Zucchini und Aubergine grillen: Die Zucchini der Länge nach in 1 cm dicke Streifen schneiden. Gemüse beidseitig dünn mit Olivenöl bestreichen. In einer heißen Grillpfanne oder auf dem Grill in Portionen je Seite 3 bis 4 Minuten grillen, bis schöne Grillstreifen entstehen und das Gemüse weich, aber nicht matschig ist. Nicht zu viel auf einmal grillen, sonst dämpft das Gemüse.",
+       "Gemüse marinieren: Olivenöl, Essig, Knoblauch, gehackte Kräuter, Chili, Salz und Pfeffer verrühren. Das gegrillte Gemüse noch warm in die Marinade schichten und wenden, denn warmes Gemüse nimmt die Marinade besonders gut auf. Mindestens 1 Stunde ziehen lassen.",
+       "Champignons einlegen: Wasser, Essig, Salz, Zucker, Lorbeer, Pfefferkörner, Thymian und Knoblauch aufkochen. Die Champignons hineingeben und 5 Minuten bei mittlerer Hitze leise köcheln lassen. Abgießen, gut abtropfen lassen (etwas Sud kann man auffangen) und mit Olivenöl vermengen. Vollständig abkühlen lassen und mindestens 2 Stunden kalt stellen.",
+       "Salatdressing: Zitronensaft, Senf, Honig, Salz und Pfeffer verrühren, das Olivenöl unter Rühren einlaufen lassen. Salate waschen und trockenschleudern. Radicchio in Streifen schneiden, Fenchel und Radieschen fein hobeln, Gurke in Scheiben schneiden. Alles kalt stellen, noch nicht anmachen.",
+       "Calamari marinieren: Die Calamari gut trockentupfen, denn nasse Tiere grillen nicht, sondern kochen. Größere Tuben einmal längs halbieren. Mit Olivenöl, Knoblauch, Zitronenabrieb und Chili vermengen und 15 Minuten marinieren. Noch nicht salzen.",
+       "Tomaten-Mozzarella anrichten: Kurz vor dem Servieren Tomaten und Mozzarella mit Olivenöl, Balsamico, Salz, Pfeffer und gezupftem Basilikum vorsichtig mischen.",
+       "Calamari grillen: Eine Grillpfanne oder den Grill sehr heiß vorheizen. Die Calamari in einer Lage 2 bis 3 Minuten ohne Bewegen grillen, wenden und weitere 1 bis 2 Minuten garen. Sie sind fertig, sobald sie weiß und leicht gebräunt sind. Länger gegrillt werden sie gummiartig. Sofort mit Meersalz, Zitronensaft und Petersilie würzen.",
+       "Anrichten: Den Salat erst jetzt mit dem Dressing anmachen und auf vier Teller verteilen. Die Calamari darauf oder daneben anrichten. Die Antipasti aus dem Kühlschrank nehmen, 15 Minuten temperieren lassen, abtropfen und in kleinen Schalen oder als Buffet-Teller mit Oliven und Brot dazu servieren."
+      ],
+      "tips": [
+       "Antipasti schmecken bei Zimmertemperatur am besten. Kalt verlieren Olivenöl und Gemüse viel Aroma, daher rechtzeitig aus dem Kühlschrank nehmen.",
+       "Aufbewahrung: Gemüse-Antipasti halten sich vollständig mit Öl bedeckt in sauberen Gläsern im Kühlschrank 4 bis 5 Tage. Die Tomaten-Mozzarella-Mischung dagegen immer frisch zubereiten.",
+       "Die Marinade lässt sich variieren: Zitronenschale, frischer Oregano, Rosmarin oder ein Spritzer Rotweinessig geben dem Gemüse jeweils einen anderen Charakter.",
+       "Für das Gemüse-Antipasti eine gleichmäßige Schnittdicke wählen, damit alles gleichzeitig gar wird und Grillstreifen statt Kohle entstehen.",
+       "Weitere Antipasti-Ideen für das Buffet: eingelegte getrocknete Tomaten, Artischockenherzen aus dem Glas, weiße Bohnen mit Salbei, Parmesanspäne oder dünn geschnittener Schinken.",
+       "Wer keinen Grill hat, nimmt eine gusseiserne Pfanne bei höchster Hitze. Ein Fenster öffnen oder die Dunstabzugshaube einschalten, da es etwas raucht.",
+       "Aus Resten der Antipasti lässt sich am nächsten Tag ein Nudelsalat oder ein belegtes Ciabatta machen."
+      ]
+     }
+    },
+    {
+     "slug": "auberginen-parmigiana",
+     "title": "Auberginen-Parmigiana",
+     "image": "/img/muenchen/antipasti/d7.jpg",
+     "restaurants": [
+      {
+       "name": "Mezza Via",
+       "address": "Sternstraße 21 80538 München",
+       "lat": 48.1403943,
+       "lon": 11.5909872,
+       "placeId": "ChIJlbgIn4V1nkcRVUuRrFYjHZk",
+       "website": "https://www.mezzavia.de/",
+       "menuUrl": "https://www.mezzavia.de/speisekarte/",
+       "menuName": "Parmigiana di Melanzane",
+       "role": "hauptgericht",
+       "price": 15.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Diese Parmigiana di Melanzane ist ein alltagstaugliches Rezept ohne Frittieren: Die Auberginen werden im Ofen geröstet und mit Tomatensauce, Mozzarella und Parmesan geschichtet. Ähnliche Gerichte findest du auf vielen Münchner Speisekarten. Das hier ist eine eigene Hausversion, die sich ideal für Antipasti-Tafeln eignet, weil sie sich gut vorbereiten lässt und lauwarm oder bei Zimmertemperatur am besten schmeckt.",
+      "prep_minutes": 30,
+      "cook_minutes": 75,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Geröstete Auberginen",
+        "items": [
+         "1 kg Auberginen (etwa 3 mittelgroße)",
+         "6 EL Olivenöl, nativ extra",
+         "1 TL Salz",
+         "frisch gemahlener Pfeffer"
+        ]
+       },
+       {
+        "group": "Tomatensauce",
+        "items": [
+         "2 EL Olivenöl",
+         "1 kleine Zwiebel, fein gewürfelt",
+         "2 Knoblauchzehen, fein gehackt",
+         "1 Dose (800 g) stückige oder passierte Tomaten",
+         "1 Prise Zucker",
+         "Salz und Pfeffer",
+         "1 kleiner Bund frisches Basilikum"
+        ]
+       },
+       {
+        "group": "Zum Schichten und Überbacken",
+        "items": [
+         "250 g Mozzarella, gut abgetropft",
+         "60 g Parmesan, frisch gerieben",
+         "etwas Olivenöl für die Form",
+         "einige Basilikumblätter"
+        ]
+       },
+       {
+        "group": "Zum Servieren als Antipasti-Teller (optional)",
+        "items": [
+         "1 Ciabatta oder Baguette",
+         "100 g gemischte Oliven",
+         "100 g Prosciutto oder Bresaola",
+         "1 Handvoll Rucola mit Zitronensaft und Olivenöl",
+         "einige marinierte Artischockenherzen"
+        ]
+       }
+      ],
+      "steps": [
+       "Backofen auf 220 °C Ober-/Unterhitze vorheizen und zwei Backbleche mit Backpapier auslegen. Die Auberginen waschen, den Stielansatz entfernen und längs in etwa 1 cm dicke Scheiben schneiden. Für den Antipasto-Einsatz sind gleichmäßige Scheiben wichtig, denn nur so lässt sich die Parmigiana später sauber in Quadrate schneiden.",
+       "Die Scheiben auf den Blechen verteilen, beidseitig mit Olivenöl bestreichen und leicht salzen und pfeffern. Das Öl lieber mit dem Pinsel auftragen als dazugießen, denn Auberginen saugen sonst viel Fett auf und die Parmigiana wird schwer. Ein Vorsalzen mit Wartezeit ist bei heutigen Sorten meist nicht nötig.",
+       "Die Auberginen 20 bis 25 Minuten rösten, nach der Hälfte der Zeit wenden, bis sie goldbraun und ganz weich sind. Sie sollen Farbe haben, aber nicht austrocknen. Das Rösten gibt Aroma und sorgt dafür, dass die Parmigiana später nicht wässrig wird. Die Scheiben kurz abkühlen lassen.",
+       "Während die Auberginen im Ofen sind, die Sauce kochen: Olivenöl in einem Topf erhitzen, Zwiebel darin 4 bis 5 Minuten glasig dünsten und den Knoblauch kurz mitgaren, ohne dass er Farbe nimmt. Tomaten, Zucker, Salz und Pfeffer zugeben und bei mittlerer Hitze 15 bis 20 Minuten leicht einkochen lassen, bis die Sauce cremig und nicht mehr flüssig ist.",
+       "Die Hälfte des Basilikums grob zupfen und in die Sauce rühren. Die Sauce abschmecken. Sie sollte kräftig und eher etwas dicker sein, weil die Auberginen beim Backen noch Flüssigkeit abgeben. Wird sie zu dünn, ein paar Minuten ohne Deckel weiterköcheln.",
+       "Mozzarella in dünne Scheiben schneiden oder zupfen und auf Küchenpapier abtropfen lassen. Das ist ein wichtiger Antipasti-Trick: Trockener Mozzarella schneidet sich später sauberer und läuft nicht aus. Den Ofen auf 200 °C Ober-/Unterhitze herunterschalten.",
+       "Eine Auflaufform (ca. 20 x 25 cm) dünn mit Olivenöl auspinseln. Den Boden mit 3 bis 4 Esslöffeln Sauce bedecken. Darauf eine Lage Auberginen legen, leicht überlappend, dann Sauce, etwas Mozzarella, Parmesan und ein paar Basilikumblätter. So weiterschichten, bis alles aufgebraucht ist. Du kommst auf etwa drei Lagen.",
+       "Die letzte Schicht mit Sauce, Mozzarella und reichlich Parmesan abschließen. Die Schichten leicht andrücken, damit alles kompakt wird. Das erleichtert später das Portionieren für die Antipasti-Platte.",
+       "Die Parmigiana im Ofen auf der mittleren Schiene 30 bis 35 Minuten backen, bis der Rand blubbert und die Oberfläche goldbraun ist. Wenn du mehr Farbe möchtest, gib für die letzten 3 Minuten die Grillfunktion dazu und bleib dabei.",
+       "Wichtig für die Antipasti-Version: Die Form mindestens 20 bis 30 Minuten ruhen lassen. In dieser Zeit zieht die Sauce an, der Käse setzt sich und die Aromen runden sich ab. Warm aus dem Ofen zerfällt die Parmigiana, lauwarm lässt sie sich in saubere Stücke schneiden.",
+       "Zum Servieren als Antipasto in Quadrate von etwa 6 x 6 cm schneiden, mit einem Spatel herausheben und auf kleinen Ttellern oder einer Platte anrichten. Mit frischem Basilikum und einem Tropfen Olivenöl abschließen. Pro Person rechnest du als Vorspeise ein bis zwei Stücke, als Hauptgericht ein Viertel der Form.",
+       "Für die Antipasti-Platte dazu reichen: geröstetes Brot, Oliven, Prosciutto, einen kleinen Rucolasalat mit Zitrone und marinierte Artischocken. Die Parmigiana ist das gehaltvolle Element, daher passt etwas Frisches, Säuerliches und Salziges daneben besonders gut."
+      ],
+      "tips": [
+       "Vorbereiten: Die Parmigiana schmeckt am Tag nach dem Backen oft noch besser. Abgedeckt im Kühlschrank aufbewahren und vor dem Servieren 30 Minuten temperieren lassen, oder 15 Minuten bei 160 °C aufwärmen.",
+       "Antipasti-Timing: Bei einem Menü aus mehreren Antipasti die Parmigiana zuerst backen. Sie braucht Ruhezeit und ist dann lauwarm bis zimmerwarm perfekt, du hast also keinen Stress beim Anrichten.",
+       "Mengen: Als Teil einer größeren Antipasti-Tafel reicht die Form locker für 6 bis 8 Personen. Für 4 Personen als Hauptgericht passt sie genau, dann dazu einen grünen Salat und Brot reichen.",
+       "Schneidetrick: Für saubere Stücke ein scharfes, dünnes Messer verwenden und es zwischen den Schnitten abwischen.",
+       "Geschmack variieren: Eine Prise Chiliflocken in der Sauce, etwas Oregano oder ein Schuss Rotwein geben dem Gericht eine andere Note. Für mehr Tiefe ein Stück Parmesanrinde in der Sauce mitköcheln lassen.",
+       "Vegetarisch: Für eine vegetarische Version einen Parmesan-Ersatz mit mikrobiellem Lab verwenden, denn klassischer Parmigiano Reggiano wird mit tierischem Lab hergestellt."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "edamame",
+   "city": "muenchen",
+   "cityName": "München",
+   "keyword": "edamame rezepte",
+   "variants": [
+    "edamame rezepte"
+   ],
+   "kicker": "Hülsenfrüchte · Frisch im Spätsommer, tiefgekühlt ganzjährig",
+   "title": "Salz, Sushi, Gochujang: Edamame auf Münchner Tellern",
+   "seoTitle": "Edamame Rezepte: Grundrezept und 5 Münchner Varianten",
+   "metaDescription": "Edamame Rezepte: Das Grundrezept für gedämpfte Edamame zum Nachkochen und fünf Gerichte von Münchner Speisekarten, vom Maki bis zur Teigtasche.",
+   "standfirst": "Edamame, also junge grüne Sojabohnen in der Schote, sind in München längst mehr als die Beilage zum Bier oder zum Sushi. Wir zeigen das Grundrezept mit Salz und fünf Gerichte, in denen die Bohnen auf Münchner Karten eine Rolle spielen.",
+   "checkedAt": "2026-12-15",
+   "hero": {
+    "src": "/img/muenchen/edamame/d0.jpg",
+    "alt": "Gedämpfte Edamame mit Salz",
+    "caption": "Gedämpfte Edamame mit Salz."
+   },
+   "base": {
+    "title": "Gedämpfte Edamame mit Salz",
+    "intro": "Edamame werden kurz gegart, mit Salz bestreut und direkt aus der Schote gegessen. Mehr braucht es nicht, und genau deshalb ist das Rezept die Basis für Bowls, Füllungen und Salate.",
+    "yield": "4 Portionen",
+    "prep": 5,
+    "cook": 8,
+    "difficulty": "leicht",
+    "category": "Vorspeise, Snack, Beilage",
+    "cuisine": "Japanisch",
+    "ingredients": [
+     "500 g Edamame in der Schote (frisch oder tiefgekühlt)",
+     "1 l Wasser",
+     "1 EL grobes Meersalz für das Kochwasser",
+     "1 bis 2 TL Flockensalz zum Bestreuen",
+     "1 Bio-Zitrone, nur die Schale (optional)",
+     "1 Prise Chiliflocken (optional)",
+     "Eine Schüssel Eiswasser oder kaltes Wasser zum Abschrecken (optional)"
+    ],
+    "steps": [
+     [
+      "Schoten vorbereiten",
+      "Tiefgekühlte Edamame müssen nicht aufgetaut werden. Frische Schoten unter kaltem Wasser abspülen und die Stielenden bei Bedarf abschneiden."
+     ],
+     [
+      "Wasser salzen",
+      "Das Wasser mit dem groben Salz in einem Topf zum Kochen bringen. Es sollte deutlich gesalzen schmecken, denn das Salz zieht in die Schote ein."
+     ],
+     [
+      "Garen",
+      "Die Edamame ins sprudelnde Wasser geben und 4 bis 5 Minuten kochen. Alternativ im Dämpfeinsatz über kochendem Wasser 6 bis 7 Minuten dämpfen."
+     ],
+     [
+      "Abgießen",
+      "Die Schoten gut abtropfen lassen. Für eine kräftig grüne Farbe kurz in Eiswasser tauchen, für einen warmen Snack direkt weiterverwenden."
+     ],
+     [
+      "Würzen",
+      "Die noch feuchten Schoten mit Flockensalz vermengen, damit es haftet. Nach Belieben etwas Zitronenschale und Chiliflocken darüberstreuen."
+     ],
+     [
+      "Servieren",
+      "In einer Schüssel auf den Tisch stellen, dazu eine zweite Schale für die leeren Schoten. Die Bohnen mit den Zähnen oder den Fingern aus der Schote drücken, die Schote selbst isst man nicht."
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Was sind Edamame?",
+     "Edamame sind unreif geerntete Sojabohnen, die noch in der grünen Schote stecken. Man nennt sie auch junge Sojabohnen oder grüne Sojabohnen. Sie schmecken mild, leicht nussig und haben eine feste, aber zarte Textur."
+    ],
+    [
+     "Wie isst man Edamame richtig?",
+     "Man nimmt die gesalzene Schote zwischen die Finger und drückt die Bohnen mit den Zähnen oder den Fingern heraus. Die Schote ist faserig und bleibt auf dem Teller. In Bowls oder Salaten verwendet man meist die bereits ausgelösten Bohnen."
+    ],
+    [
+     "Wie lange kocht man Edamame?",
+     "Tiefgekühlte Edamame in der Schote brauchen in sprudelndem Salzwasser etwa 4 bis 5 Minuten, frische ein bis zwei Minuten länger. Ausgelöste Bohnen sind oft schon nach 2 bis 3 Minuten fertig. Sie sollten noch leichten Biss haben."
+    ],
+    [
+     "Kann man Edamame roh essen?",
+     "Davon ist abzuraten. Rohe Sojabohnen enthalten Stoffe, die schwer verdaulich sind und erst durch das Erhitzen abgebaut werden. Edamame werden deshalb immer gegart, auch wenn es nur wenige Minuten sind."
+    ],
+    [
+     "Wo bekommt man Edamame in München?",
+     "Tiefgekühlte Edamame gibt es in vielen Supermärkten und in asiatischen Lebensmittelgeschäften, oft in der Schote und ausgelöst. Frische Schoten tauchen im Spätsommer gelegentlich auf Märkten und in Asialäden auf."
+    ],
+    [
+     "Was passt zu Edamame?",
+     "Klassisch sind grobes Salz, Zitrone, Chili oder etwas Sesamöl. Die ausgelösten Bohnen passen zu Reis, Nudeln, Salaten, Suppen und Füllungen, weil sie Farbe und Biss mitbringen, ohne den Geschmack zu dominieren."
+    ]
+   ],
+   "nativeAds": [
+    {
+     "headline": "Edamame werden oft zu lange gekocht: So bleiben sie grün und bissfest",
+     "text": "Vier Minuten, viel Salz im Wasser und ein Bad in Eiswasser. Das Grundrezept im Detail."
+    },
+    {
+     "headline": "Fünf Gerichte, ein Bohnenprinzip: Wie Münchner Köche Edamame einsetzen",
+     "text": "Vom Maki bis zur vietnamesischen Teigtasche. Dazu das Rezept für die einfache Basis."
+    },
+    {
+     "headline": "Was Münchner Speisekarten aus jungen Sojabohnen machen",
+     "text": "Süßkartoffel mit Gochujang, Sushireis-Bowl, Teigtasche: Edamame in München."
+    },
+    {
+     "headline": "Acht Minuten, eine Schüssel: Edamame ohne großen Aufwand",
+     "text": "Schoten kochen, salzen, fertig. So gelingt der Snack, der auch Bowls und Salate aufwertet."
+    },
+    {
+     "headline": "Die Schote essen oder nicht? Was bei Edamame wirklich zählt",
+     "text": "Wie man sie isst, wo man sie kauft und warum man sie nie roh probieren sollte."
+    }
+   ],
+   "dishes": [
+    {
+     "slug": "gedaempfte-edamame-mit-salz",
+     "title": "Gedämpfte Edamame mit Salz",
+     "image": "/img/muenchen/edamame/d1.jpg",
+     "restaurants": [
+      {
+       "name": "IchiBan",
+       "address": "Wasserburger Landstraße 145 81827 München",
+       "lat": 48.1175853,
+       "lon": 11.6911902,
+       "placeId": "ChIJfd5Xsi7gnUcRfrUODEb6Fmc",
+       "website": "https://www.ichiban-munich.de/",
+       "menuUrl": "https://www.ichiban-munich.de/food/",
+       "menuName": "Edamame",
+       "role": "hauptgericht",
+       "price": 5.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=115719&lang=de-DE"
+       }
+      },
+      {
+       "name": "HA Vietnamese Cuisine",
+       "address": "Gollierstraße 39 80339 München",
+       "lat": 48.1355576,
+       "lon": 11.5404389,
+       "placeId": "ChIJHwDK1pjZnUcR-3Wfd-bVuXI",
+       "website": "https://www.ha-vietnamesecuisine.de/",
+       "menuUrl": "https://www.ha-vietnamesecuisine.de/wp-content/uploads/2026/11/Wochenkarte-thit-11.2026.pdf",
+       "menuName": "Edamame (vegan)",
+       "role": "hauptgericht",
+       "price": 5.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      },
+      {
+       "name": "Secret Garden Vegan Sushi",
+       "address": "Heiliggeiststraße 2a 80331 München",
+       "lat": 48.1356677,
+       "lon": 11.5774971,
+       "placeId": "ChIJtfhzszV1nkcRBeh7QXFaiho",
+       "website": "https://secretgarden-muenchen.com",
+       "menuUrl": "https://secretgarden-muenchen.com/#menue",
+       "menuName": "Edamame",
+       "role": "hauptgericht",
+       "price": 6.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Moonlight Restaurant",
+       "address": "Kapuzinerstraße 39 80469 München",
+       "lat": 48.1240318,
+       "lon": 11.5653645,
+       "placeId": "ChIJJzsiyHDfnUcRXFuH6_VBIiY",
+       "website": "https://moonlight-restaurant.de/",
+       "menuUrl": "https://moonlight-restaurant.de/speisekarte/",
+       "menuName": "EDAMAME - Gedämpfte junge Sojabohnen am Zweig, verfeinert mit Meersalz",
+       "role": "beilage",
+       "price": 5.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Komō",
+       "address": "Fraunhoferstraße 17 80469 München",
+       "lat": 48.1302427,
+       "lon": 11.5732075,
+       "placeId": "ChIJF8iuVCzfnUcR7JsDLIMVoko",
+       "website": "https://www.komo-munich.de",
+       "menuUrl": "https://www.komo-munich.de/speisekarte",
+       "menuName": "Edamame",
+       "role": "hauptgericht",
+       "price": 5.0,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "LìXì Restaurant",
+       "address": "Kapuzinerstraße 25b 80337 München",
+       "lat": 48.1262937,
+       "lon": 11.5598261,
+       "placeId": "ChIJZYuAyyDfnUcRR-kGlWIxynw",
+       "website": "https://lixi-restaurant.de/",
+       "menuUrl": "https://lixi-restaurant.de/wp-content/uploads/2024/06/MenuA4-1.pdf",
+       "menuName": "Edamame",
+       "role": "hauptgericht",
+       "price": 5.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=395856&lang=de-DE"
+       }
+      },
+      {
+       "name": "Bi Béo",
+       "address": "Einsteinstraße 113 81675 München",
+       "lat": 48.1359051,
+       "lon": 11.606854,
+       "placeId": "ChIJ6VZdr351nkcR7-c_uteqfAA",
+       "website": "https://www.bi-beo.de/",
+       "menuUrl": "https://www.bi-beo.de/Lunchkarte.pdf",
+       "menuName": "#22 EDAMAME – Junge Sojabohnen mit Meersalz oder Chili",
+       "role": "hauptgericht",
+       "price": 5.5,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/r/bi-beo-reservations-munchen?restref=258804&lang=de-DE&ot_source=Restaurant+website"
+       }
+      },
+      {
+       "name": "Soy Vegan München",
+       "address": "Theresienstraße 93 80333 München",
+       "lat": 48.1520607,
+       "lon": 11.5605175,
+       "placeId": "ChIJQXovlYp1nkcRmJSejq0kFyA",
+       "website": "https://soy-muenchen.com/",
+       "menuUrl": "https://soy-muenchen.com/#menue",
+       "menuName": "Edamame",
+       "role": "hauptgericht",
+       "price": 6.9,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      },
+      {
+       "name": "Ca Go",
+       "address": "Kazmairstraße 31 80339 München",
+       "lat": 48.1344916,
+       "lon": 11.542571,
+       "placeId": "ChIJg4qqeBLZnUcRFKsDqKHu1Eo",
+       "website": "https://cago-restaurant.de",
+       "menuUrl": "https://cago-restaurant.de/wp-content/uploads/2026/02/mittag-cago-02.2026.pdf",
+       "menuName": "Edamame Japanische Sojabohnen / Hymalayasalz",
+       "role": "hauptgericht",
+       "price": 5.9,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=214134&lang=de-DE"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Gedämpfte Edamame mit Meersalz sind ein schneller, veganer Snack oder Auftakt, der in Münchner Asia-Restaurants und Sushi-Läden oft als Vorspeise steht. Dieses Rezept ist eine eigene, alltagstaugliche Version für zuhause, die mit tiefgekühlten wie frischen Schoten gelingt. Unten erfährst du genau, wie lange die Edamame garen, wie das Salz haften bleibt und worauf es bei Edamame-Rezepten wirklich ankommt.",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Edamame",
+        "items": [
+         "800 g Edamame in der Schote (tiefgekühlt oder frisch)",
+         "ca. 1 l Wasser für den Dampftopf",
+         "1 TL Salz für das Dämpfwasser (optional)"
+        ]
+       },
+       {
+        "group": "Zum Würzen",
+        "items": [
+         "1 bis 2 TL Meersalzflocken (z. B. Maldon oder grobes Meersalz, leicht zerrieben)"
+        ]
+       },
+       {
+        "group": "Optional zum Variieren",
+        "items": [
+         "1 Prise Chiliflocken",
+         "1 TL geröstete Sesamsamen",
+         "1 Spritzer Zitronensaft oder etwas abgeriebene Bio-Zitronenschale",
+         "einige Tropfen geröstetes Sesamöl"
+        ]
+       }
+      ],
+      "steps": [
+       "Vorbereitung und Einkauf: Für Edamame-Rezepte eignen sich sowohl frische als auch tiefgekühlte Schoten. In Deutschland bekommst du Edamame meist tiefgekühlt im Asia-Laden oder im Supermarkt, frische gibt es im Sommer und Frühherbst seltener. Tiefgekühlte Ware ist bereits vorgegart oder blanchiert und muss nicht aufgetaut werden. Achte darauf, dass die Schoten fest, grün und ohne Gefrierbrand sind.",
+       "Schoten kurz abspülen: Gib die Edamame in ein Sieb und spüle sie kurz unter kaltem Wasser ab. Bei frischer Ware entfernst du dabei Erde und lose Stielreste. Tiefgekühlte Schoten spülst du nur kurz ab, damit Eiskristalle verschwinden. Lass sie anschließend kurz abtropfen.",
+       "Dämpfer vorbereiten: Fülle einen Topf etwa 2 bis 3 cm hoch mit Wasser, gib bei Wunsch 1 TL Salz dazu und setze einen Dämpfeinsatz darauf. Das Wasser darf den Boden des Einsatzes nicht berühren. Hast du keinen Dämpfeinsatz, nimm ein Metallsieb, das fest im Topfrand hängt, und setze einen Deckel darauf. Bring das Wasser bei geschlossenem Deckel zum kräftigen Kochen.",
+       "Edamame dämpfen: Verteile die Schoten locker im Dämpfeinsatz, am besten nicht höher als 5 bis 6 cm, damit der Dampf überall hinkommt. Bei großen Mengen dämpfst du in zwei Portionen. Schließe den Deckel und dämpfe tiefgekühlte Edamame 6 bis 8 Minuten, frische 5 bis 7 Minuten bei mittlerer bis starker Hitze. Der Dampf soll stetig austreten, das Wasser darf aber nicht komplett verkochen.",
+       "Garprobe machen: Nimm nach 6 Minuten eine Schote heraus, lass sie kurz abkühlen und drücke eine Bohne heraus. Sie sollte leuchtend grün sein, weich und zart, aber mit leichtem Biss. Schmecken die Bohnen noch mehlig oder grasig, dämpfe 1 bis 2 Minuten weiter. Werden sie gräulich-olivgrün und matschig, waren sie zu lange im Dampf.",
+       "Abtropfen lassen: Nimm den Einsatz vom Topf und lass die Schoten 30 Sekunden abdampfen. Überschüssiges Wasser schwächt das Salz, aber eine leichte Restfeuchte ist gewollt, weil das Salz daran haftet. Schüttle die Edamame dafür kurz im Sieb oder tupfe sie mit einem Küchentuch leicht ab.",
+       "Mit Meersalz würzen: Gib die noch heißen Edamame in eine große Schüssel und streue 1 TL Meersalzflocken darüber. Schwenke die Schüssel kräftig oder wende die Schoten mit zwei Löffeln, bis das Salz gleichmäßig haftet. Probiere eine Schote und gib bei Bedarf bis zu 1 weiteren TL Salz dazu. Da man beim Essen vor allem die Schotenaußenseite schmeckt, darf die Salzschicht ruhig sichtbar sein.",
+       "Optional verfeinern: Für eine mildere Variante lässt du es beim Meersalz. Für mehr Aroma gibst du Chiliflocken, Sesam, einen Spritzer Zitronensaft oder wenige Tropfen geröstetes Sesamöl dazu. Würze mit diesen Zutaten erst nach dem Salzen und vermische alles kurz, damit die Schoten nicht nass und schlapp werden.",
+       "Servieren und essen: Richte die Edamame warm oder lauwarm in einer Schale an und stelle eine zweite, leere Schale für die Schoten bereit. Die Schoten selbst isst man nicht: Man nimmt sie in die Finger, zieht sie zwischen den Zähnen durch oder drückt die Bohnen mit den Lippen heraus und leckt dabei das Salz ab. Die Edamame schmecken am besten frisch gedämpft, lassen sich aber auch kalt genießen."
+      ],
+      "tips": [
+       "Salze die Edamame immer, solange sie heiß sind. Dann haftet das Salz am besten an der Schote und die Bohnen nehmen dezent Würze auf.",
+       "Zerreibe grobe Salzkristalle kurz zwischen den Fingern oder im Mörser. Feinere Flocken bleiben besser haften und verteilen sich gleichmäßiger.",
+       "Hast du keinen Dämpfer, kannst du die Edamame auch 4 bis 5 Minuten in kräftig gesalzenem Wasser (ca. 1 EL Salz auf 1 l) kochen. Das Aroma wird dabei etwas wässriger, die Würze dringt aber gut in die Schote ein.",
+       "Eine Mikrowellen-Variante: Gib die Edamame mit 2 EL Wasser in eine abgedeckte, mikrowellengeeignete Schale und erhitze sie bei 800 Watt etwa 4 bis 5 Minuten. Danach abtropfen lassen und salzen.",
+       "Reste kannst du im Kühlschrank in einer verschlossenen Dose 1 bis 2 Tage aufbewahren. Iss sie kalt oder erwärme sie kurz im Dampf. Die ausgelösten Bohnen passen auch in Salate, Bowls oder Reisgerichte.",
+       "Für Gäste, die keine Schoten ausdrücken mögen, kannst du zusätzlich geschälte Edamame-Bohnen dämpfen, kurz salzen und als Topping für Reis oder Salat verwenden."
+      ]
+     }
+    },
+    {
+     "slug": "yakitori-haehnchen-sushireis-bowl-mit-edamame",
+     "title": "Yakitori-Hähnchen-Sushireis-Bowl mit Edamame",
+     "image": "/img/muenchen/edamame/d2.jpg",
+     "restaurants": [
+      {
+       "name": "Kyo Asian Fusion & Sushi Bar",
+       "address": "Bahnhofstraße 3a 82166 Gräfelfing",
+       "lat": 48.1164761,
+       "lon": 11.434068,
+       "placeId": "ChIJXw0pItXXnUcRhqkswKbgfkk",
+       "website": "https://kyo-asianfusion.de/",
+       "menuUrl": "https://kyo-asianfusion.de/mittagskarte/",
+       "menuName": "Yaki Sushireis Bowls mit Yakitori-Hähnchen, eingelegtem Saisongemüse, gedämpften Edamame mit Seeaal Sauce",
+       "role": "hauptgericht",
+       "price": 12.0,
+       "seenAt": "2026-12-15",
+       "weekly": true,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Diese Bowl verbindet lackiertes Yakitori-Hähnchen, lauwarmen Sushireis, knackig eingelegtes Gemüse und gedämpfte Edamame. Sie ist von asiatischen Speisekarten inspiriert, aber ein eigenes Rezept für die Alltagsküche. Den größten Raum nimmt die Edamame-Zubereitung ein, denn mit Salzwasser, Dampf und einem schnellen Finish werden sie wirklich gut.",
+      "prep_minutes": 30,
+      "cook_minutes": 30,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Sushireis",
+        "items": [
+         "300 g Sushireis",
+         "360 ml Wasser zum Kochen (zusätzlich Wasser zum Waschen)",
+         "3 EL Reisessig",
+         "1 EL Zucker",
+         "1 TL Salz"
+        ]
+       },
+       {
+        "group": "Edamame (gedämpft oder gekocht)",
+        "items": [
+         "400 g Edamame in der Schale, tiefgekühlt (oder 250 g bereits ausgelöste Edamame)",
+         "2 l Wasser zum Kochen, alternativ ca. 3 cm Wasser im Dämpftopf",
+         "1 EL Salz (ca. 20 g) für das Kochwasser, bei Dampfgaren 1 TL zum Mischen",
+         "1 Knoblauchzehe, fein gerieben",
+         "1 TL geröstetes Sesamöl",
+         "1 Prise Chiliflocken",
+         "1 TL Sesam, geröstet",
+         "Meersalzflocken zum Bestreuen",
+         "Abrieb von 1/2 Bio-Limette oder Bio-Zitrone"
+        ]
+       },
+       {
+        "group": "Yakitori-Hähnchen",
+        "items": [
+         "600 g Hähnchenschenkelfilet ohne Haut (oder Hähnchenbrust)",
+         "1 EL neutrales Öl zum Braten",
+         "5 EL Sojasauce",
+         "4 EL Mirin",
+         "2 EL Sake oder Wasser",
+         "2 EL Zucker oder brauner Zucker",
+         "1 Knoblauchzehe, fein gehackt",
+         "1 Stück Ingwer (ca. 1 cm), fein gerieben",
+         "1 TL Speisestärke, in 1 EL kaltem Wasser angerührt"
+        ]
+       },
+       {
+        "group": "Eingelegtes Gemüse (Quick Pickles)",
+        "items": [
+         "1 kleine Gurke",
+         "2 Karotten",
+         "6 Radieschen",
+         "100 ml Reisessig",
+         "100 ml Wasser",
+         "2 EL Zucker",
+         "1 TL Salz"
+        ]
+       },
+       {
+        "group": "Sauce und Topping",
+        "items": [
+         "3 EL Mayonnaise",
+         "1 EL Sriracha (nach Schärfe anpassen)",
+         "1 TL Sojasauce",
+         "1 TL Limettensaft",
+         "2 Frühlingszwiebeln, in feinen Ringen",
+         "1 Blatt Nori, in feinen Streifen (optional)",
+         "1 EL geröstete Sesamsamen"
+        ]
+       }
+      ],
+      "steps": [
+       "Gemüse einlegen: Essig, Wasser, Zucker und Salz in einem kleinen Topf erwärmen, bis sich Zucker und Salz gelöst haben. Die Mischung nicht kochen. Gurke und Karotten in dünne Stifte oder Scheiben schneiden, Radieschen in feine Scheiben hobeln. Alles in ein Glas oder eine Schüssel geben, mit der lauwarmen Lake übergießen und mindestens 30 Minuten ziehen lassen. Das geht gut schon am Vortag.",
+       "Reis waschen: Den Sushireis in einer Schüssel mit kaltem Wasser durchkneten und das trübe Wasser abgießen. Das 4- bis 5-mal wiederholen, bis das Wasser fast klar ist. Den Reis in einem Sieb 10 Minuten abtropfen lassen.",
+       "Reis kochen: Reis und 360 ml Wasser in einen Topf mit gutem Deckel geben und 10 Minuten quellen lassen. Aufkochen, dann bei kleinster Hitze zugedeckt 12 Minuten garen. Den Herd ausschalten und den Reis weitere 10 Minuten zugedeckt ruhen lassen. Den Deckel in dieser Zeit nicht abnehmen.",
+       "Reis würzen: Essig, Zucker und Salz verrühren, bis sich alles gelöst hat. Den heißen Reis in eine breite Schüssel geben, die Würzmischung darüberträufeln und mit einem Spatel in schneidenden Bewegungen unterheben, nicht rühren. Mit einem Tuch abgedeckt lauwarm halten.",
+       "Yakitori-Sauce ansetzen: Sojasauce, Mirin, Sake oder Wasser, Zucker, Knoblauch und Ingwer in einer kleinen Schüssel verrühren.",
+       "Hähnchen braten: Das Fleisch trocken tupfen und in mundgerechte Stücke von etwa 2,5 cm schneiden. Öl in einer großen Pfanne erhitzen und das Hähnchen bei mittelhoher Hitze 5 bis 6 Minuten rundum goldbraun braten. Nicht zu viel auf einmal in die Pfanne geben, sonst kocht das Fleisch statt zu bräunen.",
+       "Glasieren: Die Hitze reduzieren, die Sauce zugeben und 3 bis 4 Minuten einkochen lassen, bis sie sämig wird. Die angerührte Stärke einrühren und 30 Sekunden köcheln lassen, bis die Sauce glänzt und am Fleisch haftet. Das Hähnchen im Topf oder in der Pfanne warm halten.",
+       "Edamame, Variante A (Kochen): 2 l Wasser mit 1 EL Salz zum Kochen bringen. Die gefrorenen Edamame in der Schale direkt aus dem Gefrierfach hineingeben. Sobald das Wasser wieder sprudelt, 4 bis 5 Minuten garen. Ausgelöste Edamame brauchen nur 2 bis 3 Minuten. Die Bohnen sollen leuchtend grün und bissfest sein und sich leicht aus der Schale drücken lassen. Im Sieb abgießen und gut abtropfen lassen.",
+       "Edamame, Variante B (Dämpfen, mein Favorit): Etwa 3 cm Wasser in einem Topf aufkochen und einen Dämpfeinsatz hineinstellen. Das Wasser darf den Boden des Einsatzes nicht berühren. Die Edamame einlegen, zugedeckt 6 bis 7 Minuten dämpfen und zwischendurch kurz probieren. Gedämpft bleiben Aroma und Biss besser erhalten, und die Bohnen werden nicht wässrig. Anschließend mit 1 TL Salz in einer Schüssel schwenken.",
+       "Edamame würzen: Die noch heißen, abgetropften Edamame mit Sesamöl, geriebenem Knoblauch, Chiliflocken und Limettenabrieb vermengen. 1 Minute durchziehen lassen, damit die Aromen an der Schale haften. Mit Meersalzflocken und Sesam bestreuen. Für die Bowl einen Teil der Bohnen aus der Schale lösen (etwa eine Handvoll pro Person) und den Rest in der Schale als Snack am Tisch reichen.",
+       "Sauce rühren: Mayonnaise, Sriracha, Sojasauce und Limettensaft glatt verrühren. Bei Bedarf mit 1 TL Wasser dünnflüssiger machen, sodass sie sich in Streifen über die Bowl ziehen lässt.",
+       "Anrichten: Das Gemüse abtropfen lassen. Den lauwarmen Reis auf 4 tiefe Schalen verteilen. Hähnchen, Pickles und ausgelöste Edamame nebeneinander darauf anrichten. Mit der Sauce beträufeln und mit Frühlingszwiebeln, Sesam und Nori bestreuen. Die Edamame in der Schale separat dazustellen."
+      ],
+      "tips": [
+       "Tiefgekühlte Edamame sind praktisch immer eine gute Wahl. Sie werden direkt nach der Ernte blanchiert und schockgefrostet und sind oft aromatischer als lange gelagerte Frischware. Nicht vorher auftauen, sondern direkt ins kochende Wasser oder in den Dampf geben.",
+       "Salz ist beim Kochen entscheidend. Etwa 10 g pro Liter Wasser sind ideal, denn die Schale nimmt Salz auf, und die Bohnen schmecken schon beim Abziehen gewürzt. Zusätzlich beim Anrichten mit Salzflocken finishen.",
+       "Nicht zu lange garen: Überkochte Edamame werden mehlig und verlieren die grüne Farbe. Ab der 3. Minute probieren. Die Bohnen sollten noch leichten Biss haben.",
+       "Die Schale der Edamame isst man nicht. Man nimmt die Schote in den Mund, streift die Bohnen mit den Zähnen heraus und legt die leere Hülle zur Seite. Eine Extraschale für die Schalen auf dem Tisch ist praktisch.",
+       "Edamame-Varianten: Statt Sesamöl und Limette passen auch Zitronensalz mit Pfeffer, Knoblauch-Butter mit Chili, Togarashi-Gewürz oder ein Spritzer Sojasauce mit Honig. Für eine vegetarische Bowl kann man den Anteil an Edamame verdoppeln und das Hähnchen durch gebratenen Tofu ersetzen.",
+       "Den Reis lauwarm servieren. Zu heißer Reis macht das Gemüse weich, zu kalter Reis wird hart und klebt nicht mehr richtig.",
+       "Meal Prep: Pickles, Sauce und Yakitori-Sauce lassen sich 2 bis 3 Tage im Voraus zubereiten. Edamame und Reis sollten frisch gemacht werden, gekochte Edamame halten sich gekühlt aber 1 Tag als Bowl-Zutat.",
+       "Glutenfrei wird die Bowl, wenn man Tamari statt Sojasauce verwendet und auf glutenfreie Sriracha achtet. Soja und Sesam sind Allergene."
+      ]
+     }
+    },
+    {
+     "slug": "violette-suesskartoffel-mit-edamame-und-gochujang-vinaigrette",
+     "title": "Violette Süßkartoffel mit Edamame und Gochujang-Vinaigrette",
+     "image": "/img/muenchen/edamame/d3.jpg",
+     "restaurants": [
+      {
+       "name": "MUN - Modern Cuisine",
+       "address": "Innere Wiener Straße 18 81667 München",
+       "lat": 48.1331713,
+       "lon": 11.5930323,
+       "placeId": "ChIJDVO8rIB1nkcRyBe-znfKU74",
+       "website": "https://munrestaurant.de/",
+       "menuUrl": "https://munrestaurant.de/wp-content/uploads/2024/10/mun-a-la-carte-menu-autumn-2024.pdf",
+       "menuName": "Violette Süßkartoffel / Edamame, Granatapfel, Kräutersaitlinge / Gochujang-Vinaigrette",
+       "role": "hauptgericht",
+       "price": null,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {}
+      }
+     ],
+     "recipe": {
+      "intro": "Ofengebackene violette Süßkartoffeln treffen auf knackige Edamame, saftige Granatapfelkerne und eine scharf-süß-säuerliche Gochujang-Vinaigrette. Das Gericht ist von Kombinationen inspiriert, wie man sie auf modernen Münchner Speisekarten findet, und ist eine eigene, alltagstaugliche Version für zu Hause. Der Schwerpunkt liegt auf den Edamame: Sie werden richtig gegart, eiskalt abgeschreckt und kurz mit Knoblauch und Limette in der Pfanne geschwenkt.",
+      "prep_minutes": 30,
+      "cook_minutes": 45,
+      "difficulty": "leicht",
+      "ingredients": [
+       {
+        "group": "Violette Süßkartoffeln",
+        "items": [
+         "4 mittelgroße violette Süßkartoffeln (ca. 1 kg)",
+         "2 EL neutrales Öl (z. B. Rapsöl)",
+         "1 TL Meersalz",
+         "frisch gemahlener Pfeffer"
+        ]
+       },
+       {
+        "group": "Edamame (Hauptkomponente)",
+        "items": [
+         "600 g Edamame in der Schote, tiefgekühlt (ergibt ca. 250 g Bohnenkerne), alternativ 250 g bereits ausgelöste TK-Edamame",
+         "2 l Wasser zum Kochen",
+         "20 g Salz fürs Kochwasser (1 %)",
+         "1 großes Gefäß Eiswasser zum Abschrecken",
+         "1 EL neutrales Öl zum Anbraten",
+         "1 Knoblauchzehe, fein gehackt",
+         "1 TL geröstetes Sesamöl",
+         "1 Spritzer Limettensaft",
+         "1 Prise Flockensalz"
+        ]
+       },
+       {
+        "group": "Kräutersaitlinge",
+        "items": [
+         "300 g Kräutersaitlinge",
+         "1 EL neutrales Öl",
+         "2 Zweige Thymian",
+         "1 EL Sojasauce",
+         "1 TL Ahornsirup"
+        ]
+       },
+       {
+        "group": "Gochujang-Vinaigrette",
+        "items": [
+         "2 EL Gochujang (koreanische Chilipaste)",
+         "3 EL Reisessig",
+         "2 EL Sojasauce",
+         "1 EL Ahornsirup oder Honig",
+         "1 TL geröstetes Sesamöl",
+         "4 EL neutrales Öl",
+         "1 kleine Knoblauchzehe, gerieben",
+         "1 TL frisch geriebener Ingwer",
+         "2–3 EL Wasser zum Verdünnen"
+        ]
+       },
+       {
+        "group": "Zum Anrichten",
+        "items": [
+         "1 Granatapfel (ca. 150 g Kerne)",
+         "2 Frühlingszwiebeln, in feinen Ringen",
+         "2 EL geröstete Sesamsamen",
+         "1 Handvoll Koriander oder glatte Petersilie",
+         "1 Limette, in Spalten"
+        ]
+       }
+      ],
+      "steps": [
+       "Backofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen. Süßkartoffeln gründlich waschen, trocken reiben und der Länge nach halbieren. Die Schnittflächen mit Öl bestreichen, salzen und pfeffern. Mit der Schnittfläche nach unten auf ein Blech mit Backpapier legen.",
+       "Süßkartoffeln 35–45 Minuten backen, bis sie sich mit einem Messer mühelos einstechen lassen und die Unterseite leicht karamellisiert ist. Im Ofen backen statt kochen erhält die violette Farbe besser und gibt ein intensiveres Aroma.",
+       "Vinaigrette: Gochujang, Reisessig, Sojasauce, Ahornsirup, Sesamöl, Knoblauch und Ingwer in einer Schüssel glatt rühren. Das neutrale Öl unter Rühren einarbeiten und mit 2–3 EL Wasser auf die Konsistenz von flüssigem Honig bringen. Abschmecken: Sie sollte scharf, süß und deutlich säuerlich sein, da sie gegen die süßen Kartoffeln bestehen muss. Bei Bedarf mit etwas mehr Essig oder Sirup nachjustieren.",
+       "Edamame kochen: Das Wasser in einem großen Topf mit 20 g Salz aufkochen. Die Edamame direkt aus dem Tiefkühler in das sprudelnde Wasser geben, ohne sie vorher aufzutauen. Schoten brauchen 4–5 Minuten, bereits ausgelöste Bohnen nur 2–3 Minuten. Zur Probe eine Schote herausnehmen und eine Bohne essen: Sie soll weich, aber noch bissfest sein und nicht mehehlig schmecken.",
+       "Edamame abschrecken: Sofort abgießen und 1–2 Minuten in das Eiswasser geben. So stoppt der Garprozess, die Bohnen bleiben leuchtend grün und knackig. Danach gut abtropfen lassen und mit einem Küchentuch trocken tupfen, damit sie später in der Pfanne nicht spritzen.",
+       "Edamame auslösen: Die Schote an einem Ende leicht zusammendrücken, dann springen die Bohnen meist von selbst heraus. Die leeren Schoten wegwerfen, sie werden nicht gegessen. Für 600 g Schoten braucht man etwa 10 Minuten, am besten nebenbei, während die Kartoffeln im Ofen sind. Die Bohnenkerne bis zum Braten abgedeckt beiseitestellen.",
+       "Edamame anbraten: 1 EL Öl in einer Pfanne bei mittlerer bis hoher Hitze erhitzen. Die Edamame 2–3 Minuten schwenken, bis sie an einigen Stellen leicht Farbe nehmen. Den Knoblauch zugeben und nur etwa 30 Sekunden mitbraten, damit er nicht bitter wird. Die Pfanne vom Herd ziehen, Sesamöl, Limettensaft und Flockensalz unterrühren. Das Sesamöl kommt erst am Ende dazu, weil es bei hoher Hitze verbrennt und bitter wird.",
+       "Kräutersaitlinge vorbereiten: Die Pilze putzen, ohne sie zu waschen, und in 1,5 cm dicke Scheiben schneiden. Die Schnittflächen mit einem Messer rautenförmig leicht einritzen. In einer heißen Pfanne mit 1 EL Öl 3–4 Minuten pro Seite kräftig anbraten, bis sie goldbraun sind. Thymian zugeben, am Ende mit Sojasauce und Ahornsirup ablöschen und kurz glasieren.",
+       "Granatapfel entkernen: Den Granatapfel halbieren und mit der Schnittfläche nach unten über einer Schüssel kräftig mit einem Holzlöffel auf die Schale klopfen, bis die Kerne herausfallen. Weiße Häutchen aussortieren.",
+       "Anrichten: Die Süßkartoffelhälften auf Teller setzen und die Schnittflächen mit einer Gabel leicht eindrücken. Die Edamame, die Saitlinge und die Granatapfelkerne darauf verteilen. Die Vinaigrette darüberträufeln und mit Frühlingszwiebeln, Sesam und Kräutern bestreuen. Mit Limettenspalten servieren."
+      ],
+      "tips": [
+       "Edamame-Menge: Rechne bei Schoten mit etwa 40 % ausgelöstem Ertrag. 600 g Schoten ergeben rund 250 g Bohnen. Wer Zeit sparen will, nimmt bereits ausgelöste TK-Edamame, die müssen nur kurz gegart werden.",
+       "Das Kochwasser für Edamame sollte wirklich gut gesalzen sein (ca. 1 %). Die Bohnen nehmen dadurch gleichmäßig Würze an. Nachsalzen am Ende gelingt bei der festen Schale schlechter.",
+       "Nicht zu lange kochen: Übergarte Edamame werden grau-grün und mehlig. Im Zweifel lieber eine Minute früher abgießen, sie garen im Eiswasser und in der Pfanne noch nach.",
+       "Aus Resten wird ein Snack: Übrige gekochte Edamame in der Schote mit Flockensalz und etwas Chiliflocken mischen und kalt essen. Gekochte, ausgelöste Bohnen halten sich abgedeckt im Kühlschrank 2 Tage und passen in Salate oder Bowls.",
+       "Die Vinaigrette lässt sich bis zu 5 Tage vorher zubereiten und hält sich im Kühlschrank gut. Vor dem Servieren gut durchschütteln. Gochujang-Marken unterscheiden sich stark in der Schärfe, daher erst mit weniger starten.",
+       "Violette Süßkartoffeln sind oft trockener und fester als orangefarbene. Falls sie beim Servieren zu trocken wirken, einen Löffel Vinaigrette oder etwas Olivenöl direkt in die aufgedrückte Schnittfläche geben.",
+       "Für eine vegane Variante ist das Rezept bereits geeignet, wenn du Ahornsirup statt Honig nimmst und die Inhaltsstoffe deiner Gochujang-Paste prüfst. Für mehr Protein passen gebratener Tofu oder ein weich gekochtes Ei dazu.",
+       "Kräutersaitlinge kannst du durch Champignons, Kräuterseitlinge in Stücken oder Austernpilze ersetzen."
+      ]
+     }
+    },
+    {
+     "slug": "spicy-thunfisch-maki-mit-edamame",
+     "title": "Spicy-Thunfisch-Maki mit Edamame",
+     "image": "/img/muenchen/edamame/d4.jpg",
+     "restaurants": [
+      {
+       "name": "Koi",
+       "address": "Wittelsbacherplatz 1 80333 München",
+       "lat": 48.1431716,
+       "lon": 11.5754942,
+       "placeId": "ChIJnUSq6_J1nkcRRXo0Cz9qHEY",
+       "website": "https://www.koi-restaurant.de/",
+       "menuUrl": "https://www.koi-restaurant.de/wp-content/uploads/koi-restaurant-dinner-de.pdf",
+       "menuName": "SPICY TUNA MAKI (8 Stk.) mit Edamame, Bluefin Tuna, Sesam, Chili, Ingwer, Knoblauch",
+       "role": "hauptgericht",
+       "price": 22,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=97650&lang=de-DE"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Diese Uramaki mit scharfem Thunfisch und cremiger Edamame-Füllung gelingen auch ohne Sushi-Profi-Erfahrung. Dazu gibt es Edamame in Schoten, die in Chili, Ingwer und Knoblauch geschwenkt werden. Das Rezept ist eine eigene, alltagstaugliche Interpretation, inspiriert von Gerichten, wie man sie auf Münchner Speisekarten findet.",
+      "prep_minutes": 50,
+      "cook_minutes": 25,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Sushireis",
+        "items": [
+         "300 g Sushireis",
+         "360 ml Wasser (zum Kochen)",
+         "50 ml Reisessig",
+         "1 EL Zucker",
+         "1 TL Salz"
+        ]
+       },
+       {
+        "group": "Spicy Thunfisch",
+        "items": [
+         "300 g Thunfisch in Sushi-Qualität (z. B. Gelbflossen-Thunfisch, Rücken- oder Saku-Block)",
+         "3 EL japanische Mayonnaise (ersatzweise normale Mayonnaise)",
+         "1 bis 2 TL Sriracha oder Chilisauce, nach Schärfe",
+         "1 TL geröstetes Sesamöl",
+         "1 TL Limettensaft",
+         "1 Frühlingszwiebel, in feinen Ringen",
+         "1 Prise Salz"
+        ]
+       },
+       {
+        "group": "Edamame-Creme für die Füllung",
+        "items": [
+         "150 g geschälte Edamame (TK, aufgetaut)",
+         "1 TL helles Sesamöl oder Olivenöl",
+         "1 TL Sojasauce",
+         "1 TL Limettensaft",
+         "1 TL frisch geriebener Ingwer",
+         "1 bis 2 EL Wasser, nach Bedarf",
+         "1 Prise Chiliflocken",
+         "Salz nach Geschmack"
+        ]
+       },
+       {
+        "group": "Maki",
+        "items": [
+         "4 Nori-Blätter (ganze Blätter)",
+         "1/2 Salatgurke, in dünnen Streifen",
+         "3 EL heller Sesam (geröstet)",
+         "1 EL schwarzer Sesam (optional)",
+         "Schüssel mit Wasser und 1 Schuss Reisessig zum Befeuchten der Hände",
+         "Frischhaltefolie und Bambusmatte"
+        ]
+       },
+       {
+        "group": "Edamame in Schoten mit Chili, Ingwer und Knoblauch",
+        "items": [
+         "500 g Edamame in Schoten (TK oder frisch)",
+         "2 l Wasser und 2 EL Salz zum Kochen",
+         "2 EL neutrales Öl (z. B. Raps- oder Erdnussöl)",
+         "2 Knoblauchzehen, in feinen Scheiben",
+         "1 walnussgroßes Stück Ingwer (ca. 20 g), in feinen Streifen",
+         "1 rote Chilischote, in dünnen Ringen",
+         "1 EL Sojasauce",
+         "1 TL geröstetes Sesamöl",
+         "1 TL Limettensaft",
+         "1 EL Sesam",
+         "Flockensalz zum Bestreuen"
+        ]
+       },
+       {
+        "group": "Zum Servieren",
+        "items": [
+         "Sojasauce",
+         "Eingelegter Ingwer (Gari)",
+         "Wasabi nach Belieben"
+        ]
+       }
+      ],
+      "steps": [
+       "Reis vorbereiten: Den Sushireis in einer Schüssel unter kaltem Wasser so lange waschen und abgießen, bis das Wasser fast klar ist (ca. 4 bis 6 Durchgänge). Dann 10 Minuten abtropfen lassen. Mit 360 ml Wasser in einen Topf geben, aufkochen, zugedeckt bei kleinster Hitze 10 bis 12 Minuten garen und ohne Deckel zu heben weitere 10 Minuten ruhen lassen.",
+       "Essigmischung anrühren: Reisessig, Zucker und Salz verrühren, bis sich alles gelöst hat. Den warmen Reis in eine flache Schüssel geben, die Mischung darüberträufeln und mit einem Spatel in schneidenden Bewegungen unterheben, nicht drücken oder rühren. Den Reis abgedeckt mit einem feuchten Tuch auf Raumtemperatur abkühlen lassen.",
+       "Edamame-Creme zubereiten (Füllung): Die aufgetauten, geschälten Edamame in kochendem Salzwasser 2 Minuten erhitzen, abgießen und kurz abschrecken. Mit Öl, Sojasauce, Limettensaft, Ingwer und Chiliflocken pürieren oder im Mörser zerstampfen. Wasser esslöffelweise zugeben, bis eine streichfähige, leicht stückige Creme entsteht. Mit Salz abschmecken und beiseitestellen. Sie sollte eher fest als flüssig sein, damit die Rolle nicht durchweicht.",
+       "Thunfisch würzen: Den Thunfisch mit einem sehr scharfen Messer zuerst in Scheiben, dann in kleine Würfel (ca. 5 mm) schneiden. Mayonnaise, Sriracha, Sesamöl, Limettensaft und Salz verrühren, Thunfisch und Frühlingszwiebel vorsichtig untermengen. Bis zum Rollen kühl stellen und nicht zu lange ziehen lassen, damit der Fisch frisch bleibt.",
+       "Bambusmatte mit Frischhaltefolie umwickeln. Ein Nori-Blatt mit der glatten Seite nach unten darauflegen. Hände in Essigwasser befeuchten, ein Viertel des Reises (ca. 120 bis 130 g) gleichmäßig auf dem Nori verteilen und den Sesam darüberstreuen. Das Blatt mit der Reisseite nach unten auf eine zweite Folie drehen, sodass der Nori nach oben zeigt.",
+       "Füllen: Im unteren Drittel des Noris einen dünnen Streifen Edamame-Creme streichen, Gurkenstreifen darauflegen und ein Viertel des Spicy Thunfischs daraufgeben. Mit der Matte die Kante anheben, straff über die Füllung rollen, leicht andrücken und fertig rollen. Mit den restlichen drei Blättern ebenso verfahren.",
+       "Schneiden: Ein sehr scharfes Messer in Wasser tauchen und jede Rolle zuerst halbieren, dann vierteln und schließlich achteln, sodass pro Rolle 8 Stücke entstehen. Das Messer zwischen den Schnitten feucht abwischen. Pro Person gibt es also 8 Maki.",
+       "Edamame kochen: 2 l Wasser mit 2 EL Salz zum Kochen bringen. Die Edamame-Schoten hineingeben und wieder aufkochen lassen. TK-Schoten brauchen 4 bis 5 Minuten, frische Schoten 5 bis 6 Minuten. Die Schoten sollten leuchtend grün sein und die Bohnen innen zart, aber mit leichtem Biss. Abgießen und 1 Minute ausdampfen lassen.",
+       "Aromaöl ansetzen: Das Öl in einer großen Pfanne bei mittlerer Hitze erwärmen. Knoblauch, Ingwer und Chili hineingeben und 45 bis 60 Sekunden unter Rühren anschwitzen, bis es duftet. Der Knoblauch darf nur hellgelb werden, sonst wird er bitter.",
+       "Edamame schwenken: Die abgetropften Schoten in die Pfanne geben und 1 bis 2 Minuten bei starker Hitze schwenken, damit das Aroma an den Schoten haftet. Sojasauce, Sesamöl und Limettensaft zugeben, kurz durchschwenken und vom Herd nehmen. Mit Sesam und etwas Flockensalz bestreuen.",
+       "Anrichten: Maki auf Tellern oder einem Brett anrichten, dazu Sojasauce, Gari und Wasabi reichen. Die warmen Edamame in einer Schale daneben stellen. Die leeren Schoten kommen in eine Extra-Schale."
+      ],
+      "tips": [
+       "Edamame-Wahl: Tiefgekühlte Schoten sind meist die beste Wahl, da sie direkt nach der Ernte blanchiert werden. Frische Edamame sind in Deutschland selten und saisonal. Die Schoten sollten grün und fest sein.",
+       "Salz ist entscheidend: Das Kochwasser sollte deutlich salzig sein (ca. 1 EL Salz pro Liter). Die Schoten nehmen dabei Würze auf, und das Flockensalz zum Schluss sitzt außen, wo man es beim Abziehen der Bohnen schmeckt.",
+       "Für eine besonders grüne Farbe: Die gekochten Schoten kurz in Eiswasser abschrecken und gut abtropfen lassen. Für die Pfannenvariante danach gründlich abtrocknen, damit das Öl nicht spritzt und das Aroma besser haftet.",
+       "Nicht zu lange garen: Überkochte Edamame werden matschig und blass. Lieber eine Bohne probieren und nach Bedarf 1 Minute verlängern.",
+       "So isst man Edamame: Die Schote zwischen die Zähne nehmen und die Bohnen herausdrücken. Die Schote selbst wird nicht gegessen.",
+       "Varianten für die Edamame-Beilage: Schlicht nur mit Salz, mit Zitronenabrieb und Chiliflocken oder mit Honig-Sojasauce für eine süßlich-scharfe Note.",
+       "Edamame-Creme als Allrounder: Sie passt auch als Aufstrich oder Dip. Mit etwas mehr Wasser und Öl wird sie cremiger und schmeckt gut zu Gemüsesticks.",
+       "Rohen Fisch sicher verwenden: Nur Fisch in ausdrücklicher Sushi- oder Rohverzehrqualität kaufen, kühl lagern und am Tag des Kaufs verarbeiten. Für Schwangere, Kleinkinder, ältere und immungeschwächte Personen ist roher Fisch nicht geeignet.",
+       "Vegetarische Variante: Thunfisch durch Avocado, Tofuwürfel oder zusätzliche Edamame-Creme ersetzen und die Spicy-Sauce mit veganer Mayonnaise anrühren.",
+       "Vorbereiten: Reis, Edamame-Creme und Spicy-Sauce (ohne Fisch) lassen sich einige Stunden vorher vorbereiten. Den Thunfisch erst kurz vor dem Rollen würfeln und mischen. Fertige Maki am besten innerhalb von 1 bis 2 Stunden essen."
+      ]
+     }
+    },
+    {
+     "slug": "vietnamesische-teigtaschen-mit-huehnerfleisch-und-edamame",
+     "title": "Vietnamesische Teigtaschen mit Hühnerfleisch und Edamame",
+     "image": "/img/muenchen/edamame/d5.jpg",
+     "restaurants": [
+      {
+       "name": "#shami",
+       "address": "Marktstraße 6 80802 München",
+       "lat": 48.1618875,
+       "lon": 11.588733,
+       "placeId": "ChIJmy-js7l1nkcRQosK6F5nFkg",
+       "website": "https://shami-kitchen.de/",
+       "menuUrl": "https://shami-kitchen.de/wp-content/uploads/2025/04/abend.pdf",
+       "menuName": "Hap Ga Dau Xanh / Hühnerfleisch | Edamame | Meerrettich | Sesam | Soja",
+       "role": "hauptgericht",
+       "price": 11,
+       "seenAt": "2026-12-15",
+       "weekly": false,
+       "booking": {
+        "opentable": "https://www.opentable.de/restref/client/?rid=138408&lang=de-DE"
+       }
+      }
+     ],
+     "recipe": {
+      "intro": "Diese gedämpften Teigtaschen sind von Gerichten wie Hap Ga Dau Xanh auf Münchner Speisekarten inspiriert, aber ein eigenes Alltagsrezept. Die saftige Hühnerfüllung bekommt durch Edamame, einen Hauch Meerrettich, Sesam und Soja Biss und Frische. Die Edamame kommen gleich dreifach zum Einsatz: in der Füllung, als grünes Püree und als knackiges Topping.",
+      "prep_minutes": 60,
+      "cook_minutes": 15,
+      "difficulty": "mittel",
+      "ingredients": [
+       {
+        "group": "Teig (alternativ 28 runde Gyoza-Teigblätter, ca. 250 g)",
+        "items": [
+         "300 g Weizenmehl (Type 405), plus Mehl zum Arbeiten",
+         "1/2 TL Salz",
+         "160 ml sehr heißes Wasser (frisch aus dem Wasserkocher)",
+         "1 TL neutrales Öl"
+        ]
+       },
+       {
+        "group": "Hühnerfüllung mit Edamame",
+        "items": [
+         "400 g Hähnchenschenkelfleisch ohne Haut und Knochen (oder Hähnchenbrust), fein gehackt oder durch den Fleischwolf gedreht",
+         "120 g geschälte Edamame (TK oder frisch ausgelöst)",
+         "2 Frühlingszwiebeln, in feinen Ringen",
+         "1 Knoblauchzehe, fein gehackt",
+         "1 TL frischer Ingwer, fein gerieben",
+         "1 EL helle Sojasauce",
+         "1 TL Sesamöl",
+         "1 TL Speisestärke",
+         "1 bis 2 TL frisch geriebener Meerrettich (oder Meerrettich aus dem Glas, gut abgetropft)",
+         "1 TL Fischsauce (optional)",
+         "1/2 TL Salz",
+         "etwas frisch gemahlener Pfeffer"
+        ]
+       },
+       {
+        "group": "Edamame-Meerrettich-Püree (Basis zum Anrichten)",
+        "items": [
+         "80 g geschälte Edamame",
+         "2 bis 3 EL warmes Kochwasser der Edamame",
+         "1 EL mildes Öl",
+         "1 TL Limettensaft",
+         "1/2 bis 1 TL frisch geriebener Meerrettich",
+         "1 Prise Salz"
+        ]
+       },
+       {
+        "group": "Topping und Dip",
+        "items": [
+         "50 g geschälte Edamame, blanchiert",
+         "2 EL Sesam, geröstet (am besten hell und schwarz gemischt)",
+         "1 Frühlingszwiebel, in feinen Ringen",
+         "1 rote Chili, in dünnen Ringen (optional)",
+         "3 EL Sojasauce",
+         "1 EL Reisessig",
+         "1 TL Zucker",
+         "1 TL Sesamöl",
+         "1/2 TL Meerrettich"
+        ]
+       },
+       {
+        "group": "Zum Dämpfen",
+        "items": [
+         "Backpapier oder 1 Kohlblatt zum Auslegen des Dämpfeinsatzes",
+         "etwas Öl zum Bepinseln"
+        ]
+       }
+      ],
+      "steps": [
+       "Edamame vorbereiten (Grundmenge 250 g geschälte Kerne): Gefrorene geschälte Edamame in reichlich kochendes Salzwasser geben und 3 bis 4 Minuten garen. Frische Schoten brauchen 5 bis 6 Minuten. Dabei gilt: Rohe Sojabohnen sind nicht genießbar, sie müssen immer durchgegart werden. Abgießen, dabei 100 ml Kochwasser auffangen, und die Bohnen sofort in Eiswasser abschrecken. So bleiben sie leuchtend grün und fest.",
+       "Edamame aufteilen: Bei Schoten die Kerne aus den Hülsen drücken (ca. 600 g Schoten ergeben 250 g Kerne). Die Schoten selbst werden nicht mitgegessen. Die Kerne gut abtropfen lassen und mit Küchenpapier trocken tupfen, damit die Füllung nicht wässrig wird. Dann dritteln: 120 g für die Füllung, 80 g für das Püree, 50 g für das Topping.",
+       "Teig kneten: Mehl und Salz mischen, das heiße Wasser und das Öl dazugeben und mit einer Gabel verrühren. Sobald man den Teig anfassen kann, 5 Minuten glatt kneten. Er soll weich, aber nicht klebrig sein. Abdecken und mindestens 30 Minuten ruhen lassen. In dieser Zeit wird er elastisch und lässt sich dünn ausrollen.",
+       "Edamame für die Füllung zerkleinern: Die 120 g Edamame auf einem Brett grob hacken, etwa die Hälfte darf als halbe Kerne bleiben. Nicht im Mixer pürieren, denn die Füllung soll Biss und sichtbare grüne Stücke behalten. Ein Püree würde sie pappig machen.",
+       "Füllung mischen: Hühnerfleisch mit Frühlingszwiebeln, Knoblauch, Ingwer, Sojasauce, Sesamöl, Stärke, Meerrettich, Fischsauce, Salz und Pfeffer 1 bis 2 Minuten kräftig mit der Hand verkneten, bis die Masse leicht klebt und bindet. Zuletzt die gehackten Edamame vorsichtig unterheben. Eine kleine Probe in der Pfanne braten und abschmecken. Meerrettich soll nur eine feine Schärfe im Hintergrund geben.",
+       "Teig ausrollen und ausstechen: Den Teig halbieren, auf bemehlter Fläche sehr dünn (ca. 1 mm) ausrollen und Kreise mit 8 cm Durchmesser ausstechen (Glas oder Ausstechform). Die Reste zusammenkneten und erneut ausrollen. Es ergeben sich etwa 28 Stück. Nicht benötigte Teigkreise unter einem feuchten Tuch lagern. Bei fertigen Gyoza-Blättern entfällt dieser Schritt.",
+       "Füllen und formen: Je 1 gehäuften Teelöffel Füllung in die Mitte setzen, den Rand mit Wasser bestreichen und zur Halbmondform zusammenklappen. Den Rand fest andrücken oder in Fältchen legen. Wichtig ist, dass keine Luft eingeschlossen ist und der Rand dicht schließt. Die fertigen Taschen auf ein bemehltes Blech setzen, ohne dass sie sich berühren.",
+       "Edamame-Meerrettich-Püree herstellen: 80 g Edamame mit 2 EL warmem Kochwasser, Öl, Limettensaft, Meerrettich und Salz fein mixen. Falls nötig, löffelweise Kochwasser ergänzen, bis eine glatte, streichfähige Creme entsteht, ähnlich wie ein dicker Hummus. Abschmecken, bei Bedarf mit mehr Limette oder Salz nachschärfen. Das Püree bleibt bei Raumtemperatur stehen.",
+       "Dip anrühren: Sojasauce, Reisessig, Zucker, Sesamöl und Meerrettich verrühren, bis sich der Zucker gelöst hat. Nach Wunsch Chiliringe dazugeben.",
+       "Dämpfen: Einen Dämpfer oder ein Sieb über einem Topf mit siedendem Wasser vorbereiten. Den Einsatz mit Backpapier (mehrfach gelocht) oder einem Kohlblatt auslegen und leicht einölen. Die Teigtaschen mit etwas Abstand einsetzen und in 2 Durchgängen jeweils 10 bis 12 Minuten bei geschlossenem Deckel dämpfen. Sie sind fertig, wenn der Teig leicht glänzt und die Füllung fest ist.",
+       "Topping vorbereiten: Die restlichen 50 g Edamame kurz in heißem Wasser oder über dem Dampf erwärmen. Den Sesam in einer trockenen Pfanne bei mittlerer Hitze goldgelb rösten und sofort auf einen Teller geben, damit er nicht nachdunkelt.",
+       "Anrichten: Jeweils 1 bis 2 EL Edamame-Püree mit dem Löffelrücken auf vier Teller streichen. Die heißen Teigtaschen darauf setzen, mit ganzen Edamame, Sesam, Frühlingszwiebelringen und nach Wunsch Chili bestreuen. Den Dip separat dazu reichen. Dazu passt Jasminreis oder ein knackiger Gurkensalat."
+      ],
+      "tips": [
+       "Edamame kaufen: Tiefgekühlte, bereits geschälte Edamame sind die praktischste Variante und ganzjährig gleichbleibend gut. Frische Schoten gibt es im Asialaden oder gut sortierten Supermarkt. Sie haben etwas mehr Aroma, aber mehr Aufwand.",
+       "Farbe und Biss: Nach dem Garen immer eiskalt abschrecken. Dadurch stoppt der Garprozess, die Edamame bleiben knackig und behalten die grüne Farbe. Für die Füllung lieber 1 Minute kürzer kochen, da sie beim Dämpfen noch nachgaren.",
+       "Edamame trocken halten: Feuchte Bohnen geben Wasser in die Füllung ab und machen den Teig an den Nähten weich. Gründlich abtupfen.",
+       "Textur steuern: Grob gehackte Edamame in der Füllung für Biss, glattes Püree unter den Teigtaschen für Cremigkeit. So ergibt eine Zutat zwei Konsistenzen.",
+       "Meerrettich dosieren: Frisch geriebener Meerrettich ist deutlich schärfer als die Glasware. Erst mit 1 TL starten und die Probe-Frikadelle abschmecken. Die Schärfe verfliegt beim Dämpfen teilweise.",
+       "Saftige Füllung: Hähnchenschenkel sind fettreicher und werden beim Dämpfen nicht trocken. Bei Hähnchenbrust 1 EL Wasser oder 1 TL Öl unter die Füllung kneten.",
+       "Vorbereiten und einfrieren: Ungegarte Teigtaschen auf einem Blech einfrieren, dann in Beutel umfüllen. Gefroren lassen sie sich ohne Auftauen in 14 bis 16 Minuten dämpfen.",
+       "Ohne Dämpfer: Ein Sieb mit Deckel über einem Topf oder eine tiefe Pfanne mit Deckel und etwas Wasser funktioniert genauso. Der Wasserspiegel darf den Boden der Teigtaschen nicht berühren.",
+       "Allergene: Das Gericht enthält Gluten, Soja und Sesam. Fischsauce ist optional und kann durch etwas mehr Sojasauce ersetzt werden."
+      ]
+     }
+    }
+   ]
   }
  ]
 }
