@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:57Z",
+ "updated": "2027-01-02T12:38Z",
  "host": "tasteitmakeit.com",
  "days": [
   {
@@ -69,8 +69,8 @@
   }
  ],
  "last30": {
-  "from": "2026-12-02",
-  "to": "2027-01-01",
+  "from": "2026-12-03",
+  "to": "2027-01-02",
   "visits": 290,
   "pageviews": 330,
   "pages": [
